@@ -1,9 +1,46 @@
 {
- "updatedAt": 1795882234983,
+ "updatedAt": 1795883879310,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
  "items": [
+  {
+   "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "chain": "solana",
+   "sym": "JOB",
+   "name": "DogWifJob",
+   "img": "https://cdn.dexscreener.com/cms/images/x8ZkXi9L1J38qoCZ?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 172554,
+   "vol": 1077003,
+   "mcap": 2499510,
+   "holders": 2258,
+   "createdAt": 1793128408000,
+   "handle": "dogwifjob_sol",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
+   "scannedAt": 1795883763597
+  },
   {
    "ca": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
    "chain": "solana",
@@ -26,10 +63,10 @@
     1,
     null
    ],
-   "liq": 47060,
-   "vol": 1576962,
-   "mcap": 394316,
-   "holders": 7405,
+   "liq": 46446,
+   "vol": 1519588,
+   "mcap": 383792,
+   "holders": 7440,
    "createdAt": 1795788552000,
    "handle": "FireballXPad",
    "launchpad": "Pump.Fun",
@@ -39,7 +76,43 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnxt5j7r1atknh23rsbwyuuc9neixsxbgfrlbmbnmks2",
-   "scannedAt": 1795882051376
+   "scannedAt": 1795883630540
+  },
+  {
+   "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+   "chain": "solana",
+   "sym": "BRUH",
+   "name": "The Bruhvengers",
+   "img": "https://cdn.dexscreener.com/cms/images/Y_n6IxPbU1FTLt2f?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 3,
+   "answers": [
+    1,
+    null,
+    1,
+    1,
+    1,
+    1,
+    null,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 255824,
+   "vol": 1098910,
+   "mcap": 10336940,
+   "holders": 18704,
+   "createdAt": 1794025843000,
+   "handle": "bruhvengersfun",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+   "scannedAt": 1795883715066
   },
   {
    "ca": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump",
@@ -63,9 +136,9 @@
     1,
     null
    ],
-   "liq": 41045,
-   "vol": 133796,
-   "mcap": 154734,
+   "liq": 41812,
+   "vol": 137378,
+   "mcap": 160932,
    "holders": 1714,
    "createdAt": 1752201934000,
    "handle": "MarsTheHippo",
@@ -76,7 +149,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/9kzzpjwmvq71eruduyhmdirmbsvo1xxmb2tuk7ujxaim",
-   "scannedAt": 1795882053369
+   "scannedAt": 1795883632110
   }
  ]
 }
