@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795883879310,
+ "updatedAt": 1795885776167,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 172554,
-   "vol": 1077003,
-   "mcap": 2499510,
+   "liq": 181334,
+   "vol": 1099844,
+   "mcap": 2745902,
    "holders": 2258,
    "createdAt": 1793128408000,
    "handle": "dogwifjob_sol",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-   "scannedAt": 1795883763597
+   "scannedAt": 1795885545510
   },
   {
    "ca": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 46446,
-   "vol": 1519588,
-   "mcap": 383792,
-   "holders": 7440,
+   "liq": 43047,
+   "vol": 1451985,
+   "mcap": 329225,
+   "holders": 7438,
    "createdAt": 1795788552000,
    "handle": "FireballXPad",
    "launchpad": "Pump.Fun",
@@ -76,43 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnxt5j7r1atknh23rsbwyuuc9neixsxbgfrlbmbnmks2",
-   "scannedAt": 1795883630540
-  },
-  {
-   "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-   "chain": "solana",
-   "sym": "BRUH",
-   "name": "The Bruhvengers",
-   "img": "https://cdn.dexscreener.com/cms/images/Y_n6IxPbU1FTLt2f?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 3,
-   "answers": [
-    1,
-    null,
-    1,
-    1,
-    1,
-    1,
-    null,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 255824,
-   "vol": 1098910,
-   "mcap": 10336940,
-   "holders": 18704,
-   "createdAt": 1794025843000,
-   "handle": "bruhvengersfun",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795883715066
+   "scannedAt": 1795885547484
   },
   {
    "ca": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump",
@@ -136,10 +100,10 @@
     1,
     null
    ],
-   "liq": 41812,
-   "vol": 137378,
-   "mcap": 160932,
-   "holders": 1714,
+   "liq": 40689,
+   "vol": 142466,
+   "mcap": 151685,
+   "holders": 1728,
    "createdAt": 1752201934000,
    "handle": "MarsTheHippo",
    "launchpad": "Pump.Fun",
@@ -149,7 +113,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/9kzzpjwmvq71eruduyhmdirmbsvo1xxmb2tuk7ujxaim",
-   "scannedAt": 1795883632110
+   "scannedAt": 1795885566444
   }
  ]
 }
