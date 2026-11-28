@@ -1,9 +1,46 @@
 {
- "updatedAt": 1795896717391,
+ "updatedAt": 1795898343862,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
+  {
+   "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "chain": "solana",
+   "sym": "CBUCKS",
+   "name": "Cartoon Money",
+   "img": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 305430,
+   "vol": 158004,
+   "mcap": 6854560,
+   "holders": 3153,
+   "createdAt": 1791311393000,
+   "handle": "cartoonmoney_ai",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+   "scannedAt": 1795898280413
+  },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
    "chain": "solana",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 285117,
-   "vol": 2064495,
-   "mcap": 12645259,
+   "liq": 288948,
+   "vol": 2066193,
+   "mcap": 12986987,
    "holders": 18704,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -38,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795896433596
+   "scannedAt": 1795898054601
   },
   {
    "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -62,9 +99,9 @@
     1,
     null
    ],
-   "liq": 175881,
-   "vol": 1129208,
-   "mcap": 2587982,
+   "liq": 177495,
+   "vol": 1094794,
+   "mcap": 2636046,
    "holders": 2388,
    "createdAt": 1793128408000,
    "handle": "dogwifjob_sol",
@@ -75,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-   "scannedAt": 1795896425503
+   "scannedAt": 1795898056623
   }
  ]
 }
