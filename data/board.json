@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795878537962,
+ "updatedAt": 1795880311490,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 46229,
-   "vol": 1597876,
-   "mcap": 383296,
-   "holders": 7334,
+   "liq": 46782,
+   "vol": 1588611,
+   "mcap": 391325,
+   "holders": 7425,
    "createdAt": 1795788552000,
    "handle": "FireballXPad",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnxt5j7r1atknh23rsbwyuuc9neixsxbgfrlbmbnmks2",
-   "scannedAt": 1795878408443
+   "scannedAt": 1795880055599
+  },
+  {
+   "ca": "Cfmo6asAsZFx6GGQvAt4Ajxn8hN6vgWGpaSrjQKRpump",
+   "chain": "solana",
+   "sym": "MARS",
+   "name": "Mars",
+   "img": "https://cdn.dexscreener.com/cms/images/sErT4z30MetG9iYa?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 43027,
+   "vol": 113128,
+   "mcap": 169786,
+   "holders": 1714,
+   "createdAt": 1752201934000,
+   "handle": "MarsTheHippo",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/9kzzpjwmvq71eruduyhmdirmbsvo1xxmb2tuk7ujxaim",
+   "scannedAt": 1795880058004
   }
  ]
 }
