@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795889451917,
+ "updatedAt": 1795891088755,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 176965,
-   "vol": 1133027,
-   "mcap": 2632087,
+   "liq": 175568,
+   "vol": 1136720,
+   "mcap": 2587471,
    "holders": 2258,
    "createdAt": 1793128408000,
    "handle": "dogwifjob_sol",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-   "scannedAt": 1795889288745
+   "scannedAt": 1795890860485
   },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -51,11 +51,47 @@
    "unknown": 3,
    "answers": [
     1,
-    1,
-    null,
     null,
     1,
     1,
+    1,
+    1,
+    null,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 283138,
+   "vol": 1965821,
+   "mcap": 12516151,
+   "holders": 18704,
+   "createdAt": 1794025843000,
+   "handle": "bruhvengersfun",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
+   "scannedAt": 1795890874829
+  },
+  {
+   "ca": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+   "chain": "solana",
+   "sym": "PumpMas",
+   "name": "PumpMas",
+   "img": "https://cdn.dexscreener.com/cms/images/TjESd9TNidpILheQ?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
     1,
     1,
     1,
@@ -63,19 +99,20 @@
     1,
     null
    ],
-   "liq": 285238,
-   "vol": 1816510,
-   "mcap": 12743323,
-   "holders": 22459,
-   "createdAt": 1794025843000,
-   "handle": "bruhvengersfun",
+   "liq": 34623,
+   "vol": 74005,
+   "mcap": 212376,
+   "holders": 677,
+   "createdAt": 1794689998000,
+   "handle": "pumpmassol",
    "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
+    "GoPlus",
     "RugCheck"
    ],
-   "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795889311684
+   "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
+   "scannedAt": 1795891035400
   }
  ]
 }
