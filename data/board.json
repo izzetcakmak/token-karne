@@ -1,18 +1,20 @@
 {
- "updatedAt": 1795875043875,
+ "updatedAt": 1795876638839,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
-   "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "ca": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
    "chain": "solana",
-   "sym": "JOB",
-   "name": "DogWifJob",
-   "img": "https://cdn.dexscreener.com/cms/images/x8ZkXi9L1J38qoCZ?width=800&height=800&quality=95&format=auto",
+   "sym": "Fireball",
+   "name": "Fireball",
+   "img": "https://cdn.dexscreener.com/cms/images/9Bp-wqKc6e2-0csr?width=800&height=800&quality=95&format=auto",
    "score": 10,
    "unknown": 1,
    "answers": [
+    1,
+    1,
     1,
     1,
     1,
@@ -22,24 +24,22 @@
     1,
     1,
     1,
-    1,
-    1,
     null
    ],
-   "liq": 182454,
-   "vol": 843710,
-   "mcap": 2817680,
-   "holders": 2258,
-   "createdAt": 1793128408000,
-   "handle": "dogwifjob_sol",
+   "liq": 46768,
+   "vol": 1621792,
+   "mcap": 393545,
+   "holders": 7251,
+   "createdAt": 1795788552000,
+   "handle": "FireballXPad",
    "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
     "GoPlus",
     "RugCheck"
    ],
-   "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-   "scannedAt": 1795874797647
+   "url": "https://dexscreener.com/solana/dnxt5j7r1atknh23rsbwyuuc9neixsxbgfrlbmbnmks2",
+   "scannedAt": 1795876579123
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 289669,
-   "vol": 158128,
-   "mcap": 6176252,
+   "liq": 290302,
+   "vol": 154103,
+   "mcap": 6203137,
    "holders": 3153,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1795874799484
+   "scannedAt": 1795876438261
+  },
+  {
+   "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+   "chain": "solana",
+   "sym": "JOB",
+   "name": "DogWifJob",
+   "img": "https://cdn.dexscreener.com/cms/images/x8ZkXi9L1J38qoCZ?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    null
+   ],
+   "liq": 181456,
+   "vol": 848733,
+   "mcap": 2773545,
+   "holders": 2258,
+   "createdAt": 1793128408000,
+   "handle": "dogwifjob_sol",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
+   "scannedAt": 1795876436822
   }
  ]
 }
