@@ -1,46 +1,9 @@
 {
- "updatedAt": 1795894720001,
+ "updatedAt": 1795896717391,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
-  {
-   "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-   "chain": "solana",
-   "sym": "JOB",
-   "name": "DogWifJob",
-   "img": "https://cdn.dexscreener.com/cms/images/x8ZkXi9L1J38qoCZ?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 179744,
-   "vol": 1166040,
-   "mcap": 2705746,
-   "holders": 2388,
-   "createdAt": 1793128408000,
-   "handle": "dogwifjob_sol",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-   "scannedAt": 1795894477456
-  },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
    "chain": "solana",
@@ -63,9 +26,9 @@
     1,
     null
    ],
-   "liq": 290963,
-   "vol": 2062300,
-   "mcap": 13183039,
+   "liq": 285117,
+   "vol": 2064495,
+   "mcap": 12645259,
    "holders": 18704,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -75,14 +38,14 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795894475444
+   "scannedAt": 1795896433596
   },
   {
-   "ca": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+   "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
    "chain": "solana",
-   "sym": "PumpMas",
-   "name": "PumpMas",
-   "img": "https://cdn.dexscreener.com/cms/images/TjESd9TNidpILheQ?width=800&height=800&quality=95&format=auto",
+   "sym": "JOB",
+   "name": "DogWifJob",
+   "img": "https://cdn.dexscreener.com/cms/images/x8ZkXi9L1J38qoCZ?width=800&height=800&quality=95&format=auto",
    "score": 9,
    "unknown": 1,
    "answers": [
@@ -90,29 +53,29 @@
     1,
     1,
     1,
+    1,
     0,
+    1,
+    1,
+    1,
     0,
-    1,
-    1,
-    1,
-    1,
     1,
     null
    ],
-   "liq": 34917,
-   "vol": 73821,
-   "mcap": 215614,
-   "holders": 677,
-   "createdAt": 1794689998000,
-   "handle": "pumpmassol",
+   "liq": 175881,
+   "vol": 1129208,
+   "mcap": 2587982,
+   "holders": 2388,
+   "createdAt": 1793128408000,
+   "handle": "dogwifjob_sol",
    "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
     "GoPlus",
     "RugCheck"
    ],
-   "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
-   "scannedAt": 1795894622730
+   "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
+   "scannedAt": 1795896425503
   }
  ]
 }
