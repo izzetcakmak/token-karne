@@ -1,7 +1,45 @@
 {
- "updatedAt": 1795980959202,
+ "updatedAt": 1795983140412,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
- "items": []
+ "items": [
+  {
+   "ca": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+   "chain": "solana",
+   "sym": "WOJAK",
+   "name": "Wojak ",
+   "img": "https://cdn.dexscreener.com/cms/images/f0ebdab5680465e3a019b96338970c8de8c20a5bac31b46cd2cb92ad1bcf107d?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 317849,
+   "vol": 1550638,
+   "mcap": 1611898,
+   "holders": 19206,
+   "createdAt": 1762202489000,
+   "handle": "wojakonx",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
+   "scannedAt": 1795982950330
+  }
+ ]
 }
