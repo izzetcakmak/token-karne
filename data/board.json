@@ -1,8 +1,8 @@
 {
- "updatedAt": 1795948735011,
+ "updatedAt": 1795950714931,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 174555,
-   "vol": 983789,
-   "mcap": 2560923,
+   "liq": 175659,
+   "vol": 977027,
+   "mcap": 2591407,
    "holders": 2348,
    "createdAt": 1793128408000,
    "handle": "dogwifjob_sol",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-   "scannedAt": 1795948446077
+   "scannedAt": 1795950385759
   },
   {
    "ca": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 50068,
-   "vol": 573775,
-   "mcap": 300521,
+   "liq": 47755,
+   "vol": 593419,
+   "mcap": 273321,
    "holders": 31166,
    "createdAt": 1793460971000,
    "handle": "BL0B0nS0L",
@@ -76,43 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hr9qopjxcuak38rxdpzduufhdak2bfjtoxbfqzvn2ewu",
-   "scannedAt": 1795948516795
+   "scannedAt": 1795950387209
   },
   {
-   "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
+   "ca": "6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump",
    "chain": "solana",
-   "sym": "BRUH",
-   "name": "The Bruhvengers",
-   "img": "https://cdn.dexscreener.com/cms/images/Y_n6IxPbU1FTLt2f?width=800&height=800&quality=95&format=auto",
+   "sym": "ROCKET",
+   "name": "Rocket Raccoon",
+   "img": "https://cdn.dexscreener.com/cms/images/oY4S_0r45qmHZ0gq?width=800&height=800&quality=95&format=auto",
    "score": 9,
-   "unknown": 3,
+   "unknown": 1,
    "answers": [
     1,
-    null,
     1,
     1,
     1,
+    0,
+    0,
     1,
-    null,
     1,
     1,
     1,
     1,
     null
    ],
-   "liq": 268203,
-   "vol": 2477232,
-   "mcap": 11286279,
-   "holders": 22592,
-   "createdAt": 1794025843000,
-   "handle": "bruhvengersfun",
-   "launchpad": null,
+   "liq": 82892,
+   "vol": 72707,
+   "mcap": 732218,
+   "holders": 931,
+   "createdAt": 1795261268000,
+   "handle": "rocketavengers",
+   "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
-    "GoPlus"
+    "GoPlus",
+    "RugCheck"
    ],
-   "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795948444556
+   "url": "https://dexscreener.com/solana/9nlfujwrhgqyxkw2jukka1gjvtibxaty2ad4qrysckke",
+   "scannedAt": 1795950603421
   }
  ]
 }
