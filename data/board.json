@@ -1,8 +1,8 @@
 {
- "updatedAt": 1795932811549,
+ "updatedAt": 1795934480345,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 42,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 270192,
-   "vol": 2421485,
-   "mcap": 11226971,
+   "liq": 269860,
+   "vol": 2432257,
+   "mcap": 11200347,
    "holders": 21211,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795932725569
+   "scannedAt": 1795934395049
   }
  ]
 }
