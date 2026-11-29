@@ -1,8 +1,8 @@
 {
- "updatedAt": 1795970322469,
+ "updatedAt": 1795972263826,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 303459,
-   "vol": 1329914,
-   "mcap": 1425379,
+   "liq": 299604,
+   "vol": 1351925,
+   "mcap": 1423394,
    "holders": 19206,
    "createdAt": 1762202489000,
    "handle": "wojakonx",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
-   "scannedAt": 1795970046026
+   "scannedAt": 1795971960585
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,10 +63,10 @@
     0,
     null
    ],
-   "liq": 294056,
-   "vol": 133827,
-   "mcap": 6351671,
-   "holders": 3190,
+   "liq": 293876,
+   "vol": 136119,
+   "mcap": 6343546,
+   "holders": 3199,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
    "launchpad": "Pump.Fun",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1795970048198
+   "scannedAt": 1795971962710
   }
  ]
 }
