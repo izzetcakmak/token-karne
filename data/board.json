@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795934480345,
+ "updatedAt": 1795936159707,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 42,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 269860,
-   "vol": 2432257,
-   "mcap": 11200347,
-   "holders": 21211,
+   "liq": 272321,
+   "vol": 2443068,
+   "mcap": 11432599,
+   "holders": 22592,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795934395049
+   "scannedAt": 1795936055584
   }
  ]
 }
