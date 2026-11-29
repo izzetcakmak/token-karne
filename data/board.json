@@ -1,8 +1,8 @@
 {
- "updatedAt": 1795959504492,
+ "updatedAt": 1795961544012,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 42,
+ "scanned": 44,
  "items": [
   {
    "ca": "8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 46181,
-   "vol": 633249,
-   "mcap": 247329,
-   "holders": 31166,
+   "liq": 44450,
+   "vol": 632691,
+   "mcap": 229798,
+   "holders": 23507,
    "createdAt": 1793460971000,
    "handle": "BL0B0nS0L",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hr9qopjxcuak38rxdpzduufhdak2bfjtoxbfqzvn2ewu",
-   "scannedAt": 1795959239154
+   "scannedAt": 1795961236985
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 298230,
-   "vol": 125791,
-   "mcap": 6533218,
+   "liq": 306009,
+   "vol": 126646,
+   "mcap": 6875174,
    "holders": 3190,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,43 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1795959240843
-  },
-  {
-   "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-   "chain": "solana",
-   "sym": "BRUH",
-   "name": "The Bruhvengers",
-   "img": "https://cdn.dexscreener.com/cms/images/Y_n6IxPbU1FTLt2f?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 3,
-   "answers": [
-    1,
-    null,
-    1,
-    1,
-    1,
-    1,
-    null,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 273679,
-   "vol": 2538019,
-   "mcap": 11337887,
-   "holders": 22592,
-   "createdAt": 1794025843000,
-   "handle": "bruhvengersfun",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795959256493
+   "scannedAt": 1795961238928
   }
  ]
 }
