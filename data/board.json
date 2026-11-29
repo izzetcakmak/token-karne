@@ -1,8 +1,8 @@
 {
- "updatedAt": 1795939853765,
+ "updatedAt": 1795941321658,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 43,
+ "scanned": 45,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 261136,
-   "vol": 2454693,
-   "mcap": 10502895,
+   "liq": 259063,
+   "vol": 2454951,
+   "mcap": 10449244,
    "holders": 22592,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1795939764388
+   "scannedAt": 1795941236451
   },
   {
    "ca": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 175215,
-   "vol": 971828,
-   "mcap": 2541535,
+   "liq": 177260,
+   "vol": 963386,
+   "mcap": 2627781,
    "holders": 2348,
    "createdAt": 1793128408000,
    "handle": "dogwifjob_sol",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/solana/hauvbmnthcfmg9srxmvz1gaxnpu955hkpdsasc2cx4c8",
-   "scannedAt": 1795939761350
+   "scannedAt": 1795941237860
   }
  ]
 }
