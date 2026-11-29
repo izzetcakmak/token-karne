@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795986655637,
+ "updatedAt": 1795988313944,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 318113,
-   "vol": 1568436,
-   "mcap": 1582292,
+   "liq": 310742,
+   "vol": 1577335,
+   "mcap": 1526011,
    "holders": 19206,
    "createdAt": 1762202489000,
    "handle": "wojakonx",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
-   "scannedAt": 1795986410835
+   "scannedAt": 1795988038156
   }
  ]
 }
