@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796013531249,
+ "updatedAt": 1796015449263,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 368411,
-   "vol": 1544508,
-   "mcap": 20163500,
+   "liq": 366585,
+   "vol": 1542192,
+   "mcap": 19894283,
    "holders": 24542,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796013461337
+   "scannedAt": 1796015363206
   }
  ]
 }
