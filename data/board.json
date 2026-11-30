@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796069363626,
+ "updatedAt": 1796070940870,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 312938,
-   "vol": 1524118,
-   "mcap": 14778433,
+   "liq": 320160,
+   "vol": 1540071,
+   "mcap": 15489961,
    "holders": 26467,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796069277905
+   "scannedAt": 1796070844635
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 276122,
-   "vol": 195919,
-   "mcap": 5589979,
+   "liq": 276596,
+   "vol": 196578,
+   "mcap": 5608870,
    "holders": 3188,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,43 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796069279367
+   "scannedAt": 1796070846830
+  },
+  {
+   "ca": "0xcA01d3E3EaA990bc1c477ac49134b2434d9655E3",
+   "chain": "ethereum",
+   "sym": "Fortnite2",
+   "name": "Fortnite 2",
+   "img": "https://cdn.dexscreener.com/cms/images/UY3VR5GM3-31l7vN?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 108774,
+   "vol": 646770,
+   "mcap": 1875782,
+   "holders": 219,
+   "createdAt": 1795910375000,
+   "handle": "Fortnite2Coin",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/ethereum/0xf7fa7767898c7e794036111f84ee4eaf5f7f26a45c0ddf9e2c5f65adc522d70c",
+   "scannedAt": 1796070925971
   }
  ]
 }
