@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796118156773,
+ "updatedAt": 1796119924319,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 289710,
-   "vol": 850142,
-   "mcap": 12028110,
+   "liq": 281778,
+   "vol": 892726,
+   "mcap": 11396559,
    "holders": 26945,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796118080156
+   "scannedAt": 1796119827327
   },
   {
    "ca": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 82796,
-   "vol": 1658813,
-   "mcap": 1123272,
-   "holders": 5840,
+   "liq": 79851,
+   "vol": 1659479,
+   "mcap": 1046749,
+   "holders": 5913,
    "createdAt": 1795990927000,
    "handle": "GroktimusMeme",
    "launchpad": "Pump.Fun",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-   "scannedAt": 1796118081965
+   "scannedAt": 1796119829427
   }
  ]
 }
