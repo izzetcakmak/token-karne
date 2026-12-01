@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796155931271,
+ "updatedAt": 1796157693440,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -10,7 +10,7 @@
    "sym": "BRUH",
    "name": "The Bruhvengers",
    "img": "https://cdn.dexscreener.com/cms/images/Y_n6IxPbU1FTLt2f?width=800&height=800&quality=95&format=auto",
-   "score": 11,
+   "score": 10,
    "unknown": 1,
    "answers": [
     1,
@@ -22,14 +22,14 @@
     1,
     1,
     1,
-    1,
+    0,
     1,
     null
    ],
-   "liq": 256075,
-   "vol": 1019889,
-   "mcap": 9353199,
-   "holders": 26945,
+   "liq": 251816,
+   "vol": 983772,
+   "mcap": 9040570,
+   "holders": 27910,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
    "launchpad": "Pump.Fun",
@@ -39,44 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796155835708
-  },
-  {
-   "ca": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-   "chain": "solana",
-   "sym": "GROKTIMUS",
-   "name": "Groktimus",
-   "img": "https://cdn.dexscreener.com/cms/images/_7WV_0OaMfYf6MNE?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 48716,
-   "vol": 2088123,
-   "mcap": 369693,
-   "holders": 6171,
-   "createdAt": 1795990927000,
-   "handle": "GroktimusMeme",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-   "scannedAt": 1796155837938
+   "scannedAt": 1796157611515
   }
  ]
 }
