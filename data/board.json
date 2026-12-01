@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796132512756,
+ "updatedAt": 1796134292476,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 274546,
-   "vol": 836622,
-   "mcap": 10820429,
+   "liq": 266967,
+   "vol": 857965,
+   "mcap": 10239705,
    "holders": 26945,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796132426811
+   "scannedAt": 1796134199258
   },
   {
    "ca": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 83194,
-   "vol": 1679553,
-   "mcap": 1123394,
-   "holders": 6266,
+   "liq": 75336,
+   "vol": 1681581,
+   "mcap": 923637,
+   "holders": 6191,
    "createdAt": 1795990927000,
    "handle": "GroktimusMeme",
    "launchpad": "Pump.Fun",
@@ -76,43 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-   "scannedAt": 1796132428773
-  },
-  {
-   "ca": "0x3a36c13941b39c56ccba19d6Ba0833F288dcbe97",
-   "chain": "ethereum",
-   "sym": "rhinodinos",
-   "name": "rhinodinos",
-   "img": "https://cdn.dexscreener.com/cms/images/5t_qvu93u9VbpUXp?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 49510,
-   "vol": 129631,
-   "mcap": 385005,
-   "holders": 124,
-   "createdAt": 1795918787000,
-   "handle": "rhinodinoseth",
-   "launchpad": null,
-   "flags": 2,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/ethereum/0x3eb0b6733969eef91e530b6a206d8a1083e39e09232b4d5717b6f4f5f0863ae2",
-   "scannedAt": 1796132494524
+   "scannedAt": 1796134200728
   }
  ]
 }
