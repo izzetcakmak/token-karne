@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796109467767,
+ "updatedAt": 1796111048416,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 43,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 290181,
-   "vol": 175801,
-   "mcap": 6163240,
+   "liq": 291789,
+   "vol": 176504,
+   "mcap": 6231042,
    "holders": 3196,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796109394615
+   "scannedAt": 1796110966829
   },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 285875,
-   "vol": 886972,
-   "mcap": 11821216,
+   "liq": 281438,
+   "vol": 874349,
+   "mcap": 11428456,
    "holders": 26469,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -76,44 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796109393023
-  },
-  {
-   "ca": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
-   "chain": "solana",
-   "sym": "GROKTIMUS",
-   "name": "Groktimus",
-   "img": "https://cdn.dexscreener.com/cms/images/_7WV_0OaMfYf6MNE?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 88454,
-   "vol": 1668564,
-   "mcap": 1300313,
-   "holders": 5712,
-   "createdAt": 1795990927000,
-   "handle": "GroktimusMeme",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-   "scannedAt": 1796109422212
+   "scannedAt": 1796110968515
   }
  ]
 }
