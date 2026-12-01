@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796127380859,
+ "updatedAt": 1796129254206,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 278189,
-   "vol": 831375,
-   "mcap": 11070165,
+   "liq": 279342,
+   "vol": 809909,
+   "mcap": 11130453,
    "holders": 26945,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796127289398
+   "scannedAt": 1796129169802
   },
   {
    "ca": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 70633,
-   "vol": 1678699,
-   "mcap": 814097,
-   "holders": 6402,
+   "liq": 79679,
+   "vol": 1685581,
+   "mcap": 1027326,
+   "holders": 6411,
    "createdAt": 1795990927000,
    "handle": "GroktimusMeme",
    "launchpad": "Pump.Fun",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-   "scannedAt": 1796127291522
+   "scannedAt": 1796129171311
   }
  ]
 }
