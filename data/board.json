@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796157693440,
+ "updatedAt": 1796159481301,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 251816,
-   "vol": 983772,
-   "mcap": 9040570,
+   "liq": 253867,
+   "vol": 915172,
+   "mcap": 9219188,
    "holders": 27910,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796157611515
+   "scannedAt": 1796159391619
+  },
+  {
+   "ca": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
+   "chain": "solana",
+   "sym": "Chadmas",
+   "name": "Chadmas",
+   "img": "https://cdn.dexscreener.com/cms/images/NuHFD3JHUIwZ85do?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 32886,
+   "vol": 43752,
+   "mcap": 220672,
+   "holders": 553,
+   "createdAt": 1796020465000,
+   "handle": "OfficialChadmas",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
+   "scannedAt": 1796159403693
   }
  ]
 }
