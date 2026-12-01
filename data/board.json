@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796130728101,
+ "updatedAt": 1796132512756,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 282237,
-   "vol": 811063,
-   "mcap": 11368073,
+   "liq": 274546,
+   "vol": 836622,
+   "mcap": 10820429,
    "holders": 26945,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796130640345
+   "scannedAt": 1796132426811
   },
   {
    "ca": "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 81166,
-   "vol": 1676148,
-   "mcap": 1065309,
-   "holders": 6341,
+   "liq": 83194,
+   "vol": 1679553,
+   "mcap": 1123394,
+   "holders": 6266,
    "createdAt": 1795990927000,
    "handle": "GroktimusMeme",
    "launchpad": "Pump.Fun",
@@ -76,14 +76,14 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/2ubbthuhap2oqd9619skz3nqcfxwsflqyn4mopnyqzjf",
-   "scannedAt": 1796130641965
+   "scannedAt": 1796132428773
   },
   {
-   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-   "chain": "solana",
-   "sym": "Rizzmas",
-   "name": "Rizzmas",
-   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
+   "ca": "0x3a36c13941b39c56ccba19d6Ba0833F288dcbe97",
+   "chain": "ethereum",
+   "sym": "rhinodinos",
+   "name": "rhinodinos",
+   "img": "https://cdn.dexscreener.com/cms/images/5t_qvu93u9VbpUXp?width=800&height=800&quality=95&format=auto",
    "score": 9,
    "unknown": 1,
    "answers": [
@@ -91,29 +91,28 @@
     1,
     1,
     1,
-    1,
+    0,
     0,
     1,
     1,
     1,
     1,
-    0,
+    1,
     null
    ],
-   "liq": 202045,
-   "vol": 33849,
-   "mcap": 518542,
-   "holders": 129753,
-   "createdAt": 1703441172000,
-   "handle": "OGRIZZMAS",
+   "liq": 49510,
+   "vol": 129631,
+   "mcap": 385005,
+   "holders": 124,
+   "createdAt": 1795918787000,
+   "handle": "rhinodinoseth",
    "launchpad": null,
-   "flags": 0,
+   "flags": 2,
    "sources": [
-    "GoPlus",
-    "RugCheck"
+    "GoPlus"
    ],
-   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1796130661893
+   "url": "https://dexscreener.com/ethereum/0x3eb0b6733969eef91e530b6a206d8a1083e39e09232b4d5717b6f4f5f0863ae2",
+   "scannedAt": 1796132494524
   }
  ]
 }
