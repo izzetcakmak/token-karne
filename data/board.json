@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796184776079,
+ "updatedAt": 1796186603633,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 248998,
-   "vol": 894553,
-   "mcap": 8926418,
+   "liq": 248374,
+   "vol": 935215,
+   "mcap": 8846927,
    "holders": 27910,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796184694519
+   "scannedAt": 1796186517998
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 257945,
-   "vol": 198304,
-   "mcap": 4866876,
+   "liq": 258004,
+   "vol": 198871,
+   "mcap": 4868933,
    "holders": 3193,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796184696560
+   "scannedAt": 1796186519581
+  },
+  {
+   "ca": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+   "chain": "solana",
+   "sym": "HOGE",
+   "name": "Hogecoin",
+   "img": "https://cdn.dexscreener.com/cms/images/tPozLf116uby0gu3?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 55915,
+   "vol": 91864,
+   "mcap": 161678,
+   "holders": 3666,
+   "createdAt": 1794725770000,
+   "handle": "hogecoinpump",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
+   "scannedAt": 1796186522645
   }
  ]
 }
