@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796202750969,
+ "updatedAt": 1796204569853,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 244800,
-   "vol": 1079815,
-   "mcap": 8566939,
+   "liq": 243926,
+   "vol": 1055122,
+   "mcap": 8530014,
    "holders": 28405,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796202656864
+   "scannedAt": 1796204490796
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 262899,
-   "vol": 215335,
-   "mcap": 5051499,
+   "liq": 261708,
+   "vol": 199872,
+   "mcap": 5006275,
    "holders": 3210,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,14 +76,14 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796202658946
+   "scannedAt": 1796204492220
   },
   {
-   "ca": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+   "ca": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
    "chain": "solana",
-   "sym": "PumpMas",
-   "name": "PumpMas",
-   "img": "https://cdn.dexscreener.com/cms/images/TjESd9TNidpILheQ?width=800&height=800&quality=95&format=auto",
+   "sym": "XMAS",
+   "name": "xmas inu",
+   "img": "https://cdn.dexscreener.com/cms/images/qR14utzFSeGtfLyJ?width=800&height=800&quality=95&format=auto",
    "score": 9,
    "unknown": 1,
    "answers": [
@@ -91,29 +91,29 @@
     1,
     1,
     1,
+    1,
     0,
+    1,
+    1,
+    1,
     0,
-    1,
-    1,
-    1,
-    1,
     1,
     null
    ],
-   "liq": 32021,
-   "vol": 31754,
-   "mcap": 174065,
-   "holders": 738,
-   "createdAt": 1794689998000,
-   "handle": "pumpmassol",
+   "liq": 70839,
+   "vol": 135659,
+   "mcap": 626631,
+   "holders": 1743,
+   "createdAt": 1795036497000,
+   "handle": "xmasinu_",
    "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
     "GoPlus",
     "RugCheck"
    ],
-   "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
-   "scannedAt": 1796202660920
+   "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
+   "scannedAt": 1796204520780
   }
  ]
 }
