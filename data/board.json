@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796168224829,
+ "updatedAt": 1796171067888,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 269842,
-   "vol": 183716,
-   "mcap": 5324913,
+   "liq": 263934,
+   "vol": 188669,
+   "mcap": 5095088,
    "holders": 3193,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796168099797
+   "scannedAt": 1796170988910
   },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 257454,
-   "vol": 896075,
-   "mcap": 9553251,
+   "liq": 250037,
+   "vol": 891347,
+   "mcap": 9039915,
    "holders": 27910,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -76,44 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796168103016
-  },
-  {
-   "ca": "ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump",
-   "chain": "solana",
-   "sym": "Chadmas",
-   "name": "Chadmas",
-   "img": "https://cdn.dexscreener.com/cms/images/NuHFD3JHUIwZ85do?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    0,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 32954,
-   "vol": 37963,
-   "mcap": 223235,
-   "holders": 574,
-   "createdAt": 1796020465000,
-   "handle": "OfficialChadmas",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/4xhlmdwlpbwpjrhrcxz2xhjgzwmtftqnzqnlpkyvrahx",
-   "scannedAt": 1796168106160
+   "scannedAt": 1796170990877
   }
  ]
 }
