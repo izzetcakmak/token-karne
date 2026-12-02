@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796195773557,
+ "updatedAt": 1796197474798,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 241627,
-   "vol": 1022321,
-   "mcap": 8416982,
+   "liq": 230556,
+   "vol": 1049975,
+   "mcap": 7642003,
    "holders": 28405,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796195699863
+   "scannedAt": 1796197398965
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 261594,
-   "vol": 215279,
-   "mcap": 5001354,
+   "liq": 262304,
+   "vol": 214941,
+   "mcap": 5029296,
    "holders": 3210,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796195701311
+   "scannedAt": 1796197400466
   }
  ]
 }
