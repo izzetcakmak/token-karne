@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796233111114,
+ "updatedAt": 1796235229752,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 43,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 260964,
-   "vol": 1214043,
-   "mcap": 9701342,
+   "liq": 258914,
+   "vol": 1217667,
+   "mcap": 9573744,
    "holders": 30045,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796233035384
+   "scannedAt": 1796235153317
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 250159,
-   "vol": 207546,
-   "mcap": 4572866,
+   "liq": 250743,
+   "vol": 205201,
+   "mcap": 4594216,
    "holders": 3203,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796233037147
+   "scannedAt": 1796235154816
+  },
+  {
+   "ca": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
+   "chain": "solana",
+   "sym": "PumpMas",
+   "name": "PumpMas",
+   "img": "https://cdn.dexscreener.com/cms/images/TjESd9TNidpILheQ?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 32939,
+   "vol": 23018,
+   "mcap": 185362,
+   "holders": 738,
+   "createdAt": 1794689998000,
+   "handle": "pumpmassol",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/b1mjhdyip3t6uqyhoipj1hza1g3yxjbvfysnjucb5cgd",
+   "scannedAt": 1796235182158
   }
  ]
 }
