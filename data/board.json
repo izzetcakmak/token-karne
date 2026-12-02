@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796173450820,
+ "updatedAt": 1796176056116,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 265588,
-   "vol": 189716,
-   "mcap": 5159136,
+   "liq": 255098,
+   "vol": 199954,
+   "mcap": 4761499,
    "holders": 3193,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796173358294
+   "scannedAt": 1796175970948
   },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 250718,
-   "vol": 888557,
-   "mcap": 9084907,
+   "liq": 250350,
+   "vol": 888241,
+   "mcap": 9093592,
    "holders": 27910,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796173360925
+   "scannedAt": 1796175973039
+  },
+  {
+   "ca": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
+   "chain": "solana",
+   "sym": "FI",
+   "name": "Fortnite Inu",
+   "img": "https://cdn.dexscreener.com/cms/images/wS24BmTq3dKfCvmx?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 53154,
+   "vol": 2309477,
+   "mcap": 483990,
+   "holders": 8806,
+   "createdAt": 1796086700000,
+   "handle": "FortniteInuSol",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/t8mb3thrla6trrvfv1fkpbvks2pyiuhkvcjy3y7gxsz",
+   "scannedAt": 1796176023037
   }
  ]
 }
