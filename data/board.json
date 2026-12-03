@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796321668414,
+ "updatedAt": 1796323506904,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 235211,
-   "vol": 491638,
-   "mcap": 4011184,
+   "liq": 230866,
+   "vol": 492502,
+   "mcap": 3865683,
    "holders": 3142,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796321472618
+   "scannedAt": 1796323426266
   },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 225412,
-   "vol": 1074652,
-   "mcap": 7595400,
+   "liq": 220929,
+   "vol": 1074413,
+   "mcap": 7345373,
    "holders": 30231,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796321476377
+   "scannedAt": 1796323427770
+  },
+  {
+   "ca": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+   "chain": "solana",
+   "sym": "BB84",
+   "name": "BB84",
+   "img": "https://cdn.dexscreener.com/cms/images/Os_UVCPWWlOhMBHn?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 43593,
+   "vol": 99823,
+   "mcap": 249065,
+   "holders": 234,
+   "createdAt": 1794067156000,
+   "handle": "bb84sh",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/jdr2nlw1farffxugpz39xiz7mfwivqzd8zgxwd4ghery",
+   "scannedAt": 1796323444091
   }
  ]
 }
