@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796276622385,
+ "updatedAt": 1796278707352,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 281008,
-   "vol": 1407543,
-   "mcap": 11674413,
+   "liq": 267105,
+   "vol": 1507470,
+   "mcap": 10771204,
    "holders": 29115,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796276548542
+   "scannedAt": 1796278628259
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 208834,
-   "vol": 363066,
-   "mcap": 3183452,
+   "liq": 200060,
+   "vol": 368383,
+   "mcap": 2923885,
    "holders": 3206,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796276549944
+   "scannedAt": 1796278630332
   }
  ]
 }
