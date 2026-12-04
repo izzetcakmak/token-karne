@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796391339415,
+ "updatedAt": 1796393347796,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 234618,
-   "vol": 382559,
-   "mcap": 8394315,
+   "liq": 235483,
+   "vol": 379928,
+   "mcap": 8507288,
    "holders": 30801,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796391260909
+   "scannedAt": 1796393275676
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 222297,
-   "vol": 166371,
-   "mcap": 3581768,
+   "liq": 222305,
+   "vol": 146741,
+   "mcap": 3581898,
    "holders": 3155,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,14 +76,14 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796391262892
+   "scannedAt": 1796393277648
   },
   {
-   "ca": "BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq",
+   "ca": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
    "chain": "solana",
-   "sym": "BB84",
-   "name": "BB84",
-   "img": "https://cdn.dexscreener.com/cms/images/Os_UVCPWWlOhMBHn?width=800&height=800&quality=95&format=auto",
+   "sym": "FUNNY",
+   "name": "Funny Money",
+   "img": "https://cdn.dexscreener.com/cms/images/snV60SbQUzPh6g7r?width=800&height=800&quality=95&format=auto",
    "score": 9,
    "unknown": 1,
    "answers": [
@@ -100,20 +100,20 @@
     1,
     null
    ],
-   "liq": 38894,
-   "vol": 65966,
-   "mcap": 213277,
-   "holders": 888,
-   "createdAt": 1794067156000,
-   "handle": "bb84sh",
-   "launchpad": null,
+   "liq": 30631,
+   "vol": 68740,
+   "mcap": 214159,
+   "holders": 327,
+   "createdAt": 1796136019000,
+   "handle": "tyler",
+   "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
     "GoPlus",
     "RugCheck"
    ],
-   "url": "https://dexscreener.com/solana/jdr2nlw1farffxugpz39xiz7mfwivqzd8zgxwd4ghery",
-   "scannedAt": 1796391300861
+   "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
+   "scannedAt": 1796393280578
   }
  ]
 }
