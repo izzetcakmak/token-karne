@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796528137807,
+ "updatedAt": 1796530160098,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 216723,
-   "vol": 108772,
-   "mcap": 3389503,
+   "liq": 213214,
+   "vol": 109462,
+   "mcap": 3281882,
    "holders": 3138,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796528060622
+   "scannedAt": 1796530088969
   },
   {
    "ca": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 97151,
-   "vol": 1069871,
-   "mcap": 1525664,
+   "liq": 93218,
+   "vol": 1047694,
+   "mcap": 1409096,
    "holders": 26263,
    "createdAt": 1794025843000,
    "handle": "bruhvengersfun",
@@ -76,44 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ehpzesdxtymvwz1iy5nt3lrnjy1xbc1kgqspl1kqnyiv",
-   "scannedAt": 1796528062172
-  },
-  {
-   "ca": "4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump",
-   "chain": "solana",
-   "sym": "XMAS",
-   "name": "xmas inu",
-   "img": "https://cdn.dexscreener.com/cms/images/qR14utzFSeGtfLyJ?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    0,
-    1,
-    null
-   ],
-   "liq": 98155,
-   "vol": 224997,
-   "mcap": 1175280,
-   "holders": 1848,
-   "createdAt": 1795036497000,
-   "handle": "xmasinu_",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/cmnhlrebrae4h5ajxqmq9uygx4nacogwiwa9gsdlpul6",
-   "scannedAt": 1796528100663
+   "scannedAt": 1796530090674
   }
  ]
 }
