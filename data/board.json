@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796670488595,
+ "updatedAt": 1796672626118,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 33888,
-   "vol": 46817,
-   "mcap": 280829,
+   "liq": 33747,
+   "vol": 46985,
+   "mcap": 277897,
    "holders": 453,
    "createdAt": 1796136019000,
    "handle": "tyler",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-   "scannedAt": 1796670387175
+   "scannedAt": 1796672544330
   }
  ]
 }
