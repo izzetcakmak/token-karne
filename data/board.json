@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796638150689,
+ "updatedAt": 1796639765985,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 43,
+ "scanned": 44,
  "items": [
   {
    "ca": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 37741,
-   "vol": 683120,
-   "mcap": 182559,
-   "holders": 1733,
+   "liq": 35136,
+   "vol": 699587,
+   "mcap": 156510,
+   "holders": 1771,
    "createdAt": 1796495436000,
    "handle": "saylor",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw",
-   "scannedAt": 1796638142768
+   "scannedAt": 1796639641343
   },
   {
    "ca": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 35088,
-   "vol": 48633,
-   "mcap": 287402,
-   "holders": 438,
+   "liq": 34987,
+   "vol": 48370,
+   "mcap": 285904,
+   "holders": 437,
    "createdAt": 1796136019000,
    "handle": "tyler",
    "launchpad": "Pump.Fun",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-   "scannedAt": 1796638073018
+   "scannedAt": 1796639643106
   }
  ]
 }
