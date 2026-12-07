@@ -1,9 +1,46 @@
 {
- "updatedAt": 1796636262437,
+ "updatedAt": 1796638150689,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 43,
  "items": [
+  {
+   "ca": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
+   "chain": "solana",
+   "sym": "LAURA",
+   "name": "Laura Sats",
+   "img": "https://cdn.dexscreener.com/cms/images/CMjMRsd9iM7I_Fxb?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 37741,
+   "vol": 683120,
+   "mcap": 182559,
+   "holders": 1733,
+   "createdAt": 1796495436000,
+   "handle": "saylor",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw",
+   "scannedAt": 1796638142768
+  },
   {
    "ca": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
    "chain": "solana",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 34569,
-   "vol": 48873,
-   "mcap": 278011,
+   "liq": 35088,
+   "vol": 48633,
+   "mcap": 287402,
    "holders": 438,
    "createdAt": 1796136019000,
    "handle": "tyler",
@@ -39,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-   "scannedAt": 1796636180986
+   "scannedAt": 1796638073018
   }
  ]
 }
