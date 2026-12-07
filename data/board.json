@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796675749929,
+ "updatedAt": 1796677709648,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 268735,
-   "vol": 2596897,
-   "mcap": 12516333,
-   "holders": 1268,
+   "liq": 267537,
+   "vol": 2682121,
+   "mcap": 12394529,
+   "holders": 1350,
    "createdAt": 1796524703000,
    "handle": "BleponEth",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/ethereum/0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
-   "scannedAt": 1796675714866
+   "scannedAt": 1796677621737
   },
   {
    "ca": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
@@ -62,10 +62,10 @@
     1,
     null
    ],
-   "liq": 33681,
-   "vol": 46579,
-   "mcap": 277310,
-   "holders": 453,
+   "liq": 35263,
+   "vol": 45781,
+   "mcap": 302382,
+   "holders": 456,
    "createdAt": 1796136019000,
    "handle": "tyler",
    "launchpad": "Pump.Fun",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-   "scannedAt": 1796675663881
+   "scannedAt": 1796677623828
   }
  ]
 }
