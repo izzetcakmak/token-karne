@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796650514935,
+ "updatedAt": 1796652564937,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 235114,
-   "vol": 123968,
-   "mcap": 3969465,
+   "liq": 233726,
+   "vol": 124673,
+   "mcap": 3922880,
    "holders": 3147,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796650440884
+   "scannedAt": 1796652490205
   },
   {
    "ca": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 34088,
-   "vol": 50926,
-   "mcap": 277011,
-   "holders": 439,
+   "liq": 34359,
+   "vol": 50218,
+   "mcap": 281688,
+   "holders": 440,
    "createdAt": 1796136019000,
    "handle": "tyler",
    "launchpad": "Pump.Fun",
@@ -76,44 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/dnbigxwkhfpov3e2vxgdafd1vnhu1tkhnb7qbxyaufgc",
-   "scannedAt": 1796650434280
-  },
-  {
-   "ca": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
-   "chain": "solana",
-   "sym": "LAURA",
-   "name": "Laura Sats",
-   "img": "https://cdn.dexscreener.com/cms/images/CMjMRsd9iM7I_Fxb?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 32568,
-   "vol": 755697,
-   "mcap": 141493,
-   "holders": 1861,
-   "createdAt": 1796495436000,
-   "handle": "saylor",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/8xak2nrsqhpvkpeagb8emmzzn9irq2qpcxdcqt8picfw",
-   "scannedAt": 1796650435973
+   "scannedAt": 1796652491684
   }
  ]
 }
