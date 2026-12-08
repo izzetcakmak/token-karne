@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796690856167,
+ "updatedAt": 1796692174694,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 265974,
-   "vol": 3042606,
-   "mcap": 12395319,
+   "liq": 256508,
+   "vol": 3015341,
+   "mcap": 11578141,
    "holders": 1482,
    "createdAt": 1796524703000,
    "handle": "BleponEth",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/ethereum/0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
-   "scannedAt": 1796690744384
+   "scannedAt": 1796692093713
   }
  ]
 }
