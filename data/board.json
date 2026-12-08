@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796735337627,
+ "updatedAt": 1796736920677,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -27,7 +27,7 @@
     null
    ],
    "liq": 74887,
-   "vol": 1720243,
+   "vol": 1689849,
    "mcap": 995860,
    "holders": 1477,
    "createdAt": 1796524703000,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/ethereum/0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
-   "scannedAt": 1796735258531
+   "scannedAt": 1796736841507
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -62,9 +62,9 @@
     0,
     null
    ],
-   "liq": 223362,
-   "vol": 78163,
-   "mcap": 3581593,
+   "liq": 225105,
+   "vol": 77930,
+   "mcap": 3637131,
    "holders": 3136,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796735260033
+   "scannedAt": 1796736843475
   }
  ]
 }
