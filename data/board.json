@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796713740341,
+ "updatedAt": 1796715313594,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 42,
+ "scanned": 43,
  "items": [
   {
    "ca": "0xcc14f3774769bC9C87E82fe8513C4a671cCc9468",
@@ -27,7 +27,7 @@
     null
    ],
    "liq": 73910,
-   "vol": 2463698,
+   "vol": 2381502,
    "mcap": 982875,
    "holders": 1476,
    "createdAt": 1796524703000,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/ethereum/0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
-   "scannedAt": 1796713667529
+   "scannedAt": 1796715239346
   }
  ]
 }
