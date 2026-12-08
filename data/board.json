@@ -1,45 +1,9 @@
 {
- "updatedAt": 1796746191177,
+ "updatedAt": 1796747716366,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
-  {
-   "ca": "0xcc14f3774769bC9C87E82fe8513C4a671cCc9468",
-   "chain": "ethereum",
-   "sym": "Blep",
-   "name": "Blep",
-   "img": "https://cdn.dexscreener.com/cms/images/60__Ry7RbHzf7bBt?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 74887,
-   "vol": 1510917,
-   "mcap": 995860,
-   "holders": 1477,
-   "createdAt": 1796524703000,
-   "handle": "BleponEth",
-   "launchpad": null,
-   "flags": 1,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/ethereum/0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
-   "scannedAt": 1796746099305
-  },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
    "chain": "solana",
@@ -62,10 +26,10 @@
     0,
     null
    ],
-   "liq": 208127,
-   "vol": 88932,
-   "mcap": 3113617,
-   "holders": 3136,
+   "liq": 209591,
+   "vol": 86466,
+   "mcap": 3157309,
+   "holders": 3129,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
    "launchpad": "Pump.Fun",
@@ -75,7 +39,80 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796746101635
+   "scannedAt": 1796747635113
+  },
+  {
+   "ca": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+   "chain": "solana",
+   "sym": "LC",
+   "name": "LC SHIB",
+   "img": "https://cdn.dexscreener.com/cms/images/PXC1NYwJ4ZADLzhv?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 105259,
+   "vol": 88257,
+   "mcap": 704791,
+   "holders": 3779,
+   "createdAt": 1737933967000,
+   "handle": "degensafefun",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
+   "scannedAt": 1796747642383
+  },
+  {
+   "ca": "0xcc14f3774769bC9C87E82fe8513C4a671cCc9468",
+   "chain": "ethereum",
+   "sym": "Blep",
+   "name": "Blep",
+   "img": "https://cdn.dexscreener.com/cms/images/60__Ry7RbHzf7bBt?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 74887,
+   "vol": 1507167,
+   "mcap": 995860,
+   "holders": 1477,
+   "createdAt": 1796524703000,
+   "handle": "BleponEth",
+   "launchpad": null,
+   "flags": 2,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/ethereum/0x92c5ce7f85e2c48a410fe4780618a54abf025bdd4ec5b3f633d367a4101dc1cc",
+   "scannedAt": 1796747633455
   }
  ]
 }
