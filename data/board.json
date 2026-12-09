@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796852164912,
+ "updatedAt": 1796854191355,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 36509,
-   "vol": 177574,
-   "mcap": 165974,
-   "holders": 15302,
+   "liq": 38302,
+   "vol": 179802,
+   "mcap": 185915,
+   "holders": 15296,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,44 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796852085183
-  },
-  {
-   "ca": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
-   "chain": "solana",
-   "sym": "Buttcoin",
-   "name": "Buttcoin",
-   "img": "https://cdn.dexscreener.com/cms/images/baf3d4bdaac47ef59f32c8ddc11f83e995f351be1eef6d4d192d72ff8def0020?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 583682,
-   "vol": 220558,
-   "mcap": 5688169,
-   "holders": 22601,
-   "createdAt": 1767965767000,
-   "handle": "buttcoin",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/ffcygssgwhfora9rxxka48p8yfoz8tsw85jpo3cqhdys",
-   "scannedAt": 1796852083551
+   "scannedAt": 1796854121315
   }
  ]
 }
