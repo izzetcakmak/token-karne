@@ -114,5 +114,8 @@
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
    "scannedAt": 1796846930341
   }
- ]
+ ],
+ "stale": true,
+ "lastAttemptAt": 1796849205906,
+ "lastAttemptScanned": 0
 }
