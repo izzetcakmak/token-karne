@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796794752218,
+ "updatedAt": 1796796966448,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 122951,
-   "vol": 185242,
-   "mcap": 1011447,
+   "liq": 120414,
+   "vol": 186678,
+   "mcap": 969754,
    "holders": 3828,
    "createdAt": 1737933967000,
    "handle": "degensafefun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-   "scannedAt": 1796794675047
+   "scannedAt": 1796796887750
   }
  ]
 }
