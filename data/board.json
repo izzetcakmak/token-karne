@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796823487053,
+ "updatedAt": 1796825422469,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 209967,
-   "vol": 130922,
-   "mcap": 3161251,
+   "liq": 205437,
+   "vol": 133517,
+   "mcap": 3027427,
    "holders": 3175,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796823416405
+   "scannedAt": 1796825354753
   },
   {
    "ca": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 125313,
-   "vol": 189676,
-   "mcap": 1004124,
+   "liq": 123904,
+   "vol": 188227,
+   "mcap": 983662,
    "holders": 3910,
    "createdAt": 1737933967000,
    "handle": "degensafefun",
@@ -76,7 +76,43 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-   "scannedAt": 1796823417798
+   "scannedAt": 1796825356236
+  },
+  {
+   "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
+   "chain": "bsc",
+   "sym": "RATS",
+   "name": "RATS",
+   "img": "https://cdn.dexscreener.com/cms/images/hCFqdMIpd1Fkkt8Q?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 99588,
+   "vol": 223718,
+   "mcap": 484420,
+   "holders": 1081,
+   "createdAt": 1796724237000,
+   "handle": "RATSBNB",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
+   "scannedAt": 1796825407803
   }
  ]
 }
