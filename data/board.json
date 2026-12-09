@@ -1,9 +1,46 @@
 {
- "updatedAt": 1796850885135,
+ "updatedAt": 1796852164912,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 29,
+ "scanned": 45,
  "items": [
+  {
+   "ca": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "chain": "solana",
+   "sym": "Jesus",
+   "name": "So Did Jesus",
+   "img": "https://cdn.dexscreener.com/cms/images/6uk3LodQzoiy0hZQ?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 36509,
+   "vol": 177574,
+   "mcap": 165974,
+   "holders": 15302,
+   "createdAt": 1796362358000,
+   "handle": "jesse_0466",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
+   "scannedAt": 1796852085183
+  },
   {
    "ca": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
    "chain": "solana",
@@ -26,9 +63,9 @@
     0,
     null
    ],
-   "liq": 559923,
-   "vol": 191480,
-   "mcap": 5193365,
+   "liq": 583682,
+   "vol": 220558,
+   "mcap": 5688169,
    "holders": 22601,
    "createdAt": 1767965767000,
    "handle": "buttcoin",
@@ -39,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ffcygssgwhfora9rxxka48p8yfoz8tsw85jpo3cqhdys",
-   "scannedAt": 1796850691751
+   "scannedAt": 1796852083551
   }
  ]
 }
