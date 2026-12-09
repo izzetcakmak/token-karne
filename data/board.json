@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796857739973,
+ "updatedAt": 1796859381933,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 36794,
-   "vol": 178352,
-   "mcap": 170563,
-   "holders": 15289,
+   "liq": 37541,
+   "vol": 179556,
+   "mcap": 177591,
+   "holders": 15287,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796857655130
+   "scannedAt": 1796859297768
   },
   {
    "ca": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 31672,
-   "vol": 27122,
-   "mcap": 181282,
-   "holders": 757,
+   "liq": 31275,
+   "vol": 25619,
+   "mcap": 177723,
+   "holders": 774,
    "createdAt": 1795019181000,
    "handle": "wizardingfans",
    "launchpad": "Pump.Fun",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/pjxgzmudyerjcvi1etnfkcyhhmnnpgwutlqtf63p6oa",
-   "scannedAt": 1796857657528
+   "scannedAt": 1796859299342
   }
  ]
 }
