@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796778545778,
+ "updatedAt": 1796780230295,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 123193,
-   "vol": 144307,
-   "mcap": 1011707,
+   "liq": 124891,
+   "vol": 157820,
+   "mcap": 1039229,
    "holders": 3828,
    "createdAt": 1737933967000,
    "handle": "degensafefun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-   "scannedAt": 1796778470465
+   "scannedAt": 1796780149604
   }
  ]
 }
