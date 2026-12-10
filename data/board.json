@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796865514463,
+ "updatedAt": 1796866946565,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 38821,
-   "vol": 181065,
-   "mcap": 191318,
-   "holders": 15270,
+   "liq": 37903,
+   "vol": 181619,
+   "mcap": 183614,
+   "holders": 15269,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796865421933
+   "scannedAt": 1796866871517
   },
   {
    "ca": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
@@ -64,7 +64,7 @@
     null
    ],
    "liq": 131114,
-   "vol": 187420,
+   "vol": 176784,
    "mcap": 1111684,
    "holders": 3950,
    "createdAt": 1737933967000,
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-   "scannedAt": 1796865423566
+   "scannedAt": 1796866872899
   }
  ]
 }
