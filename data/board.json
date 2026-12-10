@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796904853815,
+ "updatedAt": 1796906694748,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 31383,
-   "vol": 174620,
-   "mcap": 121485,
-   "holders": 15312,
+   "liq": 31650,
+   "vol": 163378,
+   "mcap": 123312,
+   "holders": 15290,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796904775575
+   "scannedAt": 1796906616307
   },
   {
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 303336,
-   "vol": 5322811,
-   "mcap": 2114632,
-   "holders": 14689,
+   "liq": 293220,
+   "vol": 5203346,
+   "mcap": 2298090,
+   "holders": 14836,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1796904787381
+   "scannedAt": 1796906618176
   }
  ]
 }
