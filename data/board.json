@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796866946565,
+ "updatedAt": 1796868893622,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 37903,
-   "vol": 181619,
-   "mcap": 183614,
-   "holders": 15269,
+   "liq": 37088,
+   "vol": 180835,
+   "mcap": 176012,
+   "holders": 15268,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796866871517
+   "scannedAt": 1796868797727
+  },
+  {
+   "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "chain": "solana",
+   "sym": "CBUCKS",
+   "name": "Cartoon Money",
+   "img": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 207947,
+   "vol": 123628,
+   "mcap": 3097114,
+   "holders": 3140,
+   "createdAt": 1791311393000,
+   "handle": "cartoonmoney_ai",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+   "scannedAt": 1796868845030
   },
   {
    "ca": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
@@ -63,9 +100,9 @@
     1,
     null
    ],
-   "liq": 131114,
-   "vol": 176784,
-   "mcap": 1111684,
+   "liq": 129365,
+   "vol": 165827,
+   "mcap": 1098149,
    "holders": 3950,
    "createdAt": 1737933967000,
    "handle": "degensafefun",
@@ -76,7 +113,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
-   "scannedAt": 1796866872899
+   "scannedAt": 1796868800130
   }
  ]
 }
