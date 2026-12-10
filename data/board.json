@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796870640209,
+ "updatedAt": 1796872363332,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 39530,
-   "vol": 181969,
-   "mcap": 198272,
-   "holders": 15266,
+   "liq": 37299,
+   "vol": 182992,
+   "mcap": 176520,
+   "holders": 15262,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796870436048
+   "scannedAt": 1796872276405
   }
  ]
 }
