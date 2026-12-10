@@ -1,46 +1,9 @@
 {
- "updatedAt": 1796922568349,
+ "updatedAt": 1796924272192,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
-  {
-   "ca": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-   "chain": "solana",
-   "sym": "Jesus",
-   "name": "So Did Jesus",
-   "img": "https://cdn.dexscreener.com/cms/images/6uk3LodQzoiy0hZQ?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 30568,
-   "vol": 142089,
-   "mcap": 114602,
-   "holders": 15345,
-   "createdAt": 1796362358000,
-   "handle": "jesse_0466",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796922484114
-  },
   {
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
    "chain": "solana",
@@ -63,10 +26,10 @@
     1,
     null
    ],
-   "liq": 286117,
-   "vol": 5329429,
-   "mcap": 1596439,
-   "holders": 16726,
+   "liq": 288057,
+   "vol": 5368995,
+   "mcap": 1501507,
+   "holders": 16807,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -76,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1796922485586
+   "scannedAt": 1796924179991
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,9 +63,9 @@
     1,
     null
    ],
-   "liq": 136475,
-   "vol": 1644186,
-   "mcap": 851866,
+   "liq": 132353,
+   "vol": 1582924,
+   "mcap": 801037,
    "holders": 327749,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -112,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1796922487653
+   "scannedAt": 1796924182070
   }
  ]
 }
