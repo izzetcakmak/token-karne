@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796877756281,
+ "updatedAt": 1796879462313,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 32486,
-   "vol": 196771,
-   "mcap": 132757,
-   "holders": 15269,
+   "liq": 33369,
+   "vol": 196173,
+   "mcap": 140354,
+   "holders": 15270,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796877668220
+   "scannedAt": 1796879384201
+  },
+  {
+   "ca": "8rjgC1GsBo4fwuXjq7Hy12SAFxgFxbtSJJSFBYkVpump",
+   "chain": "solana",
+   "sym": "WW",
+   "name": "The Wizarding World ",
+   "img": "https://cdn.dexscreener.com/cms/images/BeXJI_JjPrT9IbTd?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 30249,
+   "vol": 23783,
+   "mcap": 169312,
+   "holders": 774,
+   "createdAt": 1795019181000,
+   "handle": "wizardingfans",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/pjxgzmudyerjcvi1etnfkcyhhmnnpgwutlqtf63p6oa",
+   "scannedAt": 1796879402486
   }
  ]
 }
