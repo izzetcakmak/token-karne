@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796902639581,
+ "updatedAt": 1796904853815,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 30889,
-   "vol": 175654,
-   "mcap": 118219,
-   "holders": 15382,
+   "liq": 31383,
+   "vol": 174620,
+   "mcap": 121485,
+   "holders": 15312,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796902571220
+   "scannedAt": 1796904775575
+  },
+  {
+   "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "chain": "solana",
+   "sym": "TWO",
+   "name": "TwoStrangers",
+   "img": "https://cdn.dexscreener.com/cms/images/7G_3DUZ22W9k5ZRU?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 303336,
+   "vol": 5322811,
+   "mcap": 2114632,
+   "holders": 14689,
+   "createdAt": 1796818213000,
+   "handle": "imadvay",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
+   "scannedAt": 1796904787381
   }
  ]
 }
