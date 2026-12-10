@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796899132247,
+ "updatedAt": 1796901001344,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 31664,
-   "vol": 178871,
-   "mcap": 124907,
-   "holders": 15397,
+   "liq": 30613,
+   "vol": 175730,
+   "mcap": 116647,
+   "holders": 15389,
    "createdAt": 1796362358000,
    "handle": "jesse_0466",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/6qbztrqjwfe5o57yvivdhbjizxowrv4pw5nz9icsgbby",
-   "scannedAt": 1796899032906
+   "scannedAt": 1796900933220
   }
  ]
 }
