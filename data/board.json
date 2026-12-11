@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797010584926,
+ "updatedAt": 1797012719417,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 143487,
-   "vol": 2600841,
-   "mcap": 838911,
-   "holders": 19412,
+   "liq": 139148,
+   "vol": 2562724,
+   "mcap": 751995,
+   "holders": 19433,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797010489285
+   "scannedAt": 1797012639876
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 903888,
-   "vol": 30700753,
-   "mcap": 51925192,
+   "liq": 498117,
+   "vol": 32085585,
+   "mcap": 15613144,
    "holders": 40977,
    "createdAt": 1796901953000,
    "handle": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1797010490735
+   "scannedAt": 1797012641351
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 191736,
-   "vol": 79892,
-   "mcap": 2634144,
+   "liq": 189727,
+   "vol": 78944,
+   "mcap": 2580032,
    "holders": 3152,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797010492936
+   "scannedAt": 1797012642843
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 127157,
-   "vol": 691591,
-   "mcap": 729533,
+   "liq": 125150,
+   "vol": 709719,
+   "mcap": 703269,
    "holders": 832306,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -148,7 +148,80 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797010495170
+   "scannedAt": 1797012644383
+  },
+  {
+   "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
+   "chain": "solana",
+   "sym": "DSP",
+   "name": "DoShiPepe",
+   "img": "https://cdn.dexscreener.com/cms/images/ymRjrZgcCKMAsyJi?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    null
+   ],
+   "liq": 75752,
+   "vol": 31678,
+   "mcap": 729133,
+   "holders": 544,
+   "createdAt": 1794848435000,
+   "handle": "DoShiPepe",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
+   "scannedAt": 1797012661508
+  },
+  {
+   "ca": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+   "chain": "solana",
+   "sym": "BITPE",
+   "name": "Bitcoin Pepe",
+   "img": "https://cdn.dexscreener.com/cms/images/H2J1CFaPwdQIhO4j?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 3,
+   "answers": [
+    1,
+    1,
+    null,
+    null,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 37755,
+   "vol": 2723538,
+   "mcap": 301131,
+   "holders": 12936,
+   "createdAt": 1796925014000,
+   "handle": "thebitpe",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/bmjsp7h1terxaipu2sakiew2t1nnrivhhyfsek3cz5ds",
+   "scannedAt": 1797012679031
   }
  ]
 }
