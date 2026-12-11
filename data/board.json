@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796953316821,
+ "updatedAt": 1796955223477,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -10,11 +10,11 @@
    "sym": "TWO",
    "name": "TwoStrangers",
    "img": "https://cdn.dexscreener.com/cms/images/7G_3DUZ22W9k5ZRU?width=800&height=800&quality=95&format=auto",
-   "score": 9,
+   "score": 10,
    "unknown": 1,
    "answers": [
     1,
-    0,
+    1,
     1,
     1,
     1,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 215550,
-   "vol": 4276174,
-   "mcap": 1468453,
-   "holders": 18175,
+   "liq": 230280,
+   "vol": 4304141,
+   "mcap": 1865907,
+   "holders": 18283,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1796953222843
+   "scannedAt": 1796955135880
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 186661,
-   "vol": 74655,
-   "mcap": 2500849,
+   "liq": 187102,
+   "vol": 76409,
+   "mcap": 2512557,
    "holders": 3155,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796953224323
+   "scannedAt": 1796955138029
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,10 +100,10 @@
     1,
     null
    ],
-   "liq": 128345,
-   "vol": 1028838,
-   "mcap": 751567,
-   "holders": 572345,
+   "liq": 125202,
+   "vol": 1000741,
+   "mcap": 719933,
+   "holders": 573503,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -112,7 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1796953225794
+   "scannedAt": 1796955140125
   }
  ]
 }
