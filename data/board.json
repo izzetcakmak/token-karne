@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797003477413,
+ "updatedAt": 1797005451805,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 154039,
-   "vol": 2753335,
-   "mcap": 957924,
-   "holders": 19373,
+   "liq": 153867,
+   "vol": 2704108,
+   "mcap": 922201,
+   "holders": 19391,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797003394701
+   "scannedAt": 1797005369385
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 1132386,
-   "vol": 24597507,
-   "mcap": 83837216,
+   "liq": 1185438,
+   "vol": 26260793,
+   "mcap": 91291540,
    "holders": 33415,
    "createdAt": 1796901953000,
    "handle": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1797003396211
+   "scannedAt": 1797005370869
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 189665,
-   "vol": 79828,
-   "mcap": 2578602,
+   "liq": 189450,
+   "vol": 79668,
+   "mcap": 2572907,
    "holders": 3161,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797003398066
+   "scannedAt": 1797005372987
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,10 +136,10 @@
     1,
     null
    ],
-   "liq": 125139,
-   "vol": 766920,
-   "mcap": 712851,
-   "holders": 762026,
+   "liq": 121119,
+   "vol": 740708,
+   "mcap": 666771,
+   "holders": 799185,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797003399879
+   "scannedAt": 1797005375034
   }
  ]
 }
