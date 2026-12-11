@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797008951952,
+ "updatedAt": 1797010584926,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 140841,
-   "vol": 2653975,
-   "mcap": 763023,
-   "holders": 19415,
+   "liq": 143487,
+   "vol": 2600841,
+   "mcap": 838911,
+   "holders": 19412,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797008883240
+   "scannedAt": 1797010489285
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 812804,
-   "vol": 29642924,
-   "mcap": 42252468,
+   "liq": 903888,
+   "vol": 30700753,
+   "mcap": 51925192,
    "holders": 40977,
    "createdAt": 1796901953000,
    "handle": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1797008884712
+   "scannedAt": 1797010490735
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,10 +99,10 @@
     0,
     null
    ],
-   "liq": 193147,
-   "vol": 78346,
-   "mcap": 2672827,
-   "holders": 3161,
+   "liq": 191736,
+   "vol": 79892,
+   "mcap": 2634144,
+   "holders": 3152,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
    "launchpad": "Pump.Fun",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797008886427
+   "scannedAt": 1797010492936
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,10 +136,10 @@
     1,
     null
    ],
-   "liq": 120438,
-   "vol": 686118,
-   "mcap": 654569,
-   "holders": 799185,
+   "liq": 127157,
+   "vol": 691591,
+   "mcap": 729533,
+   "holders": 832306,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797008888175
+   "scannedAt": 1797010495170
   }
  ]
 }
