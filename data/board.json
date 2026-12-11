@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796994602799,
+ "updatedAt": 1796996323783,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 145378,
-   "vol": 3152959,
-   "mcap": 865706,
-   "holders": 19068,
+   "liq": 140460,
+   "vol": 3072441,
+   "mcap": 846489,
+   "holders": 19135,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1796994522162
+   "scannedAt": 1796996238544
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 827818,
-   "vol": 18875737,
-   "mcap": 46130718,
+   "liq": 1001968,
+   "vol": 19718551,
+   "mcap": 67270699,
    "holders": 20249,
    "createdAt": 1796901953000,
    "handle": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1796994523629
+   "scannedAt": 1796996240023
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 186534,
-   "vol": 87580,
-   "mcap": 2495757,
+   "liq": 188808,
+   "vol": 83326,
+   "mcap": 2555874,
    "holders": 3161,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796994525330
+   "scannedAt": 1796996242092
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 124301,
-   "vol": 829559,
-   "mcap": 703778,
+   "liq": 126093,
+   "vol": 825904,
+   "mcap": 721130,
    "holders": 734079,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1796994526816
+   "scannedAt": 1796996244129
   }
  ]
 }
