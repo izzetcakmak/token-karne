@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796998224816,
+ "updatedAt": 1796999955169,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 156788,
-   "vol": 3038947,
-   "mcap": 1094488,
-   "holders": 19257,
+   "liq": 155533,
+   "vol": 3023987,
+   "mcap": 994136,
+   "holders": 19304,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1796998160141
+   "scannedAt": 1796999865253
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 842174,
-   "vol": 21051981,
-   "mcap": 47178435,
+   "liq": 975518,
+   "vol": 22017135,
+   "mcap": 62952477,
    "holders": 26556,
    "createdAt": 1796901953000,
    "handle": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1796998161649
+   "scannedAt": 1796999866967
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 191708,
-   "vol": 84501,
-   "mcap": 2633918,
+   "liq": 190731,
+   "vol": 81614,
+   "mcap": 2607210,
    "holders": 3161,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796998163082
+   "scannedAt": 1796999869819
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,10 +136,10 @@
     1,
     null
    ],
-   "liq": 124088,
-   "vol": 816675,
-   "mcap": 700586,
-   "holders": 734079,
+   "liq": 118873,
+   "vol": 815392,
+   "mcap": 647914,
+   "holders": 762026,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -148,7 +148,44 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1796998164523
+   "scannedAt": 1796999872429
+  },
+  {
+   "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
+   "chain": "solana",
+   "sym": "DSP",
+   "name": "DoShiPepe",
+   "img": "https://cdn.dexscreener.com/cms/images/ymRjrZgcCKMAsyJi?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    null
+   ],
+   "liq": 70067,
+   "vol": 27762,
+   "mcap": 628672,
+   "holders": 542,
+   "createdAt": 1794848435000,
+   "handle": "DoShiPepe",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
+   "scannedAt": 1796999882526
   }
  ]
 }
