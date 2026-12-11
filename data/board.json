@@ -1,8 +1,8 @@
 {
- "updatedAt": 1796996323783,
+ "updatedAt": 1796998224816,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 140460,
-   "vol": 3072441,
-   "mcap": 846489,
-   "holders": 19135,
+   "liq": 156788,
+   "vol": 3038947,
+   "mcap": 1094488,
+   "holders": 19257,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1796996238544
+   "scannedAt": 1796998160141
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 1001968,
-   "vol": 19718551,
-   "mcap": 67270699,
-   "holders": 20249,
+   "liq": 842174,
+   "vol": 21051981,
+   "mcap": 47178435,
+   "holders": 26556,
    "createdAt": 1796901953000,
    "handle": null,
    "launchpad": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1796996240023
+   "scannedAt": 1796998161649
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 188808,
-   "vol": 83326,
-   "mcap": 2555874,
+   "liq": 191708,
+   "vol": 84501,
+   "mcap": 2633918,
    "holders": 3161,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796996242092
+   "scannedAt": 1796998163082
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 126093,
-   "vol": 825904,
-   "mcap": 721130,
+   "liq": 124088,
+   "vol": 816675,
+   "mcap": 700586,
    "holders": 734079,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1796996244129
+   "scannedAt": 1796998164523
   }
  ]
 }
