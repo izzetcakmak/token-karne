@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796987380613,
+ "updatedAt": 1796989000477,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 136440,
-   "vol": 3667404,
-   "mcap": 744997,
-   "holders": 19038,
+   "liq": 135481,
+   "vol": 3550125,
+   "mcap": 730201,
+   "holders": 19021,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,43 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1796987312964
+   "scannedAt": 1796988906349
+  },
+  {
+   "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
+   "chain": "bsc",
+   "sym": "TWO",
+   "name": "TwoStrangers",
+   "img": "https://cdn.dexscreener.com/cms/images/3PpAEHY7oN3Hu4P6?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    null
+   ],
+   "liq": 620979,
+   "vol": 16770400,
+   "mcap": 26323097,
+   "holders": 14177,
+   "createdAt": 1796901953000,
+   "handle": null,
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
+   "scannedAt": 1796988980500
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +99,9 @@
     0,
     null
    ],
-   "liq": 193707,
-   "vol": 84950,
-   "mcap": 2689148,
+   "liq": 195027,
+   "vol": 84887,
+   "mcap": 2725401,
    "holders": 3161,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1796987314561
+   "scannedAt": 1796988908576
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,10 +136,10 @@
     1,
     null
    ],
-   "liq": 132891,
-   "vol": 979026,
-   "mcap": 798379,
-   "holders": 686163,
+   "liq": 132377,
+   "vol": 964484,
+   "mcap": 792064,
+   "holders": 712520,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -112,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1796987316056
+   "scannedAt": 1796988910903
   }
  ]
 }
