@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797001794428,
+ "updatedAt": 1797003477413,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 159593,
-   "vol": 2888923,
-   "mcap": 1187103,
-   "holders": 19350,
+   "liq": 154039,
+   "vol": 2753335,
+   "mcap": 957924,
+   "holders": 19373,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797001710370
+   "scannedAt": 1797003394701
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 1261415,
-   "vol": 23239752,
-   "mcap": 104666145,
-   "holders": 26556,
+   "liq": 1132386,
+   "vol": 24597507,
+   "mcap": 83837216,
+   "holders": 33415,
    "createdAt": 1796901953000,
    "handle": null,
    "launchpad": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1797001711864
+   "scannedAt": 1797003396211
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 191012,
-   "vol": 80225,
-   "mcap": 2615074,
+   "liq": 189665,
+   "vol": 79828,
+   "mcap": 2578602,
    "holders": 3161,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797001713585
+   "scannedAt": 1797003398066
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 125219,
-   "vol": 804571,
-   "mcap": 721407,
+   "liq": 125139,
+   "vol": 766920,
+   "mcap": 712851,
    "holders": 762026,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797001715469
+   "scannedAt": 1797003399879
   }
  ]
 }
