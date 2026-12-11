@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797017766086,
+ "updatedAt": 1797019781360,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 162936,
-   "vol": 2532191,
-   "mcap": 1211912,
-   "holders": 19626,
+   "liq": 176049,
+   "vol": 2555995,
+   "mcap": 1232887,
+   "holders": 19673,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797017665989
+   "scannedAt": 1797019716508
   },
   {
    "ca": "0x8c549b1E6bDe04cd88856a9e46FD9AAC3163c44C",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 370881,
-   "vol": 32508623,
-   "mcap": 8611206,
-   "holders": 47407,
+   "liq": 405829,
+   "vol": 32528254,
+   "mcap": 10307921,
+   "holders": 48267,
    "createdAt": 1796901953000,
    "handle": null,
    "launchpad": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xffe7669a9971fdca07eb3efbe4d98d449c09e1ce",
-   "scannedAt": 1797017667481
+   "scannedAt": 1797019718000
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 187872,
-   "vol": 74694,
-   "mcap": 2530294,
+   "liq": 182635,
+   "vol": 82340,
+   "mcap": 2392027,
    "holders": 3152,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797017669793
+   "scannedAt": 1797019719462
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 118186,
-   "vol": 759684,
-   "mcap": 625985,
+   "liq": 113482,
+   "vol": 776362,
+   "mcap": 579133,
    "holders": 847874,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797017672162
+   "scannedAt": 1797019720945
   }
  ]
 }
