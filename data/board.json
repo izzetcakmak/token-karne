@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797095276599,
+ "updatedAt": 1797096978262,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 84474,
-   "vol": 855013,
-   "mcap": 670570,
+   "liq": 84132,
+   "vol": 837954,
+   "mcap": 667150,
    "holders": 3799,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797095197570
+   "scannedAt": 1797096876286
   },
   {
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -62,10 +62,10 @@
     1,
     null
    ],
-   "liq": 194345,
-   "vol": 1731402,
-   "mcap": 1384037,
-   "holders": 20528,
+   "liq": 191577,
+   "vol": 1724791,
+   "mcap": 1342902,
+   "holders": 20507,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797095199276
+   "scannedAt": 1797096877924
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 173832,
-   "vol": 120934,
-   "mcap": 2165160,
+   "liq": 175004,
+   "vol": 119845,
+   "mcap": 2194033,
    "holders": 3152,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797095200939
+   "scannedAt": 1797096879421
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 126801,
-   "vol": 610173,
-   "mcap": 703786,
+   "liq": 125692,
+   "vol": 597010,
+   "mcap": 690820,
    "holders": 1051959,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797095202495
+   "scannedAt": 1797096880947
   }
  ]
 }
