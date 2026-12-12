@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797036995787,
+ "updatedAt": 1797038067901,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 183837,
-   "vol": 2715748,
-   "mcap": 1263902,
-   "holders": 20097,
+   "liq": 187286,
+   "vol": 2713991,
+   "mcap": 1254408,
+   "holders": 20124,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797036911097
+   "scannedAt": 1797037988794
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 175321,
-   "vol": 118753,
-   "mcap": 2204545,
+   "liq": 173246,
+   "vol": 120099,
+   "mcap": 2153239,
    "holders": 3152,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797036912599
+   "scannedAt": 1797037990263
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,10 +100,10 @@
     1,
     null
    ],
-   "liq": 130167,
-   "vol": 788170,
-   "mcap": 753325,
-   "holders": 909006,
+   "liq": 129226,
+   "vol": 784689,
+   "mcap": 740788,
+   "holders": 930166,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -112,7 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797036914080
+   "scannedAt": 1797037991760
   }
  ]
 }
