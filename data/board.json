@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797061015022,
+ "updatedAt": 1797063121090,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -27,8 +27,8 @@
     null
    ],
    "liq": 175380,
-   "vol": 121590,
-   "mcap": 2204461,
+   "vol": 120618,
+   "mcap": 2204459,
    "holders": 3164,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797060932797
+   "scannedAt": 1797063056228
   },
   {
    "ca": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 171580,
-   "vol": 2480642,
-   "mcap": 1118942,
-   "holders": 20060,
+   "liq": 171834,
+   "vol": 2453991,
+   "mcap": 1112538,
+   "holders": 20184,
    "createdAt": 1796818213000,
    "handle": "imadvay",
    "launchpad": "Pump.Fun",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hdngvftyvlfetcmv5nd3g3uph4ynr5r6nlyfujtyd5mo",
-   "scannedAt": 1797060930870
+   "scannedAt": 1797063057611
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,9 +100,9 @@
     1,
     null
    ],
-   "liq": 131637,
-   "vol": 715186,
-   "mcap": 763882,
+   "liq": 126055,
+   "vol": 657869,
+   "mcap": 701113,
    "holders": 1003652,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -112,7 +112,44 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797060934792
+   "scannedAt": 1797063059185
+  },
+  {
+   "ca": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
+   "chain": "solana",
+   "sym": "hacked",
+   "name": "hacked",
+   "img": "https://cdn.dexscreener.com/cms/images/G085r-Nhyhkv-tmN?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 33593,
+   "vol": 131499,
+   "mcap": 221334,
+   "holders": 708,
+   "createdAt": 1795615441000,
+   "handle": "urgettinghacked",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/bznokmzvg8n6ra3ja22zbhytau6sjavc6tbvqkhq4gs8",
+   "scannedAt": 1797063065451
   }
  ]
 }
