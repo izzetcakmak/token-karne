@@ -1,9 +1,46 @@
 {
- "updatedAt": 1797107767049,
+ "updatedAt": 1797109729359,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
+  {
+   "ca": "AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o",
+   "chain": "solana",
+   "sym": "AU79",
+   "name": "AU79",
+   "img": "https://cdn.dexscreener.com/cms/images/c3e0e9fbe2e56d2a68c938ef60e596e65986c36d09e6b99dd030a968b22832fe?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 139754,
+   "vol": 138979,
+   "mcap": 960147,
+   "holders": 9228,
+   "createdAt": 1753127746000,
+   "handle": "au79onsol",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/cqmwcyb7fgor8z7as56yxbqzwjy7mnactmj6wulhgv5h",
+   "scannedAt": 1797109653718
+  },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
    "chain": "bsc",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 82730,
-   "vol": 819060,
-   "mcap": 643990,
+   "liq": 85616,
+   "vol": 819317,
+   "mcap": 684943,
    "holders": 3841,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -38,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797107696599
+   "scannedAt": 1797109649483
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -62,9 +99,9 @@
     1,
     null
    ],
-   "liq": 184602,
-   "vol": 116053,
-   "mcap": 2436795,
+   "liq": 182980,
+   "vol": 105884,
+   "mcap": 2394672,
    "holders": 3152,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -75,44 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797107697988
-  },
-  {
-   "ca": "AT13ipG8K4HDyEJm3H1ZVQV2Bw8sihewoLQReSMsYo3o",
-   "chain": "solana",
-   "sym": "AU79",
-   "name": "AU79",
-   "img": "https://cdn.dexscreener.com/cms/images/c3e0e9fbe2e56d2a68c938ef60e596e65986c36d09e6b99dd030a968b22832fe?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    0,
-    1,
-    null
-   ],
-   "liq": 136857,
-   "vol": 142006,
-   "mcap": 920654,
-   "holders": 9228,
-   "createdAt": 1753127746000,
-   "handle": "au79onsol",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/cqmwcyb7fgor8z7as56yxbqzwjy7mnactmj6wulhgv5h",
-   "scannedAt": 1797107695169
+   "scannedAt": 1797109651560
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -136,10 +136,10 @@
     1,
     null
    ],
-   "liq": 122949,
-   "vol": 487892,
-   "mcap": 661094,
-   "holders": 1076696,
+   "liq": 122749,
+   "vol": 478661,
+   "mcap": 657964,
+   "holders": 1087490,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797107699507
+   "scannedAt": 1797109655869
   }
  ]
 }
