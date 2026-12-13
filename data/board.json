@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797151216572,
+ "updatedAt": 1797152995792,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 139070,
-   "vol": 92988,
-   "mcap": 942716,
+   "liq": 139129,
+   "vol": 92347,
+   "mcap": 944493,
    "holders": 9232,
    "createdAt": 1753127746000,
    "handle": "au79onsol",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/cqmwcyb7fgor8z7as56yxbqzwjy7mnactmj6wulhgv5h",
-   "scannedAt": 1797151144126
+   "scannedAt": 1797152915140
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 127733,
-   "vol": 382730,
-   "mcap": 702345,
+   "liq": 124767,
+   "vol": 387162,
+   "mcap": 673274,
    "holders": 1199740,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797151145643
+   "scannedAt": 1797152916570
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 77455,
-   "vol": 575957,
-   "mcap": 570506,
+   "liq": 72841,
+   "vol": 573993,
+   "mcap": 496583,
    "holders": 3886,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797151147104
+   "scannedAt": 1797152918011
   },
   {
    "ca": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 34352,
-   "vol": 462595,
-   "mcap": 215712,
+   "liq": 32497,
+   "vol": 441993,
+   "mcap": 194183,
    "holders": 965,
    "createdAt": 1795615441000,
    "handle": "urgettinghacked",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bznokmzvg8n6ra3ja22zbhytau6sjavc6tbvqkhq4gs8",
-   "scannedAt": 1797151148612
+   "scannedAt": 1797152919562
   }
  ]
 }
