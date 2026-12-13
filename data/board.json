@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797154614089,
+ "updatedAt": 1797156554876,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 139470,
-   "vol": 82784,
-   "mcap": 946425,
+   "liq": 139160,
+   "vol": 79650,
+   "mcap": 942318,
    "holders": 9232,
    "createdAt": 1753127746000,
    "handle": "au79onsol",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/cqmwcyb7fgor8z7as56yxbqzwjy7mnactmj6wulhgv5h",
-   "scannedAt": 1797154533889
+   "scannedAt": 1797156474384
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 125370,
-   "vol": 382365,
-   "mcap": 680367,
+   "liq": 128466,
+   "vol": 379650,
+   "mcap": 716559,
    "holders": 1214103,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797154535802
+   "scannedAt": 1797156476584
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,10 +99,10 @@
     1,
     null
    ],
-   "liq": 75136,
-   "vol": 562746,
-   "mcap": 520832,
-   "holders": 3886,
+   "liq": 73202,
+   "vol": 514868,
+   "mcap": 503343,
+   "holders": 3891,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
    "launchpad": null,
@@ -111,7 +111,44 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797154537745
+   "scannedAt": 1797156478883
+  },
+  {
+   "ca": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+   "chain": "solana",
+   "sym": "QI",
+   "name": "Quantum Inu",
+   "img": "https://cdn.dexscreener.com/cms/images/99HPFmomEilae1Nd?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 68937,
+   "vol": 76506,
+   "mcap": 310836,
+   "holders": 9358,
+   "createdAt": 1791521287000,
+   "handle": "qiparodycto",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/cb4gfrgeitfu5qtxfrmiqzsavpwgbd3heor4cs2jfpn",
+   "scannedAt": 1797156485908
   },
   {
    "ca": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
@@ -135,9 +172,9 @@
     1,
     null
    ],
-   "liq": 31676,
-   "vol": 417718,
-   "mcap": 184708,
+   "liq": 30775,
+   "vol": 390615,
+   "mcap": 174887,
    "holders": 965,
    "createdAt": 1795615441000,
    "handle": "urgettinghacked",
@@ -148,7 +185,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bznokmzvg8n6ra3ja22zbhytau6sjavc6tbvqkhq4gs8",
-   "scannedAt": 1797154539599
+   "scannedAt": 1797156481181
   }
  ]
 }
