@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797234410831,
+ "updatedAt": 1797236028800,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 84059,
-   "vol": 388046,
-   "mcap": 640308,
+   "liq": 83757,
+   "vol": 369357,
+   "mcap": 636066,
    "holders": 3944,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797234317467
+   "scannedAt": 1797235954432
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 174230,
-   "vol": 314145,
-   "mcap": 484732,
+   "liq": 179824,
+   "vol": 317904,
+   "mcap": 515677,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797234319864
+   "scannedAt": 1797235956375
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 140692,
-   "vol": 440566,
-   "mcap": 857568,
+   "liq": 143481,
+   "vol": 437411,
+   "mcap": 892588,
    "holders": 1415263,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797234321306
+   "scannedAt": 1797235957979
   },
   {
    "ca": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 70912,
-   "vol": 154895,
-   "mcap": 259417,
+   "liq": 68615,
+   "vol": 156023,
+   "mcap": 243256,
    "holders": 3534,
    "createdAt": 1794725770000,
    "handle": "hogecoinpump",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
-   "scannedAt": 1797234323652
+   "scannedAt": 1797235959489
   }
  ]
 }
