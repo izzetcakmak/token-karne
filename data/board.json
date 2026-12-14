@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797219888156,
+ "updatedAt": 1797221555821,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 89483,
-   "vol": 378994,
-   "mcap": 751862,
+   "liq": 84484,
+   "vol": 381713,
+   "mcap": 667156,
    "holders": 3931,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797219800603
+   "scannedAt": 1797221485990
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 177914,
-   "vol": 276195,
-   "mcap": 507302,
+   "liq": 179429,
+   "vol": 282011,
+   "mcap": 514267,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797219802941
+   "scannedAt": 1797221487880
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -99,10 +99,10 @@
     1,
     null
    ],
-   "liq": 137886,
-   "vol": 416650,
-   "mcap": 826025,
-   "holders": 1374171,
+   "liq": 136131,
+   "vol": 414731,
+   "mcap": 806407,
+   "holders": 1388546,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797219805277
+   "scannedAt": 1797221489389
   },
   {
    "ca": "0x032D014B5F40599c58cFB40c6880b5e241699c5b",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 75065,
-   "vol": 20108628,
-   "mcap": 369744,
+   "liq": 77868,
+   "vol": 20111370,
+   "mcap": 397812,
    "holders": 28656,
    "createdAt": 1797081666000,
    "handle": null,
@@ -147,7 +147,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xa084e71208143f7a372f3d7b56c17a5c750c4ae7",
-   "scannedAt": 1797219806715
+   "scannedAt": 1797221490882
   },
   {
    "ca": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
@@ -171,9 +171,9 @@
     1,
     null
    ],
-   "liq": 71723,
-   "vol": 166408,
-   "mcap": 264962,
+   "liq": 71990,
+   "vol": 166440,
+   "mcap": 266791,
    "holders": 3534,
    "createdAt": 1794725770000,
    "handle": "hogecoinpump",
@@ -184,7 +184,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
-   "scannedAt": 1797219840914
+   "scannedAt": 1797221492818
   }
  ]
 }
