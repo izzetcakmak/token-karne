@@ -1,45 +1,9 @@
 {
- "updatedAt": 1797255579597,
+ "updatedAt": 1797257519957,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
-  {
-   "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
-   "chain": "bsc",
-   "sym": "屎壳郎",
-   "name": "Scarab",
-   "img": "https://cdn.dexscreener.com/cms/images/_Wn-WXmzKHvPiHJF?width=800&height=800&quality=95&format=auto",
-   "score": 11,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 88033,
-   "vol": 349309,
-   "mcap": 747042,
-   "holders": 4085,
-   "createdAt": 1796688056000,
-   "handle": "ScarabMeme",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797255508221
-  },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
    "chain": "solana",
@@ -62,9 +26,9 @@
     1,
     null
    ],
-   "liq": 190651,
-   "vol": 361364,
-   "mcap": 581999,
+   "liq": 186792,
+   "vol": 364768,
+   "mcap": 558135,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -75,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797255510317
+   "scannedAt": 1797257419047
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -99,10 +63,10 @@
     1,
     null
    ],
-   "liq": 149861,
-   "vol": 455018,
-   "mcap": 972837,
-   "holders": 1458571,
+   "liq": 148891,
+   "vol": 453569,
+   "mcap": 958745,
+   "holders": 1476937,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -111,7 +75,43 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797255511799
+   "scannedAt": 1797257420910
+  },
+  {
+   "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
+   "chain": "bsc",
+   "sym": "屎壳郎",
+   "name": "Scarab",
+   "img": "https://cdn.dexscreener.com/cms/images/_Wn-WXmzKHvPiHJF?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    null
+   ],
+   "liq": 84519,
+   "vol": 348462,
+   "mcap": 687316,
+   "holders": 4085,
+   "createdAt": 1796688056000,
+   "handle": "ScarabMeme",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
+   "scannedAt": 1797257417213
   },
   {
    "ca": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 72025,
-   "vol": 97796,
-   "mcap": 267071,
+   "liq": 70932,
+   "vol": 94091,
+   "mcap": 259162,
    "holders": 3534,
    "createdAt": 1794725770000,
    "handle": "hogecoinpump",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
-   "scannedAt": 1797255513615
+   "scannedAt": 1797257422699
   }
  ]
 }
