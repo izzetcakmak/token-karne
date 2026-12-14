@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797229297488,
+ "updatedAt": 1797231730627,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 80195,
-   "vol": 388195,
-   "mcap": 605767,
-   "holders": 3946,
+   "liq": 84122,
+   "vol": 387762,
+   "mcap": 666639,
+   "holders": 3944,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797229224866
+   "scannedAt": 1797231641631
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 185534,
-   "vol": 296066,
-   "mcap": 545924,
+   "liq": 174352,
+   "vol": 311116,
+   "mcap": 483941,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797229226921
+   "scannedAt": 1797231644026
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 144933,
-   "vol": 431226,
-   "mcap": 910437,
+   "liq": 144355,
+   "vol": 433554,
+   "mcap": 902526,
    "holders": 1402891,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797229228389
+   "scannedAt": 1797231646438
   },
   {
    "ca": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 70295,
-   "vol": 156754,
-   "mcap": 253881,
+   "liq": 71418,
+   "vol": 154871,
+   "mcap": 262956,
    "holders": 3534,
    "createdAt": 1794725770000,
    "handle": "hogecoinpump",
@@ -148,43 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
-   "scannedAt": 1797229229843
-  },
-  {
-   "ca": "0x032D014B5F40599c58cFB40c6880b5e241699c5b",
-   "chain": "bsc",
-   "sym": "XMAS Dog",
-   "name": "Christmas Dog",
-   "img": "https://cdn.dexscreener.com/cms/images/KR8WQYQtQNXnjNRz?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    null
-   ],
-   "liq": 39786,
-   "vol": 20152329,
-   "mcap": 103462,
-   "holders": 28862,
-   "createdAt": 1797081666000,
-   "handle": null,
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0xa084e71208143f7a372f3d7b56c17a5c750c4ae7",
-   "scannedAt": 1797229231376
+   "scannedAt": 1797231648830
   }
  ]
 }
