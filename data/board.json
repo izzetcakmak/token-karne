@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797268170291,
+ "updatedAt": 1797269807641,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 177194,
-   "vol": 390224,
-   "mcap": 504947,
+   "liq": 174563,
+   "vol": 395176,
+   "mcap": 492739,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797268099340
+   "scannedAt": 1797269703272
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 146027,
-   "vol": 457200,
-   "mcap": 952323,
+   "liq": 145183,
+   "vol": 457497,
+   "mcap": 916125,
    "holders": 1519040,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797268101332
+   "scannedAt": 1797269705056
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 87863,
-   "vol": 359806,
-   "mcap": 731195,
+   "liq": 89068,
+   "vol": 362049,
+   "mcap": 757327,
    "holders": 4114,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797268103321
+   "scannedAt": 1797269706749
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 71872,
-   "vol": 137959,
-   "mcap": 1322984,
+   "liq": 71200,
+   "vol": 134841,
+   "mcap": 1302825,
    "holders": 10881,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,44 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797268105076
-  },
-  {
-   "ca": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
-   "chain": "solana",
-   "sym": "WEIGHTS",
-   "name": "weights.sol",
-   "img": "https://cdn.dexscreener.com/cms/images/fqI78ITZ_dCFXgKY?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 69488,
-   "vol": 3666559,
-   "mcap": 358612,
-   "holders": 2770,
-   "createdAt": 1797156656000,
-   "handle": "nubsvault",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/54nzyrgco2qrcmkxevmdenwprtpgftl1bn8xn532tcws",
-   "scannedAt": 1797268140100
+   "scannedAt": 1797269708452
   }
  ]
 }
