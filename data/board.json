@@ -1,9 +1,46 @@
 {
- "updatedAt": 1797205126323,
+ "updatedAt": 1797208061685,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
+  {
+   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+   "chain": "solana",
+   "sym": "Rizzmas",
+   "name": "Rizzmas",
+   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 204529,
+   "vol": 219173,
+   "mcap": 669425,
+   "holders": 129595,
+   "createdAt": 1703441172000,
+   "handle": "OGRIZZMAS",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+   "scannedAt": 1797207806256
+  },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
    "chain": "bsc",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 135370,
-   "vol": 398606,
-   "mcap": 790352,
+   "liq": 138565,
+   "vol": 425848,
+   "mcap": 826469,
    "holders": 1345808,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797204872835
+   "scannedAt": 1797207801565
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,10 +99,10 @@
     1,
     null
    ],
-   "liq": 79839,
-   "vol": 349904,
-   "mcap": 595338,
-   "holders": 3879,
+   "liq": 81238,
+   "vol": 347432,
+   "mcap": 616000,
+   "holders": 3894,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
    "launchpad": null,
@@ -74,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797204874326
+   "scannedAt": 1797207803052
   },
   {
    "ca": "0x032D014B5F40599c58cFB40c6880b5e241699c5b",
@@ -98,10 +135,10 @@
     1,
     null
    ],
-   "liq": 48996,
-   "vol": 20071520,
-   "mcap": 158033,
-   "holders": 27956,
+   "liq": 48021,
+   "vol": 20091360,
+   "mcap": 151519,
+   "holders": 28189,
    "createdAt": 1797081666000,
    "handle": null,
    "launchpad": null,
@@ -110,7 +147,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xa084e71208143f7a372f3d7b56c17a5c750c4ae7",
-   "scannedAt": 1797204875770
+   "scannedAt": 1797207804518
   }
  ]
 }
