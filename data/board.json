@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797239648543,
+ "updatedAt": 1797241328846,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 86825,
-   "vol": 347358,
-   "mcap": 687702,
+   "liq": 88826,
+   "vol": 347379,
+   "mcap": 723369,
    "holders": 3993,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797239554369
+   "scannedAt": 1797241224582
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 179662,
-   "vol": 323674,
-   "mcap": 520035,
+   "liq": 182365,
+   "vol": 326661,
+   "mcap": 535862,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797239556689
+   "scannedAt": 1797241226740
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 142286,
-   "vol": 426415,
-   "mcap": 880845,
+   "liq": 143786,
+   "vol": 425505,
+   "mcap": 902680,
    "holders": 1430428,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797239559025
+   "scannedAt": 1797241228235
   },
   {
    "ca": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 70426,
-   "vol": 156389,
-   "mcap": 255977,
+   "liq": 69948,
+   "vol": 155850,
+   "mcap": 252520,
    "holders": 3534,
    "createdAt": 1794725770000,
    "handle": "hogecoinpump",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
-   "scannedAt": 1797239561610
+   "scannedAt": 1797241230960
   }
  ]
 }
