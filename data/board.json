@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797361737758,
+ "updatedAt": 1797363409086,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 134203,
-   "vol": 281469,
-   "mcap": 814431,
-   "holders": 1714812,
+   "liq": 143887,
+   "vol": 287871,
+   "mcap": 930749,
+   "holders": 1720392,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,44 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797361630790
-  },
-  {
-   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-   "chain": "solana",
-   "sym": "Rizzmas",
-   "name": "Rizzmas",
-   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 161999,
-   "vol": 49466,
-   "mcap": 431268,
-   "holders": 129595,
-   "createdAt": 1703441172000,
-   "handle": "OGRIZZMAS",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797361642084
+   "scannedAt": 1797363318279
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +62,9 @@
     1,
     null
    ],
-   "liq": 161964,
-   "vol": 94821,
-   "mcap": 1874913,
+   "liq": 165394,
+   "vol": 98142,
+   "mcap": 1953506,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +75,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797361636589
+   "scannedAt": 1797363322344
+  },
+  {
+   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+   "chain": "solana",
+   "sym": "Rizzmas",
+   "name": "Rizzmas",
+   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    null
+   ],
+   "liq": 162068,
+   "vol": 46229,
+   "mcap": 426719,
+   "holders": 129595,
+   "createdAt": 1703441172000,
+   "handle": "OGRIZZMAS",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+   "scannedAt": 1797363320353
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 81637,
-   "vol": 281394,
-   "mcap": 633644,
+   "liq": 83417,
+   "vol": 280377,
+   "mcap": 634482,
    "holders": 5214,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797361647629
+   "scannedAt": 1797363324241
   }
  ]
 }
