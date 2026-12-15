@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797376161054,
+ "updatedAt": 1797377801774,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 136083,
-   "vol": 302277,
-   "mcap": 836433,
+   "liq": 134548,
+   "vol": 300515,
+   "mcap": 828256,
    "holders": 1739563,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797376073885
+   "scannedAt": 1797377685384
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 165946,
-   "vol": 99578,
-   "mcap": 1965961,
+   "liq": 165437,
+   "vol": 99286,
+   "mcap": 1954072,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797376076412
+   "scannedAt": 1797377687001
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 157711,
-   "vol": 41757,
-   "mcap": 409070,
+   "liq": 156066,
+   "vol": 40622,
+   "mcap": 404423,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797376078978
+   "scannedAt": 1797377688596
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 79444,
-   "vol": 278047,
-   "mcap": 576601,
+   "liq": 80796,
+   "vol": 274734,
+   "mcap": 602864,
    "holders": 5214,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797376081610
+   "scannedAt": 1797377690106
   }
  ]
 }
