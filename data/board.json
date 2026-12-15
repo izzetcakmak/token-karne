@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797317409317,
+ "updatedAt": 1797318700966,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 131930,
-   "vol": 200501,
-   "mcap": 800472,
+   "liq": 131436,
+   "vol": 200579,
+   "mcap": 813867,
    "holders": 1666385,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797317329337
+   "scannedAt": 1797318627208
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 167237,
-   "vol": 126067,
-   "mcap": 469160,
+   "liq": 167705,
+   "vol": 122730,
+   "mcap": 469898,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797317326954
+   "scannedAt": 1797318629098
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 86573,
-   "vol": 291865,
-   "mcap": 734664,
+   "liq": 86928,
+   "vol": 294932,
+   "mcap": 741297,
    "holders": 5157,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797317331735
+   "scannedAt": 1797318630680
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,10 +135,10 @@
     1,
     null
    ],
-   "liq": 68046,
-   "vol": 104630,
-   "mcap": 1304115,
-   "holders": 12152,
+   "liq": 68670,
+   "vol": 104308,
+   "mcap": 1317946,
+   "holders": 15914,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
    "launchpad": "StonkFun",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797317334080
+   "scannedAt": 1797318632264
   }
  ]
 }
