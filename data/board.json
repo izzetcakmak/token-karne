@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797336848097,
+ "updatedAt": 1797338677105,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 164270,
-   "vol": 90870,
-   "mcap": 444192,
+   "liq": 166994,
+   "vol": 88625,
+   "mcap": 453909,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797336762217
+   "scannedAt": 1797338580759
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 139022,
-   "vol": 202922,
-   "mcap": 887854,
+   "liq": 135674,
+   "vol": 218528,
+   "mcap": 838052,
    "holders": 1690944,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797336764289
+   "scannedAt": 1797338583697
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 163634,
-   "vol": 93548,
-   "mcap": 1913904,
+   "liq": 163650,
+   "vol": 93442,
+   "mcap": 1914268,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797336765892
+   "scannedAt": 1797338586033
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 80283,
-   "vol": 295781,
-   "mcap": 612561,
+   "liq": 79294,
+   "vol": 296557,
+   "mcap": 591195,
    "holders": 5188,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797336767512
+   "scannedAt": 1797338588384
   }
  ]
 }
