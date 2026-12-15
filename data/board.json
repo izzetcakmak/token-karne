@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797304331140,
+ "updatedAt": 1797306213607,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 168142,
-   "vol": 170490,
-   "mcap": 470436,
+   "liq": 168202,
+   "vol": 159007,
+   "mcap": 470262,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797304253891
+   "scannedAt": 1797306098736
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 139363,
-   "vol": 232286,
-   "mcap": 865459,
+   "liq": 137404,
+   "vol": 231317,
+   "mcap": 863567,
    "holders": 1646069,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797304255450
+   "scannedAt": 1797306101660
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 87365,
-   "vol": 322000,
-   "mcap": 729687,
+   "liq": 84875,
+   "vol": 304164,
+   "mcap": 687739,
    "holders": 5124,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797304257199
+   "scannedAt": 1797306104458
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 62603,
-   "vol": 103048,
-   "mcap": 1105141,
+   "liq": 63742,
+   "vol": 102149,
+   "mcap": 1133547,
    "holders": 12152,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,44 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797304258835
-  },
-  {
-   "ca": "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump",
-   "chain": "solana",
-   "sym": "PEARL",
-   "name": "pearl",
-   "img": "https://cdn.dexscreener.com/cms/images/pIvYUrx8Mv2zPJhL?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 39860,
-   "vol": 485036,
-   "mcap": 162916,
-   "holders": 115,
-   "createdAt": 1794586053000,
-   "handle": "_pearlcomputer",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/gjki5jdvehaffppmu7clorkrptaqfyrxbzvwzzfapa14",
-   "scannedAt": 1797304261073
+   "scannedAt": 1797306107357
   }
  ]
 }
