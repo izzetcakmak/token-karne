@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797354512664,
+ "updatedAt": 1797356187567,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 42,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 141116,
-   "vol": 283435,
-   "mcap": 911575,
+   "liq": 141067,
+   "vol": 285832,
+   "mcap": 909872,
    "holders": 1708437,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797354407390
+   "scannedAt": 1797356105957
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 167169,
-   "vol": 95852,
-   "mcap": 1995598,
+   "liq": 167335,
+   "vol": 96681,
+   "mcap": 1999518,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797354409956
+   "scannedAt": 1797356107653
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 160766,
-   "vol": 58402,
-   "mcap": 426074,
+   "liq": 162949,
+   "vol": 54940,
+   "mcap": 438180,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797354412515
+   "scannedAt": 1797356109299
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 76940,
-   "vol": 277944,
-   "mcap": 566622,
+   "liq": 82245,
+   "vol": 282506,
+   "mcap": 650316,
    "holders": 5203,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797354415047
+   "scannedAt": 1797356111795
   }
  ]
 }
