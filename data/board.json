@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797343830365,
+ "updatedAt": 1797345563978,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 134917,
-   "vol": 242290,
-   "mcap": 824298,
+   "liq": 136083,
+   "vol": 248512,
+   "mcap": 847544,
    "holders": 1697324,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,44 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797343744801
-  },
-  {
-   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-   "chain": "solana",
-   "sym": "Rizzmas",
-   "name": "Rizzmas",
-   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 164826,
-   "vol": 78648,
-   "mcap": 442634,
-   "holders": 129595,
-   "createdAt": 1703441172000,
-   "handle": "OGRIZZMAS",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797343746486
+   "scannedAt": 1797345472257
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +62,9 @@
     1,
     null
    ],
-   "liq": 163847,
-   "vol": 92929,
-   "mcap": 1918450,
+   "liq": 165482,
+   "vol": 92244,
+   "mcap": 1956499,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +75,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797343748029
+   "scannedAt": 1797345477530
+  },
+  {
+   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+   "chain": "solana",
+   "sym": "Rizzmas",
+   "name": "Rizzmas",
+   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    0,
+    null
+   ],
+   "liq": 163468,
+   "vol": 77008,
+   "mcap": 438875,
+   "holders": 129595,
+   "createdAt": 1703441172000,
+   "handle": "OGRIZZMAS",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+   "scannedAt": 1797345474891
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 78530,
-   "vol": 287026,
-   "mcap": 581186,
+   "liq": 76279,
+   "vol": 290591,
+   "mcap": 542456,
    "holders": 5206,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797343749637
+   "scannedAt": 1797345480301
   }
  ]
 }
