@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797307913823,
+ "updatedAt": 1797309718188,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 167520,
-   "vol": 150979,
-   "mcap": 467464,
+   "liq": 166682,
+   "vol": 148230,
+   "mcap": 463973,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797307843966
+   "scannedAt": 1797309651527
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 137852,
-   "vol": 230867,
-   "mcap": 877822,
+   "liq": 136764,
+   "vol": 231706,
+   "mcap": 866860,
    "holders": 1659992,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797307845699
+   "scannedAt": 1797309652997
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 80524,
-   "vol": 308663,
-   "mcap": 623347,
+   "liq": 82296,
+   "vol": 309686,
+   "mcap": 653591,
    "holders": 5124,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797307847300
+   "scannedAt": 1797309654421
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 63504,
-   "vol": 97036,
-   "mcap": 1129315,
+   "liq": 67819,
+   "vol": 100633,
+   "mcap": 1284088,
    "holders": 12152,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797307848967
+   "scannedAt": 1797309656221
   }
  ]
 }
