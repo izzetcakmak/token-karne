@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797331109615,
+ "updatedAt": 1797332977847,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 164076,
-   "vol": 100092,
-   "mcap": 445597,
+   "liq": 163023,
+   "vol": 98422,
+   "mcap": 435697,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797331008184
+   "scannedAt": 1797332895045
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 139613,
-   "vol": 183731,
-   "mcap": 879102,
+   "liq": 135303,
+   "vol": 188183,
+   "mcap": 843001,
    "holders": 1684193,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797331010584
+   "scannedAt": 1797332898084
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 163049,
-   "vol": 89152,
-   "mcap": 1900772,
+   "liq": 160406,
+   "vol": 92160,
+   "mcap": 1840392,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797331022702
+   "scannedAt": 1797332900373
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,9 +136,9 @@
     1,
     null
    ],
-   "liq": 83986,
-   "vol": 310961,
-   "mcap": 670970,
+   "liq": 83250,
+   "vol": 291863,
+   "mcap": 655167,
    "holders": 5194,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -148,44 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797331013126
-  },
-  {
-   "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-   "chain": "solana",
-   "sym": "ZOGE",
-   "name": "ZOGE",
-   "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 68827,
-   "vol": 92839,
-   "mcap": 1338710,
-   "holders": 15914,
-   "createdAt": 1796682663000,
-   "handle": "zogecoin_solana",
-   "launchpad": "StonkFun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797331015505
+   "scannedAt": 1797332903413
   }
  ]
 }
