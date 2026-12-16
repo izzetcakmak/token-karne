@@ -1,9 +1,46 @@
 {
- "updatedAt": 1797446139833,
+ "updatedAt": 1797447975954,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 41,
  "items": [
+  {
+   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
+   "chain": "solana",
+   "sym": "Rizzmas",
+   "name": "Rizzmas",
+   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 143457,
+   "vol": 75214,
+   "mcap": 348077,
+   "holders": 129595,
+   "createdAt": 1703441172000,
+   "handle": "OGRIZZMAS",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+   "scannedAt": 1797447904712
+  },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
    "chain": "bsc",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 136912,
-   "vol": 245261,
-   "mcap": 880366,
+   "liq": 139286,
+   "vol": 246392,
+   "mcap": 896437,
    "holders": 1892562,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797446064412
+   "scannedAt": 1797447900478
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +99,9 @@
     1,
     null
    ],
-   "liq": 67858,
-   "vol": 234083,
-   "mcap": 427220,
+   "liq": 69931,
+   "vol": 234421,
+   "mcap": 450474,
    "holders": 5218,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,44 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797446067628
-  },
-  {
-   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-   "chain": "solana",
-   "sym": "Rizzmas",
-   "name": "Rizzmas",
-   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 141055,
-   "vol": 70402,
-   "mcap": 341582,
-   "holders": 129595,
-   "createdAt": 1703441172000,
-   "handle": "OGRIZZMAS",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797446061422
+   "scannedAt": 1797447902803
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 65041,
-   "vol": 46048,
-   "mcap": 1214888,
+   "liq": 66431,
+   "vol": 43549,
+   "mcap": 1233022,
    "holders": 16207,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797446100497
+   "scannedAt": 1797447906326
   }
  ]
 }
