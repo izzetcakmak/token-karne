@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797428120360,
+ "updatedAt": 1797430159361,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 44953,
-   "vol": 445782,
-   "mcap": 443563,
-   "holders": 4840,
+   "liq": 40966,
+   "vol": 447103,
+   "mcap": 370225,
+   "holders": 8204,
    "createdAt": 1797089158000,
    "handle": "artitbank",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w",
-   "scannedAt": 1797428029464
+   "scannedAt": 1797430048703
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 139157,
-   "vol": 303189,
-   "mcap": 892031,
+   "liq": 139740,
+   "vol": 291644,
+   "mcap": 899204,
    "holders": 1885073,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797428032188
+   "scannedAt": 1797430051807
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 72750,
-   "vol": 257178,
-   "mcap": 485392,
+   "liq": 72572,
+   "vol": 255509,
+   "mcap": 483413,
    "holders": 5227,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797428034708
+   "scannedAt": 1797430054871
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 149890,
-   "vol": 64849,
-   "mcap": 372887,
+   "liq": 150771,
+   "vol": 64909,
+   "mcap": 377208,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,44 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797428045003
-  },
-  {
-   "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
-   "chain": "solana",
-   "sym": "DSP",
-   "name": "DoShiPepe",
-   "img": "https://cdn.dexscreener.com/cms/images/ymRjrZgcCKMAsyJi?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 79088,
-   "vol": 18916,
-   "mcap": 819550,
-   "holders": 581,
-   "createdAt": 1794848435000,
-   "handle": "DoShiPepe",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797428037422
+   "scannedAt": 1797430057885
   }
  ]
 }
