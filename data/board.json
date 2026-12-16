@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797435330040,
+ "updatedAt": 1797437306526,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 43,
  "items": [
   {
    "ca": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 35269,
-   "vol": 455975,
-   "mcap": 279878,
+   "liq": 32474,
+   "vol": 455565,
+   "mcap": 240729,
    "holders": 8204,
    "createdAt": 1797089158000,
    "handle": "artitbank",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w",
-   "scannedAt": 1797435254957
+   "scannedAt": 1797437189934
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 132514,
-   "vol": 262493,
-   "mcap": 821254,
+   "liq": 135267,
+   "vol": 262406,
+   "mcap": 858629,
    "holders": 1888621,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797435257174
+   "scannedAt": 1797437193222
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 69050,
-   "vol": 241861,
-   "mcap": 441738,
+   "liq": 67387,
+   "vol": 242830,
+   "mcap": 421034,
    "holders": 5227,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797435259278
+   "scannedAt": 1797437196613
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 144974,
-   "vol": 67592,
-   "mcap": 354216,
+   "liq": 142979,
+   "vol": 67678,
+   "mcap": 348241,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797435261325
+   "scannedAt": 1797437199779
   }
  ]
 }
