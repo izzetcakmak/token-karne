@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797383327106,
+ "updatedAt": 1797385054526,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 143630,
-   "vol": 294827,
-   "mcap": 944843,
-   "holders": 1745150,
+   "liq": 143067,
+   "vol": 294315,
+   "mcap": 936368,
+   "holders": 1759932,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797383221618
+   "scannedAt": 1797384922580
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 164514,
-   "vol": 96666,
-   "mcap": 1931893,
+   "liq": 164169,
+   "vol": 96963,
+   "mcap": 1924296,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797383224469
+   "scannedAt": 1797384925482
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 153552,
-   "vol": 38421,
-   "mcap": 393040,
+   "liq": 147905,
+   "vol": 48447,
+   "mcap": 363144,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,7 +112,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797383227312
+   "scannedAt": 1797384928506
+  },
+  {
+   "ca": "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump",
+   "chain": "solana",
+   "sym": "LC",
+   "name": "LC SHIB",
+   "img": "https://cdn.dexscreener.com/cms/images/PXC1NYwJ4ZADLzhv?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 86242,
+   "vol": 72385,
+   "mcap": 529233,
+   "holders": 3931,
+   "createdAt": 1737933967000,
+   "handle": "degensafefun",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/caysl4cju1bub9ecvhq4ynqbvt7eug3gczjndcjdf5ju",
+   "scannedAt": 1797384964585
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,9 +173,9 @@
     1,
     null
    ],
-   "liq": 78782,
-   "vol": 263117,
-   "mcap": 573434,
+   "liq": 78959,
+   "vol": 262387,
+   "mcap": 575014,
    "holders": 5217,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -148,7 +185,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797383230071
+   "scannedAt": 1797384931392
   }
  ]
 }
