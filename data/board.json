@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797456943363,
+ "updatedAt": 1797458912876,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 141731,
-   "vol": 73974,
-   "mcap": 339264,
+   "liq": 142446,
+   "vol": 73791,
+   "mcap": 342313,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797456858572
+   "scannedAt": 1797458796061
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 135330,
-   "vol": 221041,
-   "mcap": 841454,
+   "liq": 139209,
+   "vol": 218368,
+   "mcap": 887212,
    "holders": 1892548,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797456861215
+   "scannedAt": 1797458798894
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 70183,
-   "vol": 228108,
-   "mcap": 447824,
+   "liq": 67658,
+   "vol": 228023,
+   "mcap": 414426,
    "holders": 5224,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797456863950
+   "scannedAt": 1797458801841
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 67624,
-   "vol": 37040,
-   "mcap": 1277620,
+   "liq": 67641,
+   "vol": 36951,
+   "mcap": 1268908,
    "holders": 16207,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797456866158
+   "scannedAt": 1797458804784
   }
  ]
 }
