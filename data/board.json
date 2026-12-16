@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797451662017,
+ "updatedAt": 1797453332344,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 142044,
-   "vol": 74249,
-   "mcap": 342641,
+   "liq": 140646,
+   "vol": 74080,
+   "mcap": 334978,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797451579593
+   "scannedAt": 1797453243633
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 139126,
-   "vol": 232059,
-   "mcap": 889553,
+   "liq": 136754,
+   "vol": 226337,
+   "mcap": 859396,
    "holders": 1892556,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797451581400
+   "scannedAt": 1797453246437
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 70485,
-   "vol": 233939,
-   "mcap": 455106,
+   "liq": 70603,
+   "vol": 234036,
+   "mcap": 456614,
    "holders": 5224,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797451583266
+   "scannedAt": 1797453249204
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 68503,
-   "vol": 40239,
-   "mcap": 1293595,
+   "liq": 70175,
+   "vol": 40637,
+   "mcap": 1360614,
    "holders": 16207,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797451585093
+   "scannedAt": 1797453252015
   }
  ]
 }
