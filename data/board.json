@@ -1,16 +1,16 @@
 {
- "updatedAt": 1797442522859,
+ "updatedAt": 1797444571565,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
-   "ca": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
+   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
    "chain": "solana",
-   "sym": "UNCLEMILO",
-   "name": "Milo in Uncle Mode",
-   "img": "https://cdn.dexscreener.com/cms/images/kTDYAnT4Zu_C74SJ?width=800&height=800&quality=95&format=auto",
-   "score": 11,
+   "sym": "Rizzmas",
+   "name": "Rizzmas",
+   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
+   "score": 10,
    "unknown": 1,
    "answers": [
     1,
@@ -18,7 +18,7 @@
     1,
     1,
     1,
-    1,
+    0,
     1,
     1,
     1,
@@ -26,20 +26,20 @@
     1,
     null
    ],
-   "liq": 30190,
-   "vol": 431302,
-   "mcap": 209002,
-   "holders": 8204,
-   "createdAt": 1797089158000,
-   "handle": "artitbank",
-   "launchpad": "Pump.Fun",
+   "liq": 140294,
+   "vol": 70149,
+   "mcap": 338749,
+   "holders": 129595,
+   "createdAt": 1703441172000,
+   "handle": "OGRIZZMAS",
+   "launchpad": null,
    "flags": 0,
    "sources": [
     "GoPlus",
     "RugCheck"
    ],
-   "url": "https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w",
-   "scannedAt": 1797442442590
+   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
+   "scannedAt": 1797444491985
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 137789,
-   "vol": 248933,
-   "mcap": 889227,
-   "holders": 1888593,
+   "liq": 137639,
+   "vol": 248627,
+   "mcap": 888576,
+   "holders": 1892562,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797442444570
+   "scannedAt": 1797444486386
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 67793,
-   "vol": 237262,
-   "mcap": 425136,
+   "liq": 67022,
+   "vol": 234908,
+   "mcap": 416255,
    "holders": 5222,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,44 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797442446728
-  },
-  {
-   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-   "chain": "solana",
-   "sym": "Rizzmas",
-   "name": "Rizzmas",
-   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 139576,
-   "vol": 68545,
-   "mcap": 332248,
-   "holders": 129595,
-   "createdAt": 1703441172000,
-   "handle": "OGRIZZMAS",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797442448739
+   "scannedAt": 1797444489158
   }
  ]
 }
