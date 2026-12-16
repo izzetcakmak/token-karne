@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797401533732,
+ "updatedAt": 1797403211620,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 43,
+ "scanned": 44,
  "items": [
   {
    "ca": "jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 45556,
-   "vol": 215758,
-   "mcap": 461265,
+   "liq": 44449,
+   "vol": 241000,
+   "mcap": 440544,
    "holders": 4840,
    "createdAt": 1797089158000,
    "handle": "artitbank",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w",
-   "scannedAt": 1797401448034
+   "scannedAt": 1797403127173
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 142349,
-   "vol": 308600,
-   "mcap": 919871,
+   "liq": 139540,
+   "vol": 315864,
+   "mcap": 888149,
    "holders": 1822646,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797401449526
+   "scannedAt": 1797403129217
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 161212,
-   "vol": 90759,
-   "mcap": 1856212,
+   "liq": 162932,
+   "vol": 91469,
+   "mcap": 1895407,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797401451158
+   "scannedAt": 1797403131701
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -136,10 +136,10 @@
     1,
     null
    ],
-   "liq": 80038,
-   "vol": 244624,
-   "mcap": 586429,
-   "holders": 5249,
+   "liq": 77958,
+   "vol": 245763,
+   "mcap": 557539,
+   "holders": 5234,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
    "launchpad": null,
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797401455212
+   "scannedAt": 1797403133177
   }
  ]
 }
