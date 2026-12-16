@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797430159361,
+ "updatedAt": 1797431755646,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 40966,
-   "vol": 447103,
-   "mcap": 370225,
+   "liq": 38894,
+   "vol": 448207,
+   "mcap": 338389,
    "holders": 8204,
    "createdAt": 1797089158000,
    "handle": "artitbank",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w",
-   "scannedAt": 1797430048703
+   "scannedAt": 1797431668745
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 139740,
-   "vol": 291644,
-   "mcap": 899204,
+   "liq": 137686,
+   "vol": 284421,
+   "mcap": 878065,
    "holders": 1885073,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797430051807
+   "scannedAt": 1797431670302
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 72572,
-   "vol": 255509,
-   "mcap": 483413,
+   "liq": 70937,
+   "vol": 250058,
+   "mcap": 463746,
    "holders": 5227,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797430054871
+   "scannedAt": 1797431672474
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 150771,
-   "vol": 64909,
-   "mcap": 377208,
+   "liq": 149191,
+   "vol": 65276,
+   "mcap": 374369,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797430057885
+   "scannedAt": 1797431674341
   }
  ]
 }
