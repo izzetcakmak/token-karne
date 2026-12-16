@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797423044762,
+ "updatedAt": 1797424585007,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 46814,
-   "vol": 434696,
-   "mcap": 479244,
+   "liq": 48213,
+   "vol": 437930,
+   "mcap": 505579,
    "holders": 4840,
    "createdAt": 1797089158000,
    "handle": "artitbank",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/89zsmf6k8jjtw1hvqpdq38ssdzfwtgqrud7kjh9pkr4w",
-   "scannedAt": 1797422960204
+   "scannedAt": 1797424500137
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 141312,
-   "vol": 327154,
-   "mcap": 918396,
+   "liq": 139215,
+   "vol": 318332,
+   "mcap": 887618,
    "holders": 1877518,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797422961685
+   "scannedAt": 1797424501632
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 69819,
-   "vol": 245280,
-   "mcap": 445230,
+   "liq": 69604,
+   "vol": 245829,
+   "mcap": 440641,
    "holders": 5244,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797422963846
+   "scannedAt": 1797424503220
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 79660,
-   "vol": 16241,
-   "mcap": 823048,
+   "liq": 80334,
+   "vol": 16821,
+   "mcap": 837438,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797422965499
+   "scannedAt": 1797424504923
   }
  ]
 }
