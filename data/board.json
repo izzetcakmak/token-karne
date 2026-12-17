@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797496538695,
+ "updatedAt": 1797498537596,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 127287,
-   "vol": 213550,
-   "mcap": 730093,
+   "liq": 129326,
+   "vol": 210358,
+   "mcap": 756330,
    "holders": 1924724,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797496424175
+   "scannedAt": 1797498448249
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 66909,
-   "vol": 220131,
-   "mcap": 396531,
+   "liq": 65622,
+   "vol": 216044,
+   "mcap": 382223,
    "holders": 5232,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,44 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797496427207
-  },
-  {
-   "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-   "chain": "solana",
-   "sym": "Rizzmas",
-   "name": "Rizzmas",
-   "img": "https://cdn.dexscreener.com/cms/images/aED9sBUnbeVjSCON?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 159955,
-   "vol": 53952,
-   "mcap": 414835,
-   "holders": 129595,
-   "createdAt": 1703441172000,
-   "handle": "OGRIZZMAS",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797496430175
+   "scannedAt": 1797498451345
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +98,9 @@
     1,
     null
    ],
-   "liq": 68355,
-   "vol": 38777,
-   "mcap": 1240779,
+   "liq": 68660,
+   "vol": 36597,
+   "mcap": 1245878,
    "holders": 16471,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797496433134
+   "scannedAt": 1797498463604
   }
  ]
 }
