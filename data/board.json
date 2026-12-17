@@ -1,9 +1,46 @@
 {
- "updatedAt": 1797538126600,
+ "updatedAt": 1797539811308,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
+  {
+   "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+   "chain": "solana",
+   "sym": "ASSTRA",
+   "name": "GPT Astra 6.3",
+   "img": "https://cdn.dexscreener.com/cms/images/FYjIk8_jfmdaxN4V?width=800&height=800&quality=95&format=auto",
+   "score": 11,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 38399,
+   "vol": 2825106,
+   "mcap": 107941,
+   "holders": 10004,
+   "createdAt": 1797450403000,
+   "handle": "AsstraMeme",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
+   "scannedAt": 1797539700656
+  },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
    "chain": "bsc",
@@ -26,10 +63,10 @@
     1,
     null
    ],
-   "liq": 134089,
-   "vol": 256936,
-   "mcap": 787282,
-   "holders": 1972629,
+   "liq": 134396,
+   "vol": 261618,
+   "mcap": 787146,
+   "holders": 1977024,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797537991723
+   "scannedAt": 1797539695839
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +99,9 @@
     1,
     null
    ],
-   "liq": 82639,
-   "vol": 226353,
-   "mcap": 551244,
+   "liq": 82991,
+   "vol": 226154,
+   "mcap": 554066,
    "holders": 5272,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797537995283
+   "scannedAt": 1797539697530
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -98,9 +135,9 @@
     0,
     null
    ],
-   "liq": 80127,
-   "vol": 9641,
-   "mcap": 803705,
+   "liq": 74800,
+   "vol": 13120,
+   "mcap": 699013,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -111,43 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797537998884
-  },
-  {
-   "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-   "chain": "solana",
-   "sym": "ASSTRA",
-   "name": "GPT Astra 6.3",
-   "img": "https://cdn.dexscreener.com/cms/images/FYjIk8_jfmdaxN4V?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 3,
-   "answers": [
-    1,
-    1,
-    null,
-    null,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 33721,
-   "vol": 3066633,
-   "mcap": 85090,
-   "holders": 11101,
-   "createdAt": 1797450403000,
-   "handle": "AsstraMeme",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
-   "scannedAt": 1797538063281
+   "scannedAt": 1797539699180
   }
  ]
 }
