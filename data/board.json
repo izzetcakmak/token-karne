@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797480551238,
+ "updatedAt": 1797482161883,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 131775,
-   "vol": 238873,
-   "mcap": 781385,
+   "liq": 132714,
+   "vol": 239302,
+   "mcap": 794138,
    "holders": 1892506,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797480479377
+   "scannedAt": 1797482073318
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 64296,
-   "vol": 232467,
-   "mcap": 365491,
+   "liq": 62769,
+   "vol": 231896,
+   "mcap": 355445,
    "holders": 5209,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797480481371
+   "scannedAt": 1797482075267
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 147434,
-   "vol": 53841,
-   "mcap": 357738,
+   "liq": 147727,
+   "vol": 51437,
+   "mcap": 359096,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797480483439
+   "scannedAt": 1797482076939
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 69500,
-   "vol": 38345,
-   "mcap": 1291262,
+   "liq": 71744,
+   "vol": 38582,
+   "mcap": 1368009,
    "holders": 16508,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797480485343
+   "scannedAt": 1797482078407
   }
  ]
 }
