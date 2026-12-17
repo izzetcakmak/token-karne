@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797473458689,
+ "updatedAt": 1797474901756,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 137890,
-   "vol": 227468,
-   "mcap": 859180,
+   "liq": 137069,
+   "vol": 228247,
+   "mcap": 849224,
    "holders": 1892528,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797473388045
+   "scannedAt": 1797474824950
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 65327,
-   "vol": 231945,
-   "mcap": 379930,
+   "liq": 63523,
+   "vol": 235712,
+   "mcap": 357677,
    "holders": 5218,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797473389936
+   "scannedAt": 1797474826855
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 146267,
-   "vol": 60207,
-   "mcap": 354117,
+   "liq": 146028,
+   "vol": 57934,
+   "mcap": 352935,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797473392039
+   "scannedAt": 1797474829100
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 70719,
-   "vol": 40081,
-   "mcap": 1333208,
+   "liq": 70809,
+   "vol": 39714,
+   "mcap": 1329219,
    "holders": 16508,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797473393512
+   "scannedAt": 1797474830921
   }
  ]
 }
