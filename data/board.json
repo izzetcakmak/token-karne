@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797539811308,
+ "updatedAt": 1797541664578,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 38399,
-   "vol": 2825106,
-   "mcap": 107941,
+   "liq": 35773,
+   "vol": 3070313,
+   "mcap": 90582,
    "holders": 10004,
    "createdAt": 1797450403000,
    "handle": "AsstraMeme",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/4sjtpnb8yqthaaq3ixm3fxohg71kytbb6bf1nrwlr2mi",
-   "scannedAt": 1797539700656
+   "scannedAt": 1797541547726
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 134396,
-   "vol": 261618,
-   "mcap": 787146,
+   "liq": 134905,
+   "vol": 266743,
+   "mcap": 792559,
    "holders": 1977024,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797539695839
+   "scannedAt": 1797541550420
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 82991,
-   "vol": 226154,
-   "mcap": 554066,
+   "liq": 83484,
+   "vol": 226174,
+   "mcap": 560654,
    "holders": 5272,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797539697530
+   "scannedAt": 1797541553128
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 74800,
-   "vol": 13120,
-   "mcap": 699013,
+   "liq": 76598,
+   "vol": 13571,
+   "mcap": 731446,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797539699180
+   "scannedAt": 1797541555815
   }
  ]
 }
