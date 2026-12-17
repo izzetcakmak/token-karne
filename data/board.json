@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797466653589,
+ "updatedAt": 1797468304336,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 141577,
-   "vol": 72964,
-   "mcap": 337979,
+   "liq": 144129,
+   "vol": 73997,
+   "mcap": 348650,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797466567999
+   "scannedAt": 1797468179114
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 135260,
-   "vol": 238227,
-   "mcap": 834129,
+   "liq": 138003,
+   "vol": 236416,
+   "mcap": 865031,
    "holders": 1892537,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797466570002
+   "scannedAt": 1797468182014
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,10 +99,10 @@
     1,
     null
    ],
-   "liq": 68869,
-   "vol": 229324,
-   "mcap": 428173,
-   "holders": 5222,
+   "liq": 69457,
+   "vol": 227113,
+   "mcap": 434002,
+   "holders": 5221,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
    "launchpad": null,
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797466572113
+   "scannedAt": 1797468184920
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 69446,
-   "vol": 37708,
-   "mcap": 1282752,
+   "liq": 70021,
+   "vol": 38012,
+   "mcap": 1315353,
    "holders": 16508,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797466574063
+   "scannedAt": 1797468188149
   }
  ]
 }
