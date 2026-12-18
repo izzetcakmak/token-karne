@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797582907836,
+ "updatedAt": 1797584961725,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 128693,
-   "vol": 418731,
-   "mcap": 724099,
-   "holders": 2019306,
+   "liq": 126891,
+   "vol": 446406,
+   "mcap": 700696,
+   "holders": 2027288,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797582834686
+   "scannedAt": 1797584835707
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 79980,
-   "vol": 191241,
-   "mcap": 521747,
+   "liq": 78929,
+   "vol": 190351,
+   "mcap": 506118,
    "holders": 5303,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797582836369
+   "scannedAt": 1797584838752
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 69972,
-   "vol": 26893,
-   "mcap": 639219,
+   "liq": 70339,
+   "vol": 27161,
+   "mcap": 646487,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797582838132
+   "scannedAt": 1797584841895
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 68118,
-   "vol": 43524,
-   "mcap": 1257546,
+   "liq": 66772,
+   "vol": 43555,
+   "mcap": 1214338,
    "holders": 16571,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797582839515
+   "scannedAt": 1797584845018
   }
  ]
 }
