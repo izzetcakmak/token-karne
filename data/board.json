@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797568542703,
+ "updatedAt": 1797570498147,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 131456,
-   "vol": 334331,
-   "mcap": 774006,
+   "liq": 131013,
+   "vol": 341308,
+   "mcap": 769560,
    "holders": 2008937,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797568451367
+   "scannedAt": 1797570401662
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 80902,
-   "vol": 218896,
-   "mcap": 538044,
+   "liq": 80847,
+   "vol": 214181,
+   "mcap": 537693,
    "holders": 5280,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797568453687
+   "scannedAt": 1797570404119
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 70461,
-   "vol": 27899,
-   "mcap": 645871,
+   "liq": 70351,
+   "vol": 28024,
+   "mcap": 645770,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797568456026
+   "scannedAt": 1797570406501
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 68866,
-   "vol": 41100,
-   "mcap": 1275781,
+   "liq": 69852,
+   "vol": 42087,
+   "mcap": 1314814,
    "holders": 16571,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797568458315
+   "scannedAt": 1797570409020
   }
  ]
 }
