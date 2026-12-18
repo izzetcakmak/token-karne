@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797554694922,
+ "updatedAt": 1797556153341,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 142413,
-   "vol": 289073,
-   "mcap": 901282,
+   "liq": 140149,
+   "vol": 295977,
+   "mcap": 869827,
    "holders": 1987795,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797554606387
+   "scannedAt": 1797556057795
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 83431,
-   "vol": 227853,
-   "mcap": 569761,
+   "liq": 80884,
+   "vol": 229548,
+   "mcap": 531843,
    "holders": 5299,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797554608420
+   "scannedAt": 1797556060251
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 70104,
-   "vol": 25883,
-   "mcap": 629071,
+   "liq": 70200,
+   "vol": 26005,
+   "mcap": 632106,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797554610395
+   "scannedAt": 1797556062726
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 67517,
-   "vol": 37402,
-   "mcap": 1200579,
+   "liq": 67161,
+   "vol": 36065,
+   "mcap": 1189074,
    "holders": 16513,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797554612384
+   "scannedAt": 1797556065129
   }
  ]
 }
