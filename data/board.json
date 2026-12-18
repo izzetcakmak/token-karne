@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797617420733,
+ "updatedAt": 1797618924426,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 57702,
-   "vol": 201161,
-   "mcap": 691337,
+   "liq": 55507,
+   "vol": 199177,
+   "mcap": 638587,
    "holders": 6881,
    "createdAt": 1796566381000,
    "handle": "elonmusk",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/4mcphhrr2d2zpjevd17k4sxjfmj8gpfj7mlnvjramlvt",
-   "scannedAt": 1797617307078
+   "scannedAt": 1797618854325
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 142853,
-   "vol": 582316,
-   "mcap": 860604,
-   "holders": 2078274,
+   "liq": 143180,
+   "vol": 584659,
+   "mcap": 863333,
+   "holders": 2087058,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797617308967
+   "scannedAt": 1797618855844
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 81939,
-   "vol": 180473,
-   "mcap": 567949,
+   "liq": 82409,
+   "vol": 181399,
+   "mcap": 574061,
    "holders": 5353,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797617311869
+   "scannedAt": 1797618857616
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -119,7 +119,7 @@
    "sym": "DSP",
    "name": "DoShiPepe",
    "img": "https://cdn.dexscreener.com/cms/images/ymRjrZgcCKMAsyJi?width=800&height=800&quality=95&format=auto",
-   "score": 9,
+   "score": 10,
    "unknown": 1,
    "answers": [
     1,
@@ -132,12 +132,12 @@
     1,
     1,
     1,
-    0,
+    1,
     null
    ],
-   "liq": 68180,
-   "vol": 33155,
-   "mcap": 585809,
+   "liq": 66466,
+   "vol": 34569,
+   "mcap": 554606,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797617313936
+   "scannedAt": 1797618859334
   }
  ]
 }
