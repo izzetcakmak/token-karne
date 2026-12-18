@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797586560750,
+ "updatedAt": 1797588481838,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 123717,
-   "vol": 454275,
-   "mcap": 665080,
+   "liq": 124866,
+   "vol": 450617,
+   "mcap": 682172,
    "holders": 2027288,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797586439062
+   "scannedAt": 1797588387155
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,10 +62,10 @@
     1,
     null
    ],
-   "liq": 79336,
-   "vol": 189315,
-   "mcap": 511264,
-   "holders": 5303,
+   "liq": 77378,
+   "vol": 185989,
+   "mcap": 491239,
+   "holders": 5307,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
    "launchpad": null,
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797586442192
+   "scannedAt": 1797588389471
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 71216,
-   "vol": 28012,
-   "mcap": 662142,
+   "liq": 70269,
+   "vol": 28175,
+   "mcap": 650053,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797586445285
+   "scannedAt": 1797588391786
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 66847,
-   "vol": 43428,
-   "mcap": 1215041,
+   "liq": 70177,
+   "vol": 45354,
+   "mcap": 1343190,
    "holders": 16571,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797586448325
+   "scannedAt": 1797588393510
   }
  ]
 }
