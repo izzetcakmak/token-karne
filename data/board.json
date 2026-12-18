@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797628046674,
+ "updatedAt": 1797629801278,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 56524,
-   "vol": 196628,
-   "mcap": 665670,
+   "liq": 57186,
+   "vol": 197304,
+   "mcap": 681516,
    "holders": 6881,
    "createdAt": 1796566381000,
    "handle": "elonmusk",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/4mcphhrr2d2zpjevd17k4sxjfmj8gpfj7mlnvjramlvt",
-   "scannedAt": 1797627930557
+   "scannedAt": 1797629696436
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 143807,
-   "vol": 589647,
-   "mcap": 873822,
-   "holders": 2092242,
+   "liq": 142394,
+   "vol": 593320,
+   "mcap": 856834,
+   "holders": 2095031,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797627933514
+   "scannedAt": 1797629699244
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 82978,
-   "vol": 181379,
-   "mcap": 584246,
+   "liq": 82194,
+   "vol": 181448,
+   "mcap": 572937,
    "holders": 5355,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -111,7 +111,44 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797627936516
+   "scannedAt": 1797629702103
+  },
+  {
+   "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+   "chain": "solana",
+   "sym": "ZOGE",
+   "name": "ZOGE",
+   "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 67381,
+   "vol": 54074,
+   "mcap": 1191915,
+   "holders": 16551,
+   "createdAt": 1796682663000,
+   "handle": "zogecoin_solana",
+   "launchpad": "StonkFun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+   "scannedAt": 1797629765970
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -135,9 +172,9 @@
     0,
     null
    ],
-   "liq": 65930,
-   "vol": 32294,
-   "mcap": 550793,
+   "liq": 64617,
+   "vol": 20225,
+   "mcap": 529144,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -148,7 +185,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797627939289
+   "scannedAt": 1797629704908
   }
  ]
 }
