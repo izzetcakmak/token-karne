@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797579475467,
+ "updatedAt": 1797581416296,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 130238,
-   "vol": 374584,
-   "mcap": 739854,
+   "liq": 127409,
+   "vol": 411087,
+   "mcap": 726361,
    "holders": 2019306,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797579344786
+   "scannedAt": 1797581316136
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 79297,
-   "vol": 192038,
-   "mcap": 511473,
+   "liq": 79708,
+   "vol": 190274,
+   "mcap": 517050,
    "holders": 5303,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797579347901
+   "scannedAt": 1797581318417
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 70282,
-   "vol": 26834,
-   "mcap": 641498,
+   "liq": 70162,
+   "vol": 26863,
+   "mcap": 640854,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797579350976
+   "scannedAt": 1797581320797
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 68220,
-   "vol": 44040,
-   "mcap": 1256482,
+   "liq": 68541,
+   "vol": 43859,
+   "mcap": 1270347,
    "holders": 16571,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797579354036
+   "scannedAt": 1797581322190
   }
  ]
 }
