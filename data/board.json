@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797563371844,
+ "updatedAt": 1797564951064,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 132945,
-   "vol": 314274,
-   "mcap": 793979,
+   "liq": 133461,
+   "vol": 324276,
+   "mcap": 798871,
    "holders": 2002555,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797563270262
+   "scannedAt": 1797564868656
   },
   {
    "ca": "0x792A8226cFBA102A5262Fc4C5f31b1Aa47Fe7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 76970,
-   "vol": 219910,
-   "mcap": 484182,
+   "liq": 75930,
+   "vol": 218495,
+   "mcap": 469580,
    "holders": 5274,
    "createdAt": 1796688056000,
    "handle": "ScarabMeme",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x721548d23f766a38800dd147e5289327cc6f825a",
-   "scannedAt": 1797563272813
+   "scannedAt": 1797564870189
   },
   {
    "ca": "EsSzJa8xsyehSvVsNUy6t1KxMXgZYYaJKBAqyJxT3bid",
@@ -98,9 +98,9 @@
     0,
     null
    ],
-   "liq": 71266,
-   "vol": 27388,
-   "mcap": 662075,
+   "liq": 70417,
+   "vol": 27807,
+   "mcap": 646897,
    "holders": 581,
    "createdAt": 1794848435000,
    "handle": "DoShiPepe",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8b79cmtrtcs7nxj3zlnhxaq156gygzedxvmwjdn2idsx",
-   "scannedAt": 1797563275311
+   "scannedAt": 1797564872631
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -135,9 +135,9 @@
     1,
     null
    ],
-   "liq": 69895,
-   "vol": 42038,
-   "mcap": 1315435,
+   "liq": 69678,
+   "vol": 42085,
+   "mcap": 1309910,
    "holders": 16513,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797563277855
+   "scannedAt": 1797564874248
   }
  ]
 }
