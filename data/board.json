@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797658529373,
+ "updatedAt": 1797660693228,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797658441362
+   "scannedAt": 1797660575767
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 64408,
-   "vol": 50742,
-   "mcap": 1048276,
+   "liq": 67592,
+   "vol": 52909,
+   "mcap": 1158977,
    "holders": 16700,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797658437670
+   "scannedAt": 1797660578828
   },
   {
    "ca": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 53306,
-   "vol": 217850,
-   "mcap": 274310,
+   "liq": 52898,
+   "vol": 219422,
+   "mcap": 269374,
    "holders": 3881,
    "createdAt": 1795468271000,
    "handle": "JimmyRustlesSOL",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
-   "scannedAt": 1797658439675
+   "scannedAt": 1797660581762
   }
  ]
 }
