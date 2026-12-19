@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797721607236,
+ "updatedAt": 1797723326112,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 128400,
-   "vol": 216854,
-   "mcap": 674372,
+   "liq": 129009,
+   "vol": 214587,
+   "mcap": 681775,
    "holders": 2196329,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797721511865
+   "scannedAt": 1797723213665
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -62,10 +62,10 @@
     0,
     null
    ],
-   "liq": 35401,
-   "vol": 538,
-   "mcap": 40076,
-   "holders": 9256,
+   "liq": 34612,
+   "vol": 915,
+   "mcap": 38324,
+   "holders": 9257,
    "createdAt": 1775255453000,
    "handle": "upscreener",
    "launchpad": null,
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797721514293
+   "scannedAt": 1797723215361
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -98,9 +98,9 @@
     1,
     null
    ],
-   "liq": 201446,
-   "vol": 1215994,
-   "mcap": 1044674,
+   "liq": 194919,
+   "vol": 1219719,
+   "mcap": 969223,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797721516642
+   "scannedAt": 1797723217060
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 160889,
-   "vol": 34268,
-   "mcap": 390610,
+   "liq": 161789,
+   "vol": 34640,
+   "mcap": 394399,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +148,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797721518763
+   "scannedAt": 1797723218692
+  },
+  {
+   "ca": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "chain": "solana",
+   "sym": "JIMMY",
+   "name": "Jimmy Rustles",
+   "img": "https://cdn.dexscreener.com/cms/images/HrWwtUmV62jDPedz?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 47051,
+   "vol": 102077,
+   "mcap": 212253,
+   "holders": 3881,
+   "createdAt": 1795468271000,
+   "handle": "JimmyRustlesSOL",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
+   "scannedAt": 1797723242368
   }
  ]
 }
