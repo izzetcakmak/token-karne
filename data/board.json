@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797662270878,
+ "updatedAt": 1797664059780,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797662170914
+   "scannedAt": 1797663989011
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 151089,
-   "vol": 224495,
-   "mcap": 725466,
+   "liq": 139945,
+   "vol": 253397,
+   "mcap": 623420,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797662222427
+   "scannedAt": 1797663990973
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 68779,
-   "vol": 52096,
-   "mcap": 1200431,
+   "liq": 68782,
+   "vol": 51380,
+   "mcap": 1199533,
    "holders": 16700,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -112,44 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797662173317
-  },
-  {
-   "ca": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
-   "chain": "solana",
-   "sym": "JIMMY",
-   "name": "Jimmy Rustles",
-   "img": "https://cdn.dexscreener.com/cms/images/HrWwtUmV62jDPedz?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 52488,
-   "vol": 220092,
-   "mcap": 265163,
-   "holders": 3881,
-   "createdAt": 1795468271000,
-   "handle": "JimmyRustlesSOL",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/fnhwfv49ywctgcdtyf34avn8bixxcgxukqlctkrkp1gq",
-   "scannedAt": 1797662175731
+   "scannedAt": 1797663992357
   }
  ]
 }
