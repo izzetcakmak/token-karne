@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797676496522,
+ "updatedAt": 1797678433051,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 200754,
-   "vol": 428050,
-   "mcap": 1174855,
+   "liq": 224432,
+   "vol": 566985,
+   "mcap": 1183716,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797676428482
+   "scannedAt": 1797678328608
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 68137,
-   "vol": 50358,
-   "mcap": 1195363,
+   "liq": 62668,
+   "vol": 52984,
+   "mcap": 1006534,
    "holders": 16691,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -76,44 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1797676429926
-  },
-  {
-   "ca": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-   "chain": "solana",
-   "sym": "Achi",
-   "name": "Achi",
-   "img": "https://cdn.dexscreener.com/cms/images/AbWZNdmebOoj1tdK?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 37229,
-   "vol": 200081,
-   "mcap": 192965,
-   "holders": 3049,
-   "createdAt": 1797392060000,
-   "handle": "achionpf",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
-   "scannedAt": 1797676443058
+   "scannedAt": 1797678331009
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -137,9 +100,9 @@
     0,
     null
    ],
-   "liq": 35256,
-   "vol": 209,
-   "mcap": 39666,
+   "liq": 35741,
+   "vol": 436,
+   "mcap": 40720,
    "holders": 9258,
    "createdAt": 1775255453000,
    "handle": "upscreener",
@@ -149,7 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797676431705
+   "scannedAt": 1797678335944
   }
  ]
 }
