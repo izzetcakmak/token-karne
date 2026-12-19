@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797692876052,
+ "updatedAt": 1797694534798,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 131910,
-   "vol": 288831,
-   "mcap": 708646,
+   "liq": 136085,
+   "vol": 281550,
+   "mcap": 754935,
    "holders": 2171175,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797692734502
+   "scannedAt": 1797694409122
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 217519,
-   "vol": 927782,
-   "mcap": 1120107,
+   "liq": 205188,
+   "vol": 961878,
+   "mcap": 1026595,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797692737348
+   "scannedAt": 1797694410939
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 161499,
-   "vol": 35184,
-   "mcap": 392422,
+   "liq": 161244,
+   "vol": 36027,
+   "mcap": 391235,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797692740482
+   "scannedAt": 1797694412741
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -137,7 +137,7 @@
     null
    ],
    "liq": 35730,
-   "vol": 387,
+   "vol": 386,
    "mcap": 40720,
    "holders": 9258,
    "createdAt": 1775255453000,
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797692742916
+   "scannedAt": 1797694414526
   }
  ]
 }
