@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797703715122,
+ "updatedAt": 1797705301652,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 131035,
-   "vol": 253956,
-   "mcap": 708693,
-   "holders": 2180759,
+   "liq": 129469,
+   "vol": 250445,
+   "mcap": 692487,
+   "holders": 2183147,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +38,43 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797703647241
+   "scannedAt": 1797705227979
+  },
+  {
+   "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
+   "chain": "bsc",
+   "sym": "UPS",
+   "name": "Upscreener",
+   "img": "https://cdn.dexscreener.com/cms/images/8m6rI7lURTE0MKWr?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    null
+   ],
+   "liq": 35346,
+   "vol": 371,
+   "mcap": 40281,
+   "holders": 9254,
+   "createdAt": 1775255453000,
+   "handle": "upscreener",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
+   "scannedAt": 1797705233015
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -62,9 +98,9 @@
     1,
     null
    ],
-   "liq": 185773,
-   "vol": 1079546,
-   "mcap": 882846,
+   "liq": 190244,
+   "vol": 1093170,
+   "mcap": 899977,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -75,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797703649183
+   "scannedAt": 1797705229762
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +135,9 @@
     0,
     null
    ],
-   "liq": 158446,
-   "vol": 31148,
-   "mcap": 383247,
+   "liq": 158553,
+   "vol": 31374,
+   "mcap": 384083,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,14 +148,14 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797703650893
+   "scannedAt": 1797705231387
   },
   {
-   "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
-   "chain": "bsc",
-   "sym": "UPS",
-   "name": "Upscreener",
-   "img": "https://cdn.dexscreener.com/cms/images/8m6rI7lURTE0MKWr?width=800&height=800&quality=95&format=auto",
+   "ca": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+   "chain": "solana",
+   "sym": "Achi",
+   "name": "Achi",
+   "img": "https://cdn.dexscreener.com/cms/images/AbWZNdmebOoj1tdK?width=800&height=800&quality=95&format=auto",
    "score": 9,
    "unknown": 1,
    "answers": [
@@ -127,28 +163,29 @@
     1,
     1,
     1,
-    1,
-    1,
-    1,
-    1,
-    1,
     0,
     0,
+    1,
+    1,
+    1,
+    1,
+    1,
     null
    ],
-   "liq": 35556,
-   "vol": 370,
-   "mcap": 40518,
-   "holders": 9254,
-   "createdAt": 1775255453000,
-   "handle": "upscreener",
-   "launchpad": null,
+   "liq": 33165,
+   "vol": 206140,
+   "mcap": 147483,
+   "holders": 3011,
+   "createdAt": 1797392060000,
+   "handle": "achionpf",
+   "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
-    "GoPlus"
+    "GoPlus",
+    "RugCheck"
    ],
-   "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797703652454
+   "url": "https://dexscreener.com/solana/fxkt46s6or8y9ugfoebchnfrzzh5rqgzfcwmgcmewthw",
+   "scannedAt": 1797705242892
   }
  ]
 }
