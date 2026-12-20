@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797754151572,
+ "updatedAt": 1797755735393,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 131309,
-   "vol": 274047,
-   "mcap": 707758,
+   "liq": 129050,
+   "vol": 275356,
+   "mcap": 683241,
    "holders": 2227154,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797754078549
+   "scannedAt": 1797755643219
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 183241,
-   "vol": 1092254,
-   "mcap": 878897,
+   "liq": 179423,
+   "vol": 1082851,
+   "mcap": 838839,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797754080347
+   "scannedAt": 1797755645683
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 158092,
-   "vol": 28424,
-   "mcap": 380491,
+   "liq": 158574,
+   "vol": 28299,
+   "mcap": 382433,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797754082136
+   "scannedAt": 1797755648049
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -136,9 +136,9 @@
     0,
     null
    ],
-   "liq": 34218,
-   "vol": 1032,
-   "mcap": 37738,
+   "liq": 34547,
+   "vol": 1167,
+   "mcap": 38399,
    "holders": 9261,
    "createdAt": 1775255453000,
    "handle": "upscreener",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797754083748
+   "scannedAt": 1797755650509
   }
  ]
 }
