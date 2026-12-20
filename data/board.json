@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797748766396,
+ "updatedAt": 1797750501398,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 135069,
-   "vol": 268407,
-   "mcap": 748849,
+   "liq": 132113,
+   "vol": 266509,
+   "mcap": 717641,
    "holders": 2219919,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797748663088
+   "scannedAt": 1797750432997
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 175370,
-   "vol": 1132572,
-   "mcap": 797516,
+   "liq": 175675,
+   "vol": 1108060,
+   "mcap": 795687,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797748665432
+   "scannedAt": 1797750434921
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 157477,
-   "vol": 32562,
-   "mcap": 378241,
+   "liq": 157206,
+   "vol": 28461,
+   "mcap": 377384,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797748667822
+   "scannedAt": 1797750436682
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -136,9 +136,9 @@
     0,
     null
    ],
-   "liq": 34381,
-   "vol": 1029,
-   "mcap": 37972,
+   "liq": 34218,
+   "vol": 1034,
+   "mcap": 37738,
    "holders": 9261,
    "createdAt": 1775255453000,
    "handle": "upscreener",
@@ -148,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797748670203
+   "scannedAt": 1797750438198
   }
  ]
 }
