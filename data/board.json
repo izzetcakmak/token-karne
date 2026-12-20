@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797727494494,
+ "updatedAt": 1797728919710,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 130060,
-   "vol": 226931,
-   "mcap": 692709,
+   "liq": 130061,
+   "vol": 230811,
+   "mcap": 693220,
    "holders": 2198727,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797727402512
+   "scannedAt": 1797728809254
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -62,9 +62,9 @@
     0,
     null
    ],
-   "liq": 34520,
-   "vol": 915,
-   "mcap": 38221,
+   "liq": 34446,
+   "vol": 994,
+   "mcap": 37966,
    "holders": 9257,
    "createdAt": 1775255453000,
    "handle": "upscreener",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797727404522
+   "scannedAt": 1797728812039
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -98,9 +98,9 @@
     1,
     null
    ],
-   "liq": 191590,
-   "vol": 1222387,
-   "mcap": 935569,
+   "liq": 196686,
+   "vol": 1225845,
+   "mcap": 996428,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797727406471
+   "scannedAt": 1797728814709
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 161328,
-   "vol": 34472,
-   "mcap": 393315,
+   "liq": 159999,
+   "vol": 35398,
+   "mcap": 386078,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797727408258
+   "scannedAt": 1797728817522
   }
  ]
 }
