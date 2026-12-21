@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797858556779,
+ "updatedAt": 1797860174479,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 129643,
-   "vol": 538081,
-   "mcap": 697858,
+   "liq": 131811,
+   "vol": 545598,
+   "mcap": 723503,
    "holders": 2397864,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,43 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797858459338
-  },
-  {
-   "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
-   "chain": "bsc",
-   "sym": "GOAT",
-   "name": "The Yellow Goat",
-   "img": "https://cdn.dexscreener.com/cms/images/uSjDm64CI2PANGH3?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 31982,
-   "vol": 114044,
-   "mcap": 155661,
-   "holders": 828,
-   "createdAt": 1797340419000,
-   "handle": "czgoat_bsc",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-   "scannedAt": 1797858497411
+   "scannedAt": 1797860048519
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -98,9 +62,9 @@
     1,
     null
    ],
-   "liq": 184943,
-   "vol": 116694,
-   "mcap": 2414637,
+   "liq": 184798,
+   "vol": 115476,
+   "mcap": 2410778,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -111,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797858461977
+   "scannedAt": 1797860054729
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +99,9 @@
     0,
     null
    ],
-   "liq": 151424,
-   "vol": 17618,
-   "mcap": 360779,
+   "liq": 150680,
+   "vol": 15726,
+   "mcap": 357793,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797858464633
+   "scannedAt": 1797860057915
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -172,9 +136,9 @@
     0,
     null
    ],
-   "liq": 32327,
-   "vol": 897,
-   "mcap": 34384,
+   "liq": 32155,
+   "vol": 898,
+   "mcap": 34204,
    "holders": 9255,
    "createdAt": 1775255453000,
    "handle": "upscreener",
@@ -184,7 +148,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797858467295
+   "scannedAt": 1797860061158
   }
  ]
 }
