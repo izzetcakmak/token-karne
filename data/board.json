@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797872950050,
+ "updatedAt": 1797874540886,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 123801,
-   "vol": 495067,
-   "mcap": 632973,
+   "liq": 123625,
+   "vol": 496223,
+   "mcap": 634057,
    "holders": 2408688,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797872745769
+   "scannedAt": 1797874466790
   },
   {
    "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 30422,
-   "vol": 133222,
-   "mcap": 140076,
+   "liq": 30839,
+   "vol": 132084,
+   "mcap": 144605,
    "holders": 836,
    "createdAt": 1797340419000,
    "handle": "czgoat_bsc",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-   "scannedAt": 1797872751308
+   "scannedAt": 1797874468192
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -98,9 +98,9 @@
     1,
     null
    ],
-   "liq": 187112,
-   "vol": 106852,
-   "mcap": 2470429,
+   "liq": 185175,
+   "vol": 108782,
+   "mcap": 2419929,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797872752878
+   "scannedAt": 1797874469872
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 150768,
-   "vol": 13868,
-   "mcap": 359192,
+   "liq": 149955,
+   "vol": 14036,
+   "mcap": 356504,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797872758324
+   "scannedAt": 1797874472418
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -173,7 +173,7 @@
     null
    ],
    "liq": 32191,
-   "vol": 962,
+   "vol": 961,
    "mcap": 34042,
    "holders": 9255,
    "createdAt": 1775255453000,
@@ -184,7 +184,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797872763851
+   "scannedAt": 1797874473994
   }
  ]
 }
