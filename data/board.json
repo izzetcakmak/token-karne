@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797820630032,
+ "updatedAt": 1797822654686,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 121452,
-   "vol": 498473,
-   "mcap": 604554,
-   "holders": 2356824,
+   "liq": 128386,
+   "vol": 494398,
+   "mcap": 677256,
+   "holders": 2366805,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,43 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797820510290
-  },
-  {
-   "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
-   "chain": "bsc",
-   "sym": "UPS",
-   "name": "Upscreener",
-   "img": "https://cdn.dexscreener.com/cms/images/8m6rI7lURTE0MKWr?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 34217,
-   "vol": 374,
-   "mcap": 37941,
-   "holders": 9255,
-   "createdAt": 1775255453000,
-   "handle": "upscreener",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797820513457
+   "scannedAt": 1797822551225
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -98,9 +62,9 @@
     1,
     null
    ],
-   "liq": 157956,
-   "vol": 224653,
-   "mcap": 663914,
+   "liq": 158840,
+   "vol": 216573,
+   "mcap": 675043,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -111,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797820516370
+   "scannedAt": 1797822556095
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +99,9 @@
     0,
     null
    ],
-   "liq": 151387,
-   "vol": 21555,
-   "mcap": 352376,
+   "liq": 150743,
+   "vol": 20956,
+   "mcap": 349918,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +112,43 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797820519126
+   "scannedAt": 1797822558511
+  },
+  {
+   "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
+   "chain": "bsc",
+   "sym": "UPS",
+   "name": "Upscreener",
+   "img": "https://cdn.dexscreener.com/cms/images/8m6rI7lURTE0MKWr?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    null
+   ],
+   "liq": 33988,
+   "vol": 373,
+   "mcap": 37687,
+   "holders": 9255,
+   "createdAt": 1775255453000,
+   "handle": "upscreener",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
+   "scannedAt": 1797822553659
   }
  ]
 }
