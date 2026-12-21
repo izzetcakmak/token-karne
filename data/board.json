@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797851259150,
+ "updatedAt": 1797852983510,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 124693,
-   "vol": 509208,
-   "mcap": 644545,
+   "liq": 124741,
+   "vol": 512364,
+   "mcap": 645743,
    "holders": 2392278,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,79 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797851169970
-  },
-  {
-   "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
-   "chain": "bsc",
-   "sym": "GOAT",
-   "name": "The Yellow Goat",
-   "img": "https://cdn.dexscreener.com/cms/images/uSjDm64CI2PANGH3?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 33792,
-   "vol": 97271,
-   "mcap": 173777,
-   "holders": 787,
-   "createdAt": 1797340419000,
-   "handle": "czgoat_bsc",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-   "scannedAt": 1797851171677
-  },
-  {
-   "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
-   "chain": "bsc",
-   "sym": "UPS",
-   "name": "Upscreener",
-   "img": "https://cdn.dexscreener.com/cms/images/8m6rI7lURTE0MKWr?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    null
-   ],
-   "liq": 32742,
-   "vol": 813,
-   "mcap": 35066,
-   "holders": 9254,
-   "createdAt": 1775255453000,
-   "handle": "upscreener",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797851177695
+   "scannedAt": 1797852859954
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -134,9 +62,9 @@
     1,
     null
    ],
-   "liq": 193546,
-   "vol": 111947,
-   "mcap": 2641751,
+   "liq": 193442,
+   "vol": 113275,
+   "mcap": 2638649,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -147,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797851173591
+   "scannedAt": 1797852867884
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -171,9 +99,9 @@
     0,
     null
    ],
-   "liq": 151321,
-   "vol": 21054,
-   "mcap": 358926,
+   "liq": 150831,
+   "vol": 20704,
+   "mcap": 357650,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -184,7 +112,43 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797851175276
+   "scannedAt": 1797852869943
+  },
+  {
+   "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
+   "chain": "bsc",
+   "sym": "UPS",
+   "name": "Upscreener",
+   "img": "https://cdn.dexscreener.com/cms/images/8m6rI7lURTE0MKWr?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    null
+   ],
+   "liq": 32327,
+   "vol": 924,
+   "mcap": 34384,
+   "holders": 9255,
+   "createdAt": 1775255453000,
+   "handle": "upscreener",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
+   "scannedAt": 1797852866157
   }
  ]
 }
