@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797844300505,
+ "updatedAt": 1797845745646,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 124363,
-   "vol": 508533,
-   "mcap": 638448,
+   "liq": 126108,
+   "vol": 513384,
+   "mcap": 654959,
    "holders": 2386755,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797844175480
+   "scannedAt": 1797845638606
   },
   {
    "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
@@ -62,10 +62,10 @@
     0,
     null
    ],
-   "liq": 33927,
-   "vol": 379,
-   "mcap": 37291,
-   "holders": 9255,
+   "liq": 32720,
+   "vol": 838,
+   "mcap": 35011,
+   "holders": 9254,
    "createdAt": 1775255453000,
    "handle": "upscreener",
    "launchpad": null,
@@ -74,7 +74,44 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797844178507
+   "scannedAt": 1797845641327
+  },
+  {
+   "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
+   "chain": "solana",
+   "sym": "CBUCKS",
+   "name": "Cartoon Money",
+   "img": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 192607,
+   "vol": 111863,
+   "mcap": 2616544,
+   "holders": 3148,
+   "createdAt": 1791311393000,
+   "handle": "cartoonmoney_ai",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
+   "scannedAt": 1797845707780
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -98,9 +135,9 @@
     0,
     null
    ],
-   "liq": 150198,
-   "vol": 22011,
-   "mcap": 353362,
+   "liq": 150460,
+   "vol": 22177,
+   "mcap": 354289,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -111,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797844184936
+   "scannedAt": 1797845644063
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -135,9 +172,9 @@
     1,
     null
    ],
-   "liq": 148525,
-   "vol": 190298,
-   "mcap": 589540,
+   "liq": 149304,
+   "vol": 192963,
+   "mcap": 594558,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -148,7 +185,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1797844181682
+   "scannedAt": 1797845646439
   }
  ]
 }
