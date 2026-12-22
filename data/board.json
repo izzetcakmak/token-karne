@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797903444564,
+ "updatedAt": 1797905444395,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 122791,
-   "vol": 392355,
-   "mcap": 622114,
-   "holders": 2451838,
+   "liq": 122072,
+   "vol": 385971,
+   "mcap": 612376,
+   "holders": 2459027,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797903335218
+   "scannedAt": 1797905346041
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 182743,
-   "vol": 106461,
-   "mcap": 2356387,
+   "liq": 185659,
+   "vol": 107757,
+   "mcap": 2430853,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797903340100
+   "scannedAt": 1797905348755
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 151683,
-   "vol": 10479,
-   "mcap": 363903,
+   "liq": 151552,
+   "vol": 10316,
+   "mcap": 362075,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,7 +112,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797903342660
+   "scannedAt": 1797905351039
+  },
+  {
+   "ca": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+   "chain": "solana",
+   "sym": "BANTHROPIC",
+   "name": "Banthropic",
+   "img": "https://cdn.dexscreener.com/cms/images/4z4XC11jNioPoKn1?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 79972,
+   "vol": 2574620,
+   "mcap": 1374014,
+   "holders": 14873,
+   "createdAt": 1797808556000,
+   "handle": "banthropicz",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/h6r7sciasx8j79avcy3slk7pnwvjnsn889qzhvoqupqt",
+   "scannedAt": 1797905405466
   }
  ]
 }
