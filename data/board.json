@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797920002216,
+ "updatedAt": 1797921731520,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 117758,
-   "vol": 336069,
-   "mcap": 575452,
+   "liq": 117141,
+   "vol": 329570,
+   "mcap": 567382,
    "holders": 2480984,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,43 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797919903456
+   "scannedAt": 1797921631019
+  },
+  {
+   "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
+   "chain": "bsc",
+   "sym": "GOAT",
+   "name": "The Yellow Goat",
+   "img": "https://cdn.dexscreener.com/cms/images/uSjDm64CI2PANGH3?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 30097,
+   "vol": 121606,
+   "mcap": 137432,
+   "holders": 830,
+   "createdAt": 1797340419000,
+   "handle": "czgoat_bsc",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus"
+   ],
+   "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
+   "scannedAt": 1797921672566
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -62,9 +98,9 @@
     0,
     null
    ],
-   "liq": 145252,
-   "vol": 13341,
-   "mcap": 337757,
+   "liq": 144710,
+   "vol": 13711,
+   "mcap": 334409,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -75,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797919910752
+   "scannedAt": 1797921633495
   },
   {
    "ca": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
@@ -99,9 +135,9 @@
     1,
     null
    ],
-   "liq": 53833,
-   "vol": 105351,
-   "mcap": 579674,
+   "liq": 55518,
+   "vol": 106209,
+   "mcap": 615659,
    "holders": 654,
    "createdAt": 1797368771000,
    "handle": "useodall",
@@ -112,7 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-   "scannedAt": 1797919929097
+   "scannedAt": 1797921636031
   }
  ]
 }
