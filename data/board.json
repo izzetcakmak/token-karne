@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797908978709,
+ "updatedAt": 1797910594176,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 122738,
-   "vol": 374071,
-   "mcap": 613894,
-   "holders": 2459027,
+   "liq": 124033,
+   "vol": 368403,
+   "mcap": 625365,
+   "holders": 2471808,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797908865812
+   "scannedAt": 1797910467987
   },
   {
    "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
@@ -62,10 +62,10 @@
     1,
     null
    ],
-   "liq": 31037,
-   "vol": 143353,
-   "mcap": 143875,
-   "holders": 840,
+   "liq": 30593,
+   "vol": 143599,
+   "mcap": 139623,
+   "holders": 842,
    "createdAt": 1797340419000,
    "handle": "czgoat_bsc",
    "launchpad": null,
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-   "scannedAt": 1797908910803
+   "scannedAt": 1797910470635
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -98,9 +98,9 @@
     1,
     null
    ],
-   "liq": 181965,
-   "vol": 109713,
-   "mcap": 2336434,
+   "liq": 182427,
+   "vol": 110566,
+   "mcap": 2348109,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797908869038
+   "scannedAt": 1797910473276
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 152345,
-   "vol": 10270,
-   "mcap": 364549,
+   "liq": 153235,
+   "vol": 10032,
+   "mcap": 367419,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,44 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797908872229
-  },
-  {
-   "ca": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-   "chain": "solana",
-   "sym": "ODALL",
-   "name": "Odall markets",
-   "img": "https://cdn.dexscreener.com/cms/images/-8JGiZ_0g7CP2pGN?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 59309,
-   "vol": 97056,
-   "mcap": 693485,
-   "holders": 640,
-   "createdAt": 1797368771000,
-   "handle": "useodall",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-   "scannedAt": 1797908889613
+   "scannedAt": 1797910475099
   }
  ]
 }
