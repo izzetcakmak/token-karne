@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797898693996,
+ "updatedAt": 1797900336020,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 124257,
-   "vol": 410452,
-   "mcap": 635228,
-   "holders": 2436255,
+   "liq": 123932,
+   "vol": 397148,
+   "mcap": 632648,
+   "holders": 2451838,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797898625750
+   "scannedAt": 1797900228380
   },
   {
    "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 184179,
-   "vol": 105459,
-   "mcap": 2393145,
+   "liq": 182016,
+   "vol": 106044,
+   "mcap": 2337933,
    "holders": 3148,
    "createdAt": 1791311393000,
    "handle": "cartoonmoney_ai",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797898627462
+   "scannedAt": 1797900230502
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -99,9 +99,9 @@
     0,
     null
    ],
-   "liq": 161150,
-   "vol": 10473,
-   "mcap": 405547,
+   "liq": 153507,
+   "vol": 10495,
+   "mcap": 367857,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -112,14 +112,14 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797898629232
+   "scannedAt": 1797900232706
   },
   {
-   "ca": "0xae5A409773b9A7Dd0Ae94ff437Ac213d8faFBa01",
-   "chain": "bsc",
-   "sym": "UPS",
-   "name": "Upscreener",
-   "img": "https://cdn.dexscreener.com/cms/images/8m6rI7lURTE0MKWr?width=800&height=800&quality=95&format=auto",
+   "ca": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
+   "chain": "solana",
+   "sym": "BANTHROPIC",
+   "name": "Banthropic",
+   "img": "https://cdn.dexscreener.com/cms/images/4z4XC11jNioPoKn1?width=800&height=800&quality=95&format=auto",
    "score": 9,
    "unknown": 1,
    "answers": [
@@ -128,27 +128,65 @@
     1,
     1,
     1,
-    1,
-    1,
-    1,
+    0,
     1,
     0,
-    0,
+    1,
+    1,
+    1,
     null
    ],
-   "liq": 32442,
-   "vol": 1159,
-   "mcap": 34572,
-   "holders": 9255,
-   "createdAt": 1775255453000,
-   "handle": "upscreener",
+   "liq": 87137,
+   "vol": 2444054,
+   "mcap": 1623861,
+   "holders": 14873,
+   "createdAt": 1797808556000,
+   "handle": "banthropicz",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/h6r7sciasx8j79avcy3slk7pnwvjnsn889qzhvoqupqt",
+   "scannedAt": 1797900301202
+  },
+  {
+   "ca": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+   "chain": "solana",
+   "sym": "ODALL",
+   "name": "Odall markets",
+   "img": "https://cdn.dexscreener.com/cms/images/-8JGiZ_0g7CP2pGN?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 62540,
+   "vol": 100317,
+   "mcap": 771466,
+   "holders": 640,
+   "createdAt": 1797368771000,
+   "handle": "useodall",
    "launchpad": null,
    "flags": 0,
    "sources": [
-    "GoPlus"
+    "GoPlus",
+    "RugCheck"
    ],
-   "url": "https://dexscreener.com/bsc/0xc17236ba8107de131a6a7e380cf857fae9696919",
-   "scannedAt": 1797898632263
+   "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
+   "scannedAt": 1797900253185
   }
  ]
 }
