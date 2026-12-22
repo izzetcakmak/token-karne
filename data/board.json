@@ -1,46 +1,9 @@
 {
- "updatedAt": 1797971760761,
+ "updatedAt": 1797973652655,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
-  {
-   "ca": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "chain": "solana",
-   "sym": "BANTHROPIC",
-   "name": "Banthropic",
-   "img": "https://cdn.dexscreener.com/cms/images/4z4XC11jNioPoKn1?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 59275,
-   "vol": 1971861,
-   "mcap": 679011,
-   "holders": 15608,
-   "createdAt": 1797808556000,
-   "handle": "banthropicz",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/h6r7sciasx8j79avcy3slk7pnwvjnsn889qzhvoqupqt",
-   "scannedAt": 1797971653175
-  },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
    "chain": "solana",
@@ -63,9 +26,9 @@
     0,
     null
    ],
-   "liq": 143178,
-   "vol": 31473,
-   "mcap": 318011,
+   "liq": 146814,
+   "vol": 31702,
+   "mcap": 327812,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797971655768
+   "scannedAt": 1797973547807
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,9 +63,9 @@
     1,
     null
    ],
-   "liq": 135369,
-   "vol": 91386,
-   "mcap": 738391,
+   "liq": 136511,
+   "vol": 93521,
+   "mcap": 742528,
    "holders": 2607043,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -112,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797971658406
+   "scannedAt": 1797973550305
   }
  ]
 }
