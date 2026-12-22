@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797955741587,
+ "updatedAt": 1797957403129,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 43,
  "items": [
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 129487,
-   "vol": 196023,
-   "mcap": 683435,
+   "liq": 128842,
+   "vol": 190161,
+   "mcap": 680360,
    "holders": 2548381,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797955651939
+   "scannedAt": 1797957287584
   },
   {
    "ca": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 79361,
-   "vol": 2142968,
-   "mcap": 1254424,
+   "liq": 76583,
+   "vol": 2153234,
+   "mcap": 1173695,
    "holders": 15608,
    "createdAt": 1797808556000,
    "handle": "banthropicz",
@@ -75,7 +75,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/h6r7sciasx8j79avcy3slk7pnwvjnsn889qzhvoqupqt",
-   "scannedAt": 1797955653728
+   "scannedAt": 1797957290355
   },
   {
    "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 32206,
-   "vol": 66376,
-   "mcap": 154703,
+   "liq": 30607,
+   "vol": 67692,
+   "mcap": 140412,
    "holders": 841,
    "createdAt": 1797340419000,
    "handle": "czgoat_bsc",
@@ -111,7 +111,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-   "scannedAt": 1797955655415
+   "scannedAt": 1797957293066
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +135,9 @@
     0,
     null
    ],
-   "liq": 144968,
-   "vol": 25557,
-   "mcap": 331138,
+   "liq": 144292,
+   "vol": 25440,
+   "mcap": 329543,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,44 +148,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797955683411
-  },
-  {
-   "ca": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-   "chain": "solana",
-   "sym": "ODALL",
-   "name": "Odall markets",
-   "img": "https://cdn.dexscreener.com/cms/images/-8JGiZ_0g7CP2pGN?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 56871,
-   "vol": 118933,
-   "mcap": 635819,
-   "holders": 637,
-   "createdAt": 1797368771000,
-   "handle": "useodall",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-   "scannedAt": 1797955656870
+   "scannedAt": 1797957295753
   }
  ]
 }
