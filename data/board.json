@@ -1,8 +1,8 @@
 {
- "updatedAt": 1797917752083,
+ "updatedAt": 1797920002216,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 117961,
-   "vol": 341584,
-   "mcap": 573384,
-   "holders": 2471808,
+   "liq": 117758,
+   "vol": 336069,
+   "mcap": 575452,
+   "holders": 2480984,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,80 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797917646020
-  },
-  {
-   "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
-   "chain": "bsc",
-   "sym": "GOAT",
-   "name": "The Yellow Goat",
-   "img": "https://cdn.dexscreener.com/cms/images/uSjDm64CI2PANGH3?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 30303,
-   "vol": 127306,
-   "mcap": 138686,
-   "holders": 830,
-   "createdAt": 1797340419000,
-   "handle": "czgoat_bsc",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-   "scannedAt": 1797917648887
-  },
-  {
-   "ca": "DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-   "chain": "solana",
-   "sym": "CBUCKS",
-   "name": "Cartoon Money",
-   "img": "https://cdn.dexscreener.com/cms/images/2bajn2a05AdQGV-4?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 178208,
-   "vol": 101434,
-   "mcap": 2241999,
-   "holders": 3148,
-   "createdAt": 1791311393000,
-   "handle": "cartoonmoney_ai",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-   "scannedAt": 1797917651184
+   "scannedAt": 1797919903456
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -135,9 +62,9 @@
     0,
     null
    ],
-   "liq": 147807,
-   "vol": 12243,
-   "mcap": 346644,
+   "liq": 145252,
+   "vol": 13341,
+   "mcap": 337757,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -148,7 +75,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1797917653970
+   "scannedAt": 1797919910752
+  },
+  {
+   "ca": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+   "chain": "solana",
+   "sym": "ODALL",
+   "name": "Odall markets",
+   "img": "https://cdn.dexscreener.com/cms/images/-8JGiZ_0g7CP2pGN?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 53833,
+   "vol": 105351,
+   "mcap": 579674,
+   "holders": 654,
+   "createdAt": 1797368771000,
+   "handle": "useodall",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
+   "scannedAt": 1797919929097
   }
  ]
 }
