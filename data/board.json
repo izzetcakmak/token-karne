@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797939344027,
+ "updatedAt": 1797941470252,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 129292,
-   "vol": 286664,
-   "mcap": 681884,
-   "holders": 2537640,
+   "liq": 128188,
+   "vol": 278745,
+   "mcap": 673425,
+   "holders": 2542017,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -38,7 +38,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1797939230736
+   "scannedAt": 1797941350878
   },
   {
    "ca": "0x6BbCaf6Df66bF3d2103006F9cC97532B837e7777",
@@ -62,9 +62,9 @@
     1,
     null
    ],
-   "liq": 33296,
-   "vol": 86961,
-   "mcap": 165176,
+   "liq": 32207,
+   "vol": 84008,
+   "mcap": 155242,
    "holders": 853,
    "createdAt": 1797340419000,
    "handle": "czgoat_bsc",
@@ -74,7 +74,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xd2fffd0d71a14f4294a7aefcf9fd5649628bb8e9",
-   "scannedAt": 1797939233473
+   "scannedAt": 1797941353914
   },
   {
    "ca": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
@@ -98,9 +98,9 @@
     1,
     null
    ],
-   "liq": 60545,
-   "vol": 111926,
-   "mcap": 724995,
+   "liq": 59666,
+   "vol": 112525,
+   "mcap": 706981,
    "holders": 654,
    "createdAt": 1797368771000,
    "handle": "useodall",
@@ -111,7 +111,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/8mdkzjhmrtpwa5u1wfskkpfquw7gvozw4cwyecdzqenb",
-   "scannedAt": 1797939236196
+   "scannedAt": 1797941357058
   }
  ]
 }
