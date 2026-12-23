@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798014912468,
+ "updatedAt": 1798016951921,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -10,7 +10,7 @@
    "sym": "PRECIOUS",
    "name": "The Lord of the Chips",
    "img": "https://cdn.dexscreener.com/cms/images/sN0uaIzyuTkuHXul?width=800&height=800&quality=95&format=auto",
-   "score": 10,
+   "score": 11,
    "unknown": 1,
    "answers": [
     1,
@@ -22,13 +22,13 @@
     1,
     1,
     1,
-    0,
+    1,
     1,
     null
    ],
-   "liq": 74282,
-   "vol": 590888,
-   "mcap": 1239472,
+   "liq": 85893,
+   "vol": 628998,
+   "mcap": 1643914,
    "holders": 4321,
    "createdAt": 1797752948000,
    "handle": "manu_zurcher",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798014844003
+   "scannedAt": 1798016849737
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 142477,
-   "vol": 30026,
-   "mcap": 311194,
+   "liq": 142278,
+   "vol": 28557,
+   "mcap": 311168,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798014845749
+   "scannedAt": 1798016852393
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,9 +100,9 @@
     1,
     null
    ],
-   "liq": 132887,
-   "vol": 98265,
-   "mcap": 707549,
+   "liq": 132131,
+   "vol": 100386,
+   "mcap": 698837,
    "holders": 2623737,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -112,7 +112,44 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1798014847519
+   "scannedAt": 1798016854835
+  },
+  {
+   "ca": "8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump",
+   "chain": "solana",
+   "sym": "Fapcoin",
+   "name": "Fapcoin",
+   "img": "https://cdn.dexscreener.com/cms/images/55f7d2389c44ed3bd38b72685c358db616d5d90fb4363e595631fa7cebc524e4?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    null
+   ],
+   "liq": 130555,
+   "vol": 107003,
+   "mcap": 1754267,
+   "holders": 6410,
+   "createdAt": 1760749339000,
+   "handle": "fapcoin_cto",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/aypfy111g9nt1jvunymtjd9is2m8c3pbveosmx9echeu",
+   "scannedAt": 1798016887605
   }
  ]
 }
