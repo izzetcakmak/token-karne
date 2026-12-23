@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798008164076,
+ "updatedAt": 1798009747069,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 71101,
-   "vol": 329723,
-   "mcap": 1166014,
+   "liq": 75168,
+   "vol": 375315,
+   "mcap": 1295612,
    "holders": 4321,
    "createdAt": 1797752948000,
    "handle": "manu_zurcher",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798008034301
+   "scannedAt": 1798009650560
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 141347,
-   "vol": 30264,
-   "mcap": 309423,
+   "liq": 140807,
+   "vol": 29947,
+   "mcap": 307536,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798008037472
+   "scannedAt": 1798009652885
+  },
+  {
+   "ca": "8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump",
+   "chain": "solana",
+   "sym": "Fapcoin",
+   "name": "Fapcoin",
+   "img": "https://cdn.dexscreener.com/cms/images/55f7d2389c44ed3bd38b72685c358db616d5d90fb4363e595631fa7cebc524e4?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    null
+   ],
+   "liq": 130137,
+   "vol": 92400,
+   "mcap": 1759844,
+   "holders": 6410,
+   "createdAt": 1760749339000,
+   "handle": "fapcoin_cto",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/aypfy111g9nt1jvunymtjd9is2m8c3pbveosmx9echeu",
+   "scannedAt": 1798009686879
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,10 +137,10 @@
     1,
     null
    ],
-   "liq": 129865,
-   "vol": 101913,
-   "mcap": 678557,
-   "holders": 2612559,
+   "liq": 129774,
+   "vol": 100257,
+   "mcap": 675912,
+   "holders": 2612555,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -112,7 +149,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1798008040332
+   "scannedAt": 1798009655208
   }
  ]
 }
