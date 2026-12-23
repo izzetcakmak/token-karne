@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798040105118,
+ "updatedAt": 1798042157748,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 43,
+ "scanned": 44,
  "items": [
   {
    "ca": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 61545,
-   "vol": 848378,
-   "mcap": 854963,
+   "liq": 54383,
+   "vol": 861196,
+   "mcap": 666458,
    "holders": 7378,
    "createdAt": 1797752948000,
    "handle": "manu_zurcher",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798040035098
+   "scannedAt": 1798042071404
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 143491,
-   "vol": 20182,
-   "mcap": 321132,
+   "liq": 143902,
+   "vol": 19986,
+   "mcap": 321098,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798040036881
+   "scannedAt": 1798042073335
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,9 +100,9 @@
     1,
     null
    ],
-   "liq": 133127,
-   "vol": 118674,
-   "mcap": 715939,
+   "liq": 134028,
+   "vol": 117543,
+   "mcap": 722017,
    "holders": 2660824,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -112,44 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1798040038749
-  },
-  {
-   "ca": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
-   "chain": "solana",
-   "sym": "GRINCH",
-   "name": "Between Breaths",
-   "img": "https://cdn.dexscreener.com/cms/images/tbvcobOZeDm09aIB?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 46360,
-   "vol": 1166573,
-   "mcap": 276884,
-   "holders": 874,
-   "createdAt": 1797942647000,
-   "handle": "grinchpolarbear",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/ar7ukw36mnkoqktn4rghpuqwnwzpzsymo2drb6waespd",
-   "scannedAt": 1798040040131
+   "scannedAt": 1798042075405
   }
  ]
 }
