@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798049355489,
+ "updatedAt": 1798050966179,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 43,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 57365,
-   "vol": 870393,
-   "mcap": 732536,
+   "liq": 56518,
+   "vol": 872418,
+   "mcap": 706512,
    "holders": 7378,
    "createdAt": 1797752948000,
    "handle": "manu_zurcher",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798049272275
+   "scannedAt": 1798050844424
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 145095,
-   "vol": 20122,
-   "mcap": 324244,
+   "liq": 146298,
+   "vol": 18558,
+   "mcap": 326429,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798049274262
+   "scannedAt": 1798050847280
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,9 +100,9 @@
     1,
     null
    ],
-   "liq": 135911,
-   "vol": 117547,
-   "mcap": 741016,
+   "liq": 135985,
+   "vol": 117690,
+   "mcap": 740161,
    "holders": 2660824,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -112,7 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1798049276196
+   "scannedAt": 1798050850358
   }
  ]
 }
