@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798096147748,
+ "updatedAt": 1798097765400,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -10,7 +10,7 @@
    "sym": "PRECIOUS",
    "name": "The Lord of the Chips",
    "img": "https://cdn.dexscreener.com/cms/images/sN0uaIzyuTkuHXul?width=800&height=800&quality=95&format=auto",
-   "score": 11,
+   "score": 10,
    "unknown": 1,
    "answers": [
     1,
@@ -20,18 +20,18 @@
     1,
     1,
     1,
-    1,
+    0,
     1,
     1,
     1,
     null
    ],
-   "liq": 78363,
-   "vol": 728930,
-   "mcap": 1332304,
+   "liq": 76625,
+   "vol": 710426,
+   "mcap": 1269540,
    "holders": 7323,
    "createdAt": 1797752948000,
-   "handle": "manu_zurcher",
+   "handle": "Precious847th",
    "launchpad": "Pump.Fun",
    "flags": 0,
    "sources": [
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798096056749
+   "scannedAt": 1798097650616
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 143049,
-   "vol": 24623,
-   "mcap": 311800,
+   "liq": 143321,
+   "vol": 24848,
+   "mcap": 311564,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798096058924
+   "scannedAt": 1798097653294
   }
  ]
 }
