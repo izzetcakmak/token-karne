@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798133730395,
+ "updatedAt": 1798135773094,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 43,
  "items": [
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -26,9 +26,9 @@
     0,
     null
    ],
-   "liq": 144917,
-   "vol": 28933,
-   "mcap": 310014,
+   "liq": 143743,
+   "vol": 28951,
+   "mcap": 307161,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798133645825
+   "scannedAt": 1798135674007
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 81139,
-   "vol": 82582,
-   "mcap": 1425510,
+   "liq": 80876,
+   "vol": 83872,
+   "mcap": 1422266,
    "holders": 16729,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1798133648047
+   "scannedAt": 1798135676382
   }
  ]
 }
