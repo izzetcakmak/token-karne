@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798071472758,
+ "updatedAt": 1798073142365,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 56474,
-   "vol": 893840,
-   "mcap": 708029,
+   "liq": 55303,
+   "vol": 894890,
+   "mcap": 678903,
    "holders": 7378,
    "createdAt": 1797752948000,
    "handle": "manu_zurcher",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798071401065
+   "scannedAt": 1798073031808
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 139061,
-   "vol": 19455,
-   "mcap": 296322,
+   "liq": 139028,
+   "vol": 19379,
+   "mcap": 296581,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798071402543
+   "scannedAt": 1798073034714
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,10 +100,10 @@
     1,
     null
    ],
-   "liq": 133360,
-   "vol": 99965,
-   "mcap": 707191,
-   "holders": 2679034,
+   "liq": 134064,
+   "vol": 106727,
+   "mcap": 714764,
+   "holders": 2683033,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
    "launchpad": null,
@@ -112,44 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1798071404159
-  },
-  {
-   "ca": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump",
-   "chain": "solana",
-   "sym": "20267",
-   "name": "20267",
-   "img": "https://cdn.dexscreener.com/cms/images/xoTo9qIB0kZyTF4c?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 49838,
-   "vol": 805335,
-   "mcap": 341712,
-   "holders": 1340,
-   "createdAt": 1797623227000,
-   "handle": "dashcrypto_",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/ggp7xz31wpvtz2fl74r6nmbwydjtxkjvjlddvjffxmaa",
-   "scannedAt": 1798071421087
+   "scannedAt": 1798073037548
   }
  ]
 }
