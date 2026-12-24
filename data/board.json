@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798074554003,
+ "updatedAt": 1798076253626,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 45,
  "items": [
   {
    "ca": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 53499,
-   "vol": 896666,
-   "mcap": 638982,
+   "liq": 54279,
+   "vol": 898395,
+   "mcap": 654365,
    "holders": 7323,
    "createdAt": 1797752948000,
    "handle": "manu_zurcher",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798074453922
+   "scannedAt": 1798076163917
   },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
@@ -63,9 +63,9 @@
     0,
     null
    ],
-   "liq": 137496,
-   "vol": 19798,
-   "mcap": 291504,
+   "liq": 138200,
+   "vol": 19810,
+   "mcap": 293201,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798074456404
+   "scannedAt": 1798076165548
   },
   {
    "ca": "0x69C98386f337109d5E3AfC734A8c07c4251F6666",
@@ -100,9 +100,9 @@
     1,
     null
    ],
-   "liq": 133393,
-   "vol": 116125,
-   "mcap": 709850,
+   "liq": 134812,
+   "vol": 114911,
+   "mcap": 723621,
    "holders": 2685427,
    "createdAt": 1796724237000,
    "handle": "RATSBNB",
@@ -112,44 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461",
-   "scannedAt": 1798074459080
-  },
-  {
-   "ca": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump",
-   "chain": "solana",
-   "sym": "20267",
-   "name": "20267",
-   "img": "https://cdn.dexscreener.com/cms/images/xoTo9qIB0kZyTF4c?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 48739,
-   "vol": 809468,
-   "mcap": 327641,
-   "holders": 1340,
-   "createdAt": 1797623227000,
-   "handle": "dashcrypto_",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/ggp7xz31wpvtz2fl74r6nmbwydjtxkjvjlddvjffxmaa",
-   "scannedAt": 1798074485339
+   "scannedAt": 1798076167133
   }
  ]
 }
