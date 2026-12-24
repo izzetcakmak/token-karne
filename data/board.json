@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798132068562,
+ "updatedAt": 1798133730395,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     0,
     null
    ],
-   "liq": 145494,
-   "vol": 29428,
-   "mcap": 310920,
+   "liq": 144917,
+   "vol": 28933,
+   "mcap": 310014,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798131966392
+   "scannedAt": 1798133645825
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 81159,
-   "vol": 82088,
-   "mcap": 1445676,
+   "liq": 81139,
+   "vol": 82582,
+   "mcap": 1425510,
    "holders": 16729,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -76,44 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1798132022166
-  },
-  {
-   "ca": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
-   "chain": "solana",
-   "sym": "PRECIOUS",
-   "name": "The Lord of the Chips",
-   "img": "https://cdn.dexscreener.com/cms/images/sN0uaIzyuTkuHXul?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    0,
-    1,
-    null
-   ],
-   "liq": 53250,
-   "vol": 359641,
-   "mcap": 598875,
-   "holders": 7531,
-   "createdAt": 1797752948000,
-   "handle": "Precious847th",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798131968867
+   "scannedAt": 1798133648047
   }
  ]
 }
