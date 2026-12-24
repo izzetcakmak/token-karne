@@ -1,46 +1,9 @@
 {
- "updatedAt": 1798122952657,
+ "updatedAt": 1798124863915,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
  "items": [
-  {
-   "ca": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
-   "chain": "solana",
-   "sym": "PRECIOUS",
-   "name": "The Lord of the Chips",
-   "img": "https://cdn.dexscreener.com/cms/images/sN0uaIzyuTkuHXul?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 86484,
-   "vol": 469976,
-   "mcap": 1582849,
-   "holders": 7531,
-   "createdAt": 1797752948000,
-   "handle": "Precious847th",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
-   "scannedAt": 1798122842830
-  },
   {
    "ca": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
    "chain": "solana",
@@ -63,9 +26,9 @@
     0,
     null
    ],
-   "liq": 142692,
-   "vol": 27502,
-   "mcap": 305175,
+   "liq": 146148,
+   "vol": 28500,
+   "mcap": 316409,
    "holders": 129595,
    "createdAt": 1703441172000,
    "handle": "OGRIZZMAS",
@@ -76,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hgrvezf83hm2x5hovx9ec2cbiajtmwfhk6vcuplh4ydy",
-   "scannedAt": 1798122845415
+   "scannedAt": 1798124767698
+  },
+  {
+   "ca": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
+   "chain": "solana",
+   "sym": "PRECIOUS",
+   "name": "The Lord of the Chips",
+   "img": "https://cdn.dexscreener.com/cms/images/sN0uaIzyuTkuHXul?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    null
+   ],
+   "liq": 80856,
+   "vol": 340266,
+   "mcap": 1369634,
+   "holders": 7531,
+   "createdAt": 1797752948000,
+   "handle": "Precious847th",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/ggwjqahvx1jcctqpbgxfnylhqc5sveqs1rgy2gqtxb2a",
+   "scannedAt": 1798124765249
   }
  ]
 }
