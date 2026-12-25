@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798223766323,
+ "updatedAt": 1798225618163,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 42,
+ "scanned": 43,
  "items": [
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 149039,
-   "vol": 127269,
-   "mcap": 633119,
+   "liq": 150163,
+   "vol": 128001,
+   "mcap": 643413,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798223649127
+   "scannedAt": 1798225544566
   },
   {
    "ca": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 91385,
-   "vol": 78694,
-   "mcap": 722863,
+   "liq": 90364,
+   "vol": 81143,
+   "mcap": 706793,
    "holders": 918,
    "createdAt": 1768386607000,
    "handle": "169Pi_ai",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
-   "scannedAt": 1798223651967
+   "scannedAt": 1798225546089
+  },
+  {
+   "ca": "7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech",
+   "chain": "solana",
+   "sym": "TECH",
+   "name": "tech.fun",
+   "img": "https://cdn.dexscreener.com/cms/images/AMUhMJ8XFVVJDDWY?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 54555,
+   "vol": 53912,
+   "mcap": 411136,
+   "holders": 572,
+   "createdAt": 1796671939000,
+   "handle": "techfun",
+   "launchpad": null,
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/efsvdjs2prngc3scwzz7qfxzghb6ecwat4bw8rik7kue",
+   "scannedAt": 1798225561176
   }
  ]
 }
