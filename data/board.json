@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798176945501,
+ "updatedAt": 1798179203389,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 168650,
-   "vol": 125302,
-   "mcap": 808334,
+   "liq": 169446,
+   "vol": 126079,
+   "mcap": 814622,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -39,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798176871420
+   "scannedAt": 1798179091891
+  },
+  {
+   "ca": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
+   "chain": "solana",
+   "sym": "PIE",
+   "name": "Alpie",
+   "img": "https://cdn.dexscreener.com/cms/images/eaNWwrwuiGIhprPH?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 84729,
+   "vol": 50229,
+   "mcap": 621356,
+   "holders": 918,
+   "createdAt": 1768386607000,
+   "handle": "169Pi_ai",
+   "launchpad": "Meteora",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
+   "scannedAt": 1798179124388
   }
  ]
 }
