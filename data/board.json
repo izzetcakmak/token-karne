@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798283248969,
+ "updatedAt": 1798284913214,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 43,
  "items": [
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 155121,
-   "vol": 188618,
-   "mcap": 700738,
+   "liq": 153434,
+   "vol": 188487,
+   "mcap": 688292,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798283137281
+   "scannedAt": 1798284835800
   },
   {
    "ca": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 108239,
-   "vol": 201496,
-   "mcap": 844724,
+   "liq": 109666,
+   "vol": 201755,
+   "mcap": 867120,
    "holders": 918,
    "createdAt": 1768386607000,
    "handle": "169Pi_ai",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
-   "scannedAt": 1798283139854
+   "scannedAt": 1798284838573
   }
  ]
 }
