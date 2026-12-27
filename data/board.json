@@ -1,9 +1,46 @@
 {
- "updatedAt": 1798403743855,
+ "updatedAt": 1798405610104,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
+  {
+   "ca": "aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory",
+   "chain": "solana",
+   "sym": "PIE",
+   "name": "Alpie",
+   "img": "https://cdn.dexscreener.com/cms/images/eaNWwrwuiGIhprPH?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 94306,
+   "vol": 63396,
+   "mcap": 635966,
+   "holders": 918,
+   "createdAt": 1768386607000,
+   "handle": "PIEby169Pi",
+   "launchpad": "Meteora",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/h1hkfyy8ga3oybkxk4htiezfpbsdh8ot5bsbrjjqj79v",
+   "scannedAt": 1798405563343
+  },
   {
    "ca": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
    "chain": "solana",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 39195,
-   "vol": 29827,
-   "mcap": 280975,
+   "liq": 38458,
+   "vol": 29826,
+   "mcap": 272560,
    "holders": 182,
    "createdAt": 1797831957000,
    "handle": "LitterBookApp",
@@ -39,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
-   "scannedAt": 1798403650531
+   "scannedAt": 1798405538260
   }
  ]
 }
