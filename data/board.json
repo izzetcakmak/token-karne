@@ -1,7 +1,45 @@
 {
- "updatedAt": 1798400133163,
+ "updatedAt": 1798402098772,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
- "items": []
+ "items": [
+  {
+   "ca": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
+   "chain": "solana",
+   "sym": "LITT",
+   "name": "Litterbook",
+   "img": "https://cdn.dexscreener.com/cms/images/xOr7iXFnxUnSUTen?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 39317,
+   "vol": 31278,
+   "mcap": 282704,
+   "holders": 182,
+   "createdAt": 1797831957000,
+   "handle": "LitterBookApp",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
+   "scannedAt": 1798401986752
+  }
+ ]
 }
