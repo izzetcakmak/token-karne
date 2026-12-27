@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798382117049,
+ "updatedAt": 1798384049216,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 43,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 144436,
-   "vol": 74055,
-   "mcap": 606196,
+   "liq": 148188,
+   "vol": 75615,
+   "mcap": 637958,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798382028465
+   "scannedAt": 1798383950882
   }
  ]
 }
