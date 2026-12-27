@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798378499517,
+ "updatedAt": 1798380433062,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 43,
  "items": [
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 149339,
-   "vol": 75020,
-   "mcap": 648450,
+   "liq": 145308,
+   "vol": 77800,
+   "mcap": 617527,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798378416069
+   "scannedAt": 1798380359548
   }
  ]
 }
