@@ -1,9 +1,46 @@
 {
- "updatedAt": 1798475761452,
+ "updatedAt": 1798477643188,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 41,
+ "scanned": 43,
  "items": [
+  {
+   "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
+   "chain": "solana",
+   "sym": "GOLDPHANT",
+   "name": "Golden Retriephant",
+   "img": "https://cdn.dexscreener.com/cms/images/5r-TbMKVAIIibnVc?width=800&height=800&quality=95&format=auto",
+   "score": 10,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    null
+   ],
+   "liq": 60615,
+   "vol": 146479,
+   "mcap": 835331,
+   "holders": 4428,
+   "createdAt": 1798085695000,
+   "handle": "mugimugi_cats",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
+   "scannedAt": 1798477628633
+  },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
    "chain": "solana",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 154910,
-   "vol": 119218,
-   "mcap": 731814,
+   "liq": 156359,
+   "vol": 119346,
+   "mcap": 738532,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -39,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798475670193
+   "scannedAt": 1798477562697
   },
   {
    "ca": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
@@ -63,9 +100,9 @@
     1,
     null
    ],
-   "liq": 31938,
-   "vol": 24069,
-   "mcap": 190202,
+   "liq": 32232,
+   "vol": 24058,
+   "mcap": 192119,
    "holders": 631,
    "createdAt": 1797831957000,
    "handle": "LitterBookApp",
@@ -76,7 +113,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
-   "scannedAt": 1798475672888
+   "scannedAt": 1798477564206
   }
  ]
 }
