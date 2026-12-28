@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798477643188,
+ "updatedAt": 1798479346826,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 43,
+ "scanned": 44,
  "items": [
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 60615,
-   "vol": 146479,
-   "mcap": 835331,
+   "liq": 60298,
+   "vol": 146540,
+   "mcap": 827147,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798477628633
+   "scannedAt": 1798479246400
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 156359,
-   "vol": 119346,
-   "mcap": 738532,
+   "liq": 153905,
+   "vol": 120048,
+   "mcap": 715224,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -76,44 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798477562697
-  },
-  {
-   "ca": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
-   "chain": "solana",
-   "sym": "LITT",
-   "name": "Litterbook",
-   "img": "https://cdn.dexscreener.com/cms/images/xOr7iXFnxUnSUTen?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 32232,
-   "vol": 24058,
-   "mcap": 192119,
-   "holders": 631,
-   "createdAt": 1797831957000,
-   "handle": "LitterBookApp",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
-   "scannedAt": 1798477564206
+   "scannedAt": 1798479248765
   }
  ]
 }
