@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798431063239,
+ "updatedAt": 1798432766297,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 43,
  "items": [
   {
    "ca": "6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 35467,
-   "vol": 33081,
-   "mcap": 232181,
+   "liq": 35215,
+   "vol": 31559,
+   "mcap": 229761,
    "holders": 631,
    "createdAt": 1797831957000,
    "handle": "LitterBookApp",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/hxnpgob9jaklhyyq95f4afqjsfjmjyedqbec2rppmu71",
-   "scannedAt": 1798430962115
+   "scannedAt": 1798432654849
   }
  ]
 }
