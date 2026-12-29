@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798536916491,
+ "updatedAt": 1798538887829,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 71192,
-   "vol": 201658,
-   "mcap": 1108756,
+   "liq": 67630,
+   "vol": 204481,
+   "mcap": 1004610,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798536849648
+   "scannedAt": 1798538810164
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 150811,
-   "vol": 98063,
-   "mcap": 674419,
+   "liq": 150014,
+   "vol": 87781,
+   "mcap": 668850,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798536851262
+   "scannedAt": 1798538812147
   }
  ]
 }
