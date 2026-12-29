@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798529723693,
+ "updatedAt": 1798531856589,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 66600,
-   "vol": 200317,
-   "mcap": 972563,
+   "liq": 65991,
+   "vol": 200957,
+   "mcap": 960702,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798529634476
+   "scannedAt": 1798531775792
   },
   {
    "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 153833,
-   "vol": 118935,
-   "mcap": 701319,
+   "liq": 156210,
+   "vol": 119518,
+   "mcap": 727867,
    "holders": 14983,
    "createdAt": 1777446541000,
    "handle": "trythreews",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
-   "scannedAt": 1798529636854
+   "scannedAt": 1798531777796
+  },
+  {
+   "ca": "9tVxVhKDmWLsG29CcfsAhLfgcZEkvemjB8TUDb4Wpump",
+   "chain": "solana",
+   "sym": "486",
+   "name": "PROJECT 486",
+   "img": "https://cdn.dexscreener.com/cms/images/UTmWfvwuQUy0bHSV?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 42479,
+   "vol": 237061,
+   "mcap": 248854,
+   "holders": 337,
+   "createdAt": 1791117877000,
+   "handle": "486LAB",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/gkh1tqpmvuby3zswpspbbptktrfkh4tkykaabqw944km",
+   "scannedAt": 1798531803379
   }
  ]
 }
