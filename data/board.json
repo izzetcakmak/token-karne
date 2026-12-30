@@ -1,9 +1,46 @@
 {
- "updatedAt": 1798643264650,
+ "updatedAt": 1798644929478,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
+  {
+   "ca": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
+   "chain": "solana",
+   "sym": "USFF",
+   "name": "United States Federal Fund",
+   "img": "https://cdn.dexscreener.com/cms/images/FvmSXBcPPKK5jmY6?width=800&height=800&quality=95&format=auto",
+   "score": 11,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 1819584,
+   "vol": 22812293,
+   "mcap": 17099262865,
+   "holders": 4506,
+   "createdAt": 1798469986000,
+   "handle": "0xMiaMia_",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/5yhnpwdomp6uqwrvqvwjvvuq3ap21dhjswdbtyucu6dr",
+   "scannedAt": 1798644846738
+  },
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
    "chain": "solana",
@@ -26,9 +63,9 @@
     1,
     null
    ],
-   "liq": 65185,
-   "vol": 130428,
-   "mcap": 916081,
+   "liq": 65285,
+   "vol": 125565,
+   "mcap": 921850,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,43 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798643169709
-  },
-  {
-   "ca": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
-   "chain": "solana",
-   "sym": "USFF",
-   "name": "United States Federal Fund",
-   "img": "https://cdn.dexscreener.com/cms/images/FvmSXBcPPKK5jmY6?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 3,
-   "answers": [
-    1,
-    1,
-    null,
-    null,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 1821146,
-   "vol": 22811174,
-   "mcap": 17099262865,
-   "holders": 4498,
-   "createdAt": 1798469986000,
-   "handle": "0xMiaMia_",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/5yhnpwdomp6uqwrvqvwjvvuq3ap21dhjswdbtyucu6dr",
-   "scannedAt": 1798643236911
+   "scannedAt": 1798644844680
   }
  ]
 }
