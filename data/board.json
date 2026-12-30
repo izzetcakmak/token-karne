@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798654154696,
+ "updatedAt": 1798655770090,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 45,
+ "scanned": 44,
  "items": [
   {
    "ca": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 1819918,
-   "vol": 22815341,
+   "liq": 1834530,
+   "vol": 22889097,
    "mcap": 17099262865,
-   "holders": 4514,
+   "holders": 4519,
    "createdAt": 1798469986000,
    "handle": "0xMiaMia_",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/5yhnpwdomp6uqwrvqvwjvvuq3ap21dhjswdbtyucu6dr",
-   "scannedAt": 1798654061535
+   "scannedAt": 1798655695995
   },
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 68584,
-   "vol": 122521,
-   "mcap": 1038185,
+   "liq": 68234,
+   "vol": 123012,
+   "mcap": 1025802,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798654063823
+   "scannedAt": 1798655698161
   }
  ]
 }
