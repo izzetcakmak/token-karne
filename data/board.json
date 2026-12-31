@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798708142314,
+ "updatedAt": 1798709714774,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,8 +26,8 @@
     1,
     null
    ],
-   "liq": 732396,
-   "vol": 22850702,
+   "liq": 732580,
+   "vol": 22849006,
    "mcap": 38638509347,
    "holders": 4738,
    "createdAt": 1798469986000,
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/gkbjwurcgjhkpntmpsjsbwgh7tmnanfge2hqqm73y7c",
-   "scannedAt": 1798708048914
+   "scannedAt": 1798709638276
   },
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 81955,
-   "vol": 118001,
-   "mcap": 1423268,
+   "liq": 83219,
+   "vol": 119488,
+   "mcap": 1474584,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798708051085
+   "scannedAt": 1798709640094
+  },
+  {
+   "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+   "chain": "solana",
+   "sym": "three",
+   "name": "three.ws",
+   "img": "https://cdn.dexscreener.com/cms/images/j22gRd6Z2GowwOvM?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 213751,
+   "vol": 704665,
+   "mcap": 1193828,
+   "holders": 17678,
+   "createdAt": 1777446541000,
+   "handle": "trythreews",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+   "scannedAt": 1798709643767
   },
   {
    "ca": "0xE00b7453fB4BaB6C9826944A5802cAE722547777",
@@ -100,9 +137,9 @@
     1,
     null
    ],
-   "liq": 48947,
-   "vol": 29554,
-   "mcap": 361890,
+   "liq": 48652,
+   "vol": 29992,
+   "mcap": 358928,
    "holders": 55269,
    "createdAt": 1797601382000,
    "handle": "ernestine59867",
@@ -112,7 +149,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
-   "scannedAt": 1798708053341
+   "scannedAt": 1798709641917
   }
  ]
 }
