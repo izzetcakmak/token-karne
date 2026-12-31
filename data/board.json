@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798747708633,
+ "updatedAt": 1798749320849,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 87736,
-   "vol": 130456,
-   "mcap": 1659944,
+   "liq": 88243,
+   "vol": 131579,
+   "mcap": 1679627,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798747591506
+   "scannedAt": 1798749226959
   },
   {
    "ca": "0xE00b7453fB4BaB6C9826944A5802cAE722547777",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 46047,
-   "vol": 35923,
-   "mcap": 328672,
+   "liq": 45919,
+   "vol": 35767,
+   "mcap": 327868,
    "holders": 56910,
    "createdAt": 1797601382000,
    "handle": "ernestine59867",
@@ -75,7 +75,44 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
-   "scannedAt": 1798747594260
+   "scannedAt": 1798749229297
+  },
+  {
+   "ca": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
+   "chain": "solana",
+   "sym": "BABYZOGE",
+   "name": "Baby Zoge",
+   "img": "https://cdn.dexscreener.com/cms/images/nqLLR49lmD_1GeB4?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 32160,
+   "vol": 72735,
+   "mcap": 110350,
+   "holders": 276,
+   "createdAt": 1798333020000,
+   "handle": "babyzogex",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
+   "scannedAt": 1798749241602
   }
  ]
 }
