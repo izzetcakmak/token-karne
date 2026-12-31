@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798742105834,
+ "updatedAt": 1798743979239,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 43,
+ "scanned": 42,
  "items": [
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 87186,
-   "vol": 126379,
-   "mcap": 1644504,
+   "liq": 86922,
+   "vol": 128089,
+   "mcap": 1635504,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798742032619
+   "scannedAt": 1798743912692
   },
   {
    "ca": "0xE00b7453fB4BaB6C9826944A5802cAE722547777",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 45981,
-   "vol": 35892,
-   "mcap": 328523,
+   "liq": 46025,
+   "vol": 35896,
+   "mcap": 328915,
    "holders": 56902,
    "createdAt": 1797601382000,
    "handle": "ernestine59867",
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
-   "scannedAt": 1798742034649
+   "scannedAt": 1798743914211
   }
  ]
 }
