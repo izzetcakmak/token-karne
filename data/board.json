@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798686567633,
+ "updatedAt": 1798688164598,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 44,
@@ -26,10 +26,10 @@
     1,
     null
    ],
-   "liq": 705542,
-   "vol": 22867604,
+   "liq": 708495,
+   "vol": 22868751,
    "mcap": 38638509347,
-   "holders": 4730,
+   "holders": 4741,
    "createdAt": 1798469986000,
    "handle": "0xMiaMia_",
    "launchpad": "Pump.Fun",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/gkbjwurcgjhkpntmpsjsbwgh7tmnanfge2hqqm73y7c",
-   "scannedAt": 1798686485928
+   "scannedAt": 1798688074819
   },
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 76973,
-   "vol": 129808,
-   "mcap": 1250099,
+   "liq": 80740,
+   "vol": 120126,
+   "mcap": 1372807,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -76,7 +76,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798686487780
+   "scannedAt": 1798688077188
+  },
+  {
+   "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
+   "chain": "solana",
+   "sym": "three",
+   "name": "three.ws",
+   "img": "https://cdn.dexscreener.com/cms/images/j22gRd6Z2GowwOvM?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 220153,
+   "vol": 648093,
+   "mcap": 1322161,
+   "holders": 17678,
+   "createdAt": 1777446541000,
+   "handle": "trythreews",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/5byl7mzolabynwmpzkpkjf4mgkz7febzranos19pre2z",
+   "scannedAt": 1798688103925
   }
  ]
 }
