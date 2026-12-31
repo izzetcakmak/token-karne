@@ -1,46 +1,9 @@
 {
- "updatedAt": 1798713345910,
+ "updatedAt": 1798715278674,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
  "items": [
-  {
-   "ca": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
-   "chain": "solana",
-   "sym": "USFF",
-   "name": "United States Federal Fund",
-   "img": "https://cdn.dexscreener.com/cms/images/FvmSXBcPPKK5jmY6?width=800&height=800&quality=95&format=auto",
-   "score": 10,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 846123,
-   "vol": 18601959,
-   "mcap": 38638509347,
-   "holders": 4769,
-   "createdAt": 1798469986000,
-   "handle": "0xMiaMia_",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/gkbjwurcgjhkpntmpsjsbwgh7tmnanfge2hqqm73y7c",
-   "scannedAt": 1798713241366
-  },
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
    "chain": "solana",
@@ -63,9 +26,9 @@
     1,
     null
    ],
-   "liq": 82558,
-   "vol": 117752,
-   "mcap": 1447974,
+   "liq": 83069,
+   "vol": 116761,
+   "mcap": 1461617,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -76,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798713243995
+   "scannedAt": 1798715170571
+  },
+  {
+   "ca": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
+   "chain": "solana",
+   "sym": "USFF",
+   "name": "United States Federal Fund",
+   "img": "https://cdn.dexscreener.com/cms/images/FvmSXBcPPKK5jmY6?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 898245,
+   "vol": 18970371,
+   "mcap": 38638509347,
+   "holders": 4788,
+   "createdAt": 1798469986000,
+   "handle": "0xMiaMia_",
+   "launchpad": "Pump.Fun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/gkbjwurcgjhkpntmpsjsbwgh7tmnanfge2hqqm73y7c",
+   "scannedAt": 1798715167853
   },
   {
    "ca": "0xE00b7453fB4BaB6C9826944A5802cAE722547777",
@@ -100,9 +100,9 @@
     1,
     null
    ],
-   "liq": 48439,
-   "vol": 30639,
-   "mcap": 355390,
+   "liq": 48666,
+   "vol": 30779,
+   "mcap": 357951,
    "holders": 55871,
    "createdAt": 1797601382000,
    "handle": "ernestine59867",
@@ -112,7 +112,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
-   "scannedAt": 1798713246640
+   "scannedAt": 1798715173280
   }
  ]
 }
