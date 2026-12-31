@@ -1,8 +1,8 @@
 {
- "updatedAt": 1798727733441,
+ "updatedAt": 1798729710018,
  "threshold": 9,
  "minAgeH": 24,
- "scanned": 44,
+ "scanned": 43,
  "items": [
   {
    "ca": "qZH2QhFGP8skiQCT1BaaJ3n6weUE6gpAePCYv9Wpump",
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 88301,
-   "vol": 120817,
-   "mcap": 1600854,
+   "liq": 89802,
+   "vol": 122021,
+   "mcap": 1684502,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,44 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798727648179
-  },
-  {
-   "ca": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
-   "chain": "solana",
-   "sym": "USFF",
-   "name": "United States Federal Fund",
-   "img": "https://cdn.dexscreener.com/cms/images/FvmSXBcPPKK5jmY6?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    0,
-    1,
-    1,
-    1,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 1182203,
-   "vol": 19108975,
-   "mcap": 38638509347,
-   "holders": 4865,
-   "createdAt": 1798469986000,
-   "handle": "0xMiaMia_",
-   "launchpad": "Pump.Fun",
-   "flags": 0,
-   "sources": [
-    "GoPlus",
-    "RugCheck"
-   ],
-   "url": "https://dexscreener.com/solana/gkbjwurcgjhkpntmpsjsbwgh7tmnanfge2hqqm73y7c",
-   "scannedAt": 1798727650142
+   "scannedAt": 1798729578167
   },
   {
    "ca": "0xE00b7453fB4BaB6C9826944A5802cAE722547777",
@@ -100,10 +63,10 @@
     1,
     null
    ],
-   "liq": 49449,
-   "vol": 33695,
-   "mcap": 370819,
-   "holders": 55872,
+   "liq": 48074,
+   "vol": 35108,
+   "mcap": 351373,
+   "holders": 56367,
    "createdAt": 1797601382000,
    "handle": "ernestine59867",
    "launchpad": null,
@@ -112,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
-   "scannedAt": 1798727652917
+   "scannedAt": 1798729584070
   }
  ]
 }
