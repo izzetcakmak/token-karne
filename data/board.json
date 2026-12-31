@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798752910719,
+ "updatedAt": 1798754847357,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 86952,
-   "vol": 136216,
-   "mcap": 1613732,
+   "liq": 86540,
+   "vol": 139494,
+   "mcap": 1600607,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798752823318
+   "scannedAt": 1798754753219
   },
   {
    "ca": "0xE00b7453fB4BaB6C9826944A5802cAE722547777",
@@ -63,10 +63,10 @@
     1,
     null
    ],
-   "liq": 46086,
-   "vol": 35769,
-   "mcap": 328912,
-   "holders": 56910,
+   "liq": 45737,
+   "vol": 35877,
+   "mcap": 324092,
+   "holders": 56914,
    "createdAt": 1797601382000,
    "handle": "ernestine59867",
    "launchpad": null,
@@ -75,7 +75,7 @@
     "GoPlus"
    ],
    "url": "https://dexscreener.com/bsc/0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
-   "scannedAt": 1798752825579
+   "scannedAt": 1798754755615
   },
   {
    "ca": "7jfEeTqdvaTg3WQ561gKRj5fvw1ACrHj1vzEoe1Dpump",
@@ -99,9 +99,9 @@
     1,
     null
    ],
-   "liq": 32605,
-   "vol": 74243,
-   "mcap": 111648,
+   "liq": 30377,
+   "vol": 74580,
+   "mcap": 99384,
    "holders": 276,
    "createdAt": 1798333020000,
    "handle": "babyzogex",
@@ -112,7 +112,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/3qgy4xtzzkj4gd1icnshbhzxvpk2whsjaoonbk4qzyjp",
-   "scannedAt": 1798752827802
+   "scannedAt": 1798754757110
   }
  ]
 }
