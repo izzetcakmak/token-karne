@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798798088484,
+ "updatedAt": 1798799721516,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 75526,
-   "vol": 232333,
-   "mcap": 1199365,
+   "liq": 75430,
+   "vol": 232699,
+   "mcap": 1198512,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798797976372
+   "scannedAt": 1798799647897
   }
  ]
 }
