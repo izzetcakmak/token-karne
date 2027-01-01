@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798796114288,
+ "updatedAt": 1798798088484,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 75764,
-   "vol": 232367,
-   "mcap": 1214354,
+   "liq": 75526,
+   "vol": 232333,
+   "mcap": 1199365,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,43 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798796042300
-  },
-  {
-   "ca": "0xE00b7453fB4BaB6C9826944A5802cAE722547777",
-   "chain": "bsc",
-   "sym": "美祥善",
-   "name": "美祥善",
-   "img": "https://cdn.dexscreener.com/cms/images/G-R7dQh5l1fAK94X?width=800&height=800&quality=95&format=auto",
-   "score": 9,
-   "unknown": 1,
-   "answers": [
-    1,
-    1,
-    1,
-    1,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    null
-   ],
-   "liq": 45470,
-   "vol": 23205,
-   "mcap": 318800,
-   "holders": 57671,
-   "createdAt": 1797601382000,
-   "handle": "ernestine59867",
-   "launchpad": null,
-   "flags": 0,
-   "sources": [
-    "GoPlus"
-   ],
-   "url": "https://dexscreener.com/bsc/0x7828109d9c22a22f3941ca8e2a3ef009bb467bf1",
-   "scannedAt": 1798796043869
+   "scannedAt": 1798797976372
   }
  ]
 }
