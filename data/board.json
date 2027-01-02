@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798916760222,
+ "updatedAt": 1798918509342,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 94021,
-   "vol": 151853,
-   "mcap": 1925246,
+   "liq": 95587,
+   "vol": 153684,
+   "mcap": 2002580,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798916688620
+   "scannedAt": 1798918438704
   },
   {
    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -63,9 +63,9 @@
     1,
     null
    ],
-   "liq": 92263,
-   "vol": 91062,
-   "mcap": 1505069,
+   "liq": 91096,
+   "vol": 90541,
+   "mcap": 1478044,
    "holders": 16930,
    "createdAt": 1796682663000,
    "handle": "zogecoin_solana",
@@ -76,7 +76,7 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
-   "scannedAt": 1798916690134
+   "scannedAt": 1798918440086
   }
  ]
 }
