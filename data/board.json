@@ -1,5 +1,5 @@
 {
- "updatedAt": 1798898835901,
+ "updatedAt": 1798900492303,
  "threshold": 9,
  "minAgeH": 24,
  "scanned": 45,
@@ -26,9 +26,9 @@
     1,
     null
    ],
-   "liq": 90402,
-   "vol": 132153,
-   "mcap": 1790300,
+   "liq": 89829,
+   "vol": 134251,
+   "mcap": 1779225,
    "holders": 4428,
    "createdAt": 1798085695000,
    "handle": "mugimugi_cats",
@@ -39,7 +39,44 @@
     "RugCheck"
    ],
    "url": "https://dexscreener.com/solana/bpcmzdcu2ayatak894hhvsu2u9zamikqzq8qhvsgxakp",
-   "scannedAt": 1798898744217
+   "scannedAt": 1798900410903
+  },
+  {
+   "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
+   "chain": "solana",
+   "sym": "ZOGE",
+   "name": "ZOGE",
+   "img": "https://cdn.dexscreener.com/cms/images/2V5HYmGPrCbpL7h0?width=800&height=800&quality=95&format=auto",
+   "score": 9,
+   "unknown": 1,
+   "answers": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    null
+   ],
+   "liq": 95733,
+   "vol": 92044,
+   "mcap": 1643489,
+   "holders": 16930,
+   "createdAt": 1796682663000,
+   "handle": "zogecoin_solana",
+   "launchpad": "StonkFun",
+   "flags": 0,
+   "sources": [
+    "GoPlus",
+    "RugCheck"
+   ],
+   "url": "https://dexscreener.com/solana/uqsejnkhstusxkz3a33g9zt5f3yfn4haug1ayzmkfye",
+   "scannedAt": 1798900441799
   }
  ]
 }
